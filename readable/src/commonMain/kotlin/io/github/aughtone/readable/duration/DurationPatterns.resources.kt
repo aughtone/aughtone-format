@@ -1,6 +1,7 @@
 package io.github.aughtone.readable.duration
 
 import io.github.aughtone.readable.PluralCategory
+import io.github.aughtone.readable.list.ListPatterns
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Generated from Unicode CLDR 48.0 by tools/cldr/relative-time.mjs — do not edit by
@@ -831,4 +832,431 @@ internal val cldrDurationNow: Map<String, String> = mapOf(
     "ta" to "இப்போது",
     "te" to "ప్రస్తుతం",
     "ur" to "اب",
+)
+
+/**
+ * The millisecond phrases of one language, as Unicode CLDR publishes them, with `{0}` where the
+ * count goes.
+ *
+ * @property categories The plural forms the language distinguishes for whole numbers, in the
+ *   order the pattern lists use.
+ * @property long The full phrase ("{0} milliseconds") by plural form in [categories] order.
+ * @property short The abbreviated phrase ("{0} ms") in the same order.
+ */
+internal class MillisecondPatterns(
+    val categories: List<PluralCategory>,
+    val long: List<String>,
+    val short: List<String>,
+)
+
+/**
+ * Millisecond phrases for English and every bundled language the short duration phrases cover,
+ * keyed by CLDR identifier. The seven larger units are in the tables above and in
+ * `Duration.resources.kt`.
+ */
+internal val cldrMillisecondPatterns: Map<String, MillisecondPatterns> = mapOf(
+    "en" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} millisecond", "{0} milliseconds"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "af" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} millisekonde", "{0} millisekondes"),
+        short = listOf("{0} ms.", "{0} ms"),
+    ),
+    "nl" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} milliseconde", "{0} milliseconden"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "de" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} Millisekunde", "{0} Millisekunden"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "da" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} millisekund", "{0} millisekunder"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "nb" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} millisekund", "{0} millisekunder"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "nn" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} millisekund", "{0} millisekund"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "sv" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} millisekund", "{0} millisekunder"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "is" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} millisekúnda", "{0} millisekúndur"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "et" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} millisekund", "{0} millisekundit"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "fi" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} millisekunti", "{0} millisekuntia"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "vi" to MillisecondPatterns(
+        listOf(PluralCategory.Other),
+        long = listOf("{0} mili giây"),
+        short = listOf("{0} mili giây"),
+    ),
+    "el" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} χιλιοστό του δευτερολέπτου", "{0} χιλιοστά του δευτερολέπτου"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "hu" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} ezredmásodperc", "{0} ezredmásodperc"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "ro" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Few, PluralCategory.Other),
+        long = listOf("{0} milisecundă", "{0} milisecunde", "{0} de milisecunde"),
+        short = listOf("{0} ms", "{0} ms", "{0} ms"),
+    ),
+    "tr" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} milisaniye", "{0} milisaniye"),
+        short = listOf("{0} msn", "{0} msn"),
+    ),
+    "ru" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Few, PluralCategory.Many),
+        long = listOf("{0} миллисекунда", "{0} миллисекунды", "{0} миллисекунд"),
+        short = listOf("{0} мс", "{0} мс", "{0} мс"),
+    ),
+    "uk" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Few, PluralCategory.Many),
+        long = listOf("{0} мілісекунда", "{0} мілісекунди", "{0} мілісекунд"),
+        short = listOf("{0} мс", "{0} мс", "{0} мс"),
+    ),
+    "be" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Few, PluralCategory.Many),
+        long = listOf("{0} мілісекунда", "{0} мілісекунды", "{0} мілісекунд"),
+        short = listOf("{0} мс", "{0} мс", "{0} мс"),
+    ),
+    "pl" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Few, PluralCategory.Many),
+        long = listOf("{0} milisekunda", "{0} milisekundy", "{0} milisekund"),
+        short = listOf("{0} ms", "{0} ms", "{0} ms"),
+    ),
+    "cs" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Few, PluralCategory.Other),
+        long = listOf("{0} milisekunda", "{0} milisekundy", "{0} milisekund"),
+        short = listOf("{0} ms", "{0} ms", "{0} ms"),
+    ),
+    "sk" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Few, PluralCategory.Other),
+        long = listOf("{0} milisekunda", "{0} milisekundy", "{0} milisekúnd"),
+        short = listOf("{0} ms", "{0} ms", "{0} ms"),
+    ),
+    "sl" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Two, PluralCategory.Few, PluralCategory.Other),
+        long = listOf("{0} milisekunda", "{0} millisekundi", "{0} milisekunde", "{0} milisekund"),
+        short = listOf("{0} ms", "{0} ms", "{0} ms", "{0} ms"),
+    ),
+    "hr" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Few, PluralCategory.Other),
+        long = listOf("{0} milisekunda", "{0} milisekunde", "{0} milisekundi"),
+        short = listOf("{0} ms", "{0} ms", "{0} ms"),
+    ),
+    "sr" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Few, PluralCategory.Other),
+        long = listOf("{0} милисекунда", "{0} милисекунде", "{0} милисекунди"),
+        short = listOf("{0} ms", "{0} ms", "{0} ms"),
+    ),
+    "bg" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} милисекунда", "{0} милисекунди"),
+        short = listOf("{0} мсек", "{0} мсек"),
+    ),
+    "mk" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} милисекунда", "{0} милисекунди"),
+        short = listOf("{0} мс", "{0} мс"),
+    ),
+    "fr" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} milliseconde", "{0} millisecondes"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "it" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} millisecondo", "{0} millisecondi"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "es" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} milisegundo", "{0} milisegundos"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "pt" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} milissegundo", "{0} milissegundos"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "ca" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} mil·lisegon", "{0} mil·lisegons"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "gl" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} milisegundo", "{0} milisegundos"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "hi" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} मिलीसेकंड", "{0} मिलीसेकंड"),
+        short = listOf("{0} मि॰से॰", "{0} मि॰से॰"),
+    ),
+    "ar" to MillisecondPatterns(
+        listOf(PluralCategory.Zero, PluralCategory.One, PluralCategory.Two, PluralCategory.Few, PluralCategory.Many, PluralCategory.Other),
+        long = listOf("{0} ملي ثانية", "{0} ملي ثانية", "{0} ملي ثانية", "{0} ملي ثانية", "{0} ملي ثانية", "{0} ملي ثانية"),
+        short = listOf("{0} ملي ث", "{0} ملي ث", "{0} ملي ث", "{0} ملي ث", "{0} ملي ث", "{0} ملي ث"),
+    ),
+    "he" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Two, PluralCategory.Other),
+        long = listOf("{0} אלפית שנייה", "{0} אלפיות שנייה", "{0} אלפיות שנייה"),
+        short = listOf("{0} ms", "{0} ms", "{0} ms"),
+    ),
+    "fa" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} میلی‌ثانیه", "{0} میلی‌ثانیه"),
+        short = listOf("{0} میلی‌ثانیه", "{0} میلی‌ثانیه"),
+    ),
+    "th" to MillisecondPatterns(
+        listOf(PluralCategory.Other),
+        long = listOf("{0} มิลลิวินาที"),
+        short = listOf("{0} มิลลิวินาที"),
+    ),
+    "ko" to MillisecondPatterns(
+        listOf(PluralCategory.Other),
+        long = listOf("{0}밀리초"),
+        short = listOf("{0}ms"),
+    ),
+    "ja" to MillisecondPatterns(
+        listOf(PluralCategory.Other),
+        long = listOf("{0} ミリ秒"),
+        short = listOf("{0} ms"),
+    ),
+    "zh" to MillisecondPatterns(
+        listOf(PluralCategory.Other),
+        long = listOf("{0}毫秒"),
+        short = listOf("{0}毫秒"),
+    ),
+    "zh-Hant" to MillisecondPatterns(
+        listOf(PluralCategory.Other),
+        long = listOf("{0} 毫秒"),
+        short = listOf("{0} 毫秒"),
+    ),
+    "zh-HK" to MillisecondPatterns(
+        listOf(PluralCategory.Other),
+        long = listOf("{0} 毫秒"),
+        short = listOf("{0} 毫秒"),
+    ),
+    "eu" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} milisegundo", "{0} milisegundo"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "hy" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} միլիվայրկյան", "{0} միլիվայրկյան"),
+        short = listOf("{0} մվ", "{0} մվ"),
+    ),
+    "ka" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} მილიწამი", "{0} მილიწამი"),
+        short = listOf("{0} მწმ", "{0} მწმ"),
+    ),
+    "az" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} millisaniyə", "{0} millisaniyə"),
+        short = listOf("{0} msan", "{0} msan"),
+    ),
+    "uz" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} millisoniya", "{0} millisoniya"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "kk" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} миллисекунд", "{0} миллисекунд"),
+        short = listOf("{0} мс", "{0} мс"),
+    ),
+    "lt" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Few, PluralCategory.Other),
+        long = listOf("{0} milisekundė", "{0} milisekundės", "{0} milisekundžių"),
+        short = listOf("{0} ms", "{0} ms", "{0} ms"),
+    ),
+    "lv" to MillisecondPatterns(
+        listOf(PluralCategory.Zero, PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} milisekunžu", "{0} milisekunde", "{0} milisekundes"),
+        short = listOf("{0} ms", "{0} ms", "{0} ms"),
+    ),
+    "sq" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} milisekondë", "{0} milisekonda"),
+        short = listOf("{0} milisek.", "{0} milisek."),
+    ),
+    "id" to MillisecondPatterns(
+        listOf(PluralCategory.Other),
+        long = listOf("{0} milidetik"),
+        short = listOf("{0} md"),
+    ),
+    "ms" to MillisecondPatterns(
+        listOf(PluralCategory.Other),
+        long = listOf("{0} milisaat"),
+        short = listOf("{0} ms"),
+    ),
+    "sw" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("millisekunde {0}", "millisekunde {0}"),
+        short = listOf("ms {0}", "ms {0}"),
+    ),
+    "bn" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} মিলিসেকেন্ড", "{0} মিলিসেকেন্ড"),
+        short = listOf("{0} ms", "{0} ms"),
+    ),
+    "gu" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} મિલિસેકન્ડ", "{0} મિલિસેકન્ડ"),
+        short = listOf("{0} મિસે", "{0} મિસે"),
+    ),
+    "kn" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} ಮಿಲಿಸೆಕೆಂಡ್", "{0} ಮಿಲಿಸೆಕೆಂಡುಗಳು"),
+        short = listOf("{0} ಮಿ.ಸೆ.", "{0} ಮಿ.ಸೆ."),
+    ),
+    "ml" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} മില്ലിസെക്കൻഡ്", "{0} മില്ലിസെക്കൻഡ്"),
+        short = listOf("{0} മി.സെ.", "{0} മി.സെ."),
+    ),
+    "mr" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} मिलिसेकंद", "{0} मिलिसेकंद"),
+        short = listOf("{0} मिलिसे", "{0} मिलिसे"),
+    ),
+    "pa" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} ਮਿਲੀਸਕਿੰਟ", "{0} ਮਿਲੀਸਕਿੰਟ"),
+        short = listOf("{0} ਮਿਲੀਸਕਿੰਟ", "{0} ਮਿਲੀਸਕਿੰਟ"),
+    ),
+    "ta" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} மில்லிவிநாடி", "{0} மில்லிவிநாடிகள்"),
+        short = listOf("{0} மி.வி.", "{0} மி.வி."),
+    ),
+    "te" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} మిల్లీసెకను", "{0} మిల్లీసెకన్లు"),
+        short = listOf("{0} మి.సె", "{0} మి.సె"),
+    ),
+    "ur" to MillisecondPatterns(
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} ملی سیکنڈ", "{0} ملی سیکنڈ"),
+        short = listOf("{0} ملی سیکنڈ", "{0} ملی سیکنڈ"),
+    ),
+)
+
+/**
+ * The list pattern the parts of a duration in more than one unit are joined with ("1 h 2 min",
+ * "1 Std., 2 Min."), keyed by CLDR identifier: Unicode CLDR's narrow unit list, the compact
+ * joining most languages write without a conjunction. Japanese and Traditional Chinese take the
+ * short unit list, because the narrow one runs its elements together and their unit phrases are
+ * written here with a space inside ("1 時間").
+ */
+internal val cldrDurationListPatterns: Map<String, ListPatterns> = mapOf(
+    "en" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "af" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "nl" to ListPatterns(two = "{0}, {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0}, {1}"),
+    "de" to ListPatterns(two = "{0}, {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} und {1}"),
+    "da" to ListPatterns(two = "{0} og {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} og {1}"),
+    "nb" to ListPatterns(two = "{0}, {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0}, {1}"),
+    "nn" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "sv" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "is" to ListPatterns(two = "{0} og {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} og {1}"),
+    "et" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "fi" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "vi" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "el" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "hu" to ListPatterns(two = "{0} és {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} és {1}"),
+    "ro" to ListPatterns(two = "{0}, {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0}, {1}"),
+    "tr" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "ru" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "uk" to ListPatterns(two = "{0} і {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} і {1}"),
+    "be" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "pl" to ListPatterns(two = "{0} i {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} i {1}"),
+    "cs" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "sk" to ListPatterns(two = "{0}, {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0}, {1}"),
+    "sl" to ListPatterns(two = "{0} in {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} in {1}"),
+    "hr" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "sr" to ListPatterns(two = "{0} и {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} и {1}"),
+    "bg" to ListPatterns(two = "{0} и {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0}, {1}"),
+    "mk" to ListPatterns(two = "{0} и {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} и {1}"),
+    "fr" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "it" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "es" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "pt" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "ca" to ListPatterns(two = "{0} i {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} i {1}"),
+    "gl" to ListPatterns(two = "{0}, {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0}, {1}"),
+    "hi" to ListPatterns(two = "{0} {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} {1}"),
+    "ar" to ListPatterns(two = "{0} و{1}", start = "{0} و{1}", middle = "{0} و{1}", end = "{0} و{1}"),
+    "he" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "fa" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "th" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "ko" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "ja" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "zh" to ListPatterns(two = "{0}{1}", start = "{0}{1}", middle = "{0}{1}", end = "{0}{1}"),
+    "zh-Hant" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "zh-HK" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "eu" to ListPatterns(two = "{0} eta {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} eta {1}"),
+    "hy" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "ka" to ListPatterns(two = "{0}, {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0}, {1}"),
+    "az" to ListPatterns(two = "{0}, {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0}, {1}"),
+    "uz" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "kk" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "lt" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "lv" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "sq" to ListPatterns(two = "{0} e {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} e {1}"),
+    "id" to ListPatterns(two = "{0}, {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0}, {1}"),
+    "ms" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "sw" to ListPatterns(two = "{0} na {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} na {1}"),
+    "bn" to ListPatterns(two = "{0}, {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0}, {1}"),
+    "gu" to ListPatterns(two = "{0}, {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0}, {1}"),
+    "kn" to ListPatterns(two = "{0} {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0}, {1}"),
+    "ml" to ListPatterns(two = "{0}, {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "mr" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "pa" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "ta" to ListPatterns(two = "{0} {1}", start = "{0} {1}", middle = "{0} {1}", end = "{0} {1}"),
+    "te" to ListPatterns(two = "{0}, {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0}, {1}"),
+    "ur" to ListPatterns(two = "{0} اور {1}", start = "{0}، {1}", middle = "{0}، {1}", end = "{0}، اور {1}"),
+)
+
+/**
+ * The separator of the clock form of a duration ("1.02.05") for the languages that do not write
+ * a colon, keyed by CLDR identifier.
+ */
+internal val cldrClockSeparators: Map<String, Char> = mapOf(
+    "da" to '.',
+    "fi" to '.',
+    "id" to '.',
 )

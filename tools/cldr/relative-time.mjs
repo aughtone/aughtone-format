@@ -15,6 +15,9 @@
 // - Duration phrases: short ones ("5 Min.") for the same languages, long ones for the languages
 //   in DURATION_LANGUAGES, and the word each language uses for "now", which a duration under
 //   half a second reads as.
+// - What a duration in more than one unit needs, for every bundled language with CLDR data: the
+//   millisecond phrases, long and short; the narrow unit list pattern its parts are joined with
+//   ("1 h 2 min", "1 Std., 2 Min."); and the separator of the clock form ("1:02:05", "1.02.05").
 //
 // A language is listed below when CLDR's "N units ago" and "in N units" phrases cannot be built
 // from one past template, one future template and a single unit word per plural form — because
@@ -97,13 +100,13 @@ function categoriesOf(language) {
 
 /**
  * One pattern per unit and plural category from [text] (unit, count → CLDR's text), refused
- * unless every count from 0 to 200 is reproduced by the pattern of its category.
+ * unless every count from 0 to [upTo] is reproduced by the pattern of its category.
  */
-function tableFor(language, label, text) {
+function tableFor(language, label, text, units = UNITS, upTo = 200) {
   const { rules, representative, categories } = categoriesOf(language);
-  const table = UNITS.map((unit) => categories.map((c) => toPattern(text(unit, representative[c]), representative[c])));
-  UNITS.forEach((unit, unitIndex) => {
-    for (let n = 0; n <= 200; n++) {
+  const table = units.map((unit) => categories.map((c) => toPattern(text(unit, representative[c]), representative[c])));
+  units.forEach((unit, unitIndex) => {
+    for (let n = 0; n <= upTo; n++) {
       const built = table[unitIndex][categories.indexOf(rules.select(n))].replace("{0}", String(n));
       if (built !== text(unit, n)) throw new Error(`${language} ${label} ${n} ${unit}: built "${built}", CLDR has "${text(unit, n)}"`);
     }
@@ -122,12 +125,96 @@ function buildDuration(language, unitDisplay) {
   return { language, categories, units: table };
 }
 
+/**
+ * A millisecond phrase of [language]. The long words of every language outside DURATION_LANGUAGES
+ * are written by hand in Duration.resources.kt with an ordinary space between count and unit, so
+ * the long millisecond is spaced the same way: a phrase in more than one unit then never mixes
+ * two kinds of space (CLDR writes a no-break space in French).
+ */
+const millisecondPhrase = (language, n, unitDisplay) => {
+  const text = durationPhrase(language, "millisecond", n, unitDisplay);
+  return unitDisplay === "long" && !DURATION_LANGUAGES.includes(language) ? text.replace(/[\u00a0\u202f]/g, " ") : text;
+};
+/** The millisecond phrases of [language], long and short, by plural category. */
+function buildMilliseconds(language) {
+  const of = (unitDisplay) =>
+    tableFor(language, `millisecond ${unitDisplay}`, (unit, n) => millisecondPhrase(language, n, unitDisplay), ["millisecond"], 999);
+  const long = of("long");
+  return { language, categories: long.categories, long: long.table[0], short: of("short").table[0] };
+}
+
+const LIST_SAMPLES = [["A", "B"], ["A", "B", "C"], ["A", "B", "C", "D"], ["A", "B", "C", "D", "E"]];
+const unitList = (language, style) => (items) => clean(new Intl.ListFormat(language, { type: "unit", style }).format(items));
+/**
+ * The four templates of a unit list, read back from what ICU writes for two and for four
+ * elements, and refused unless they rebuild every sample.
+ */
+function listPatternsOf(language, style) {
+  const format = unitList(language, style);
+  const between = (text, first, second) => {
+    const from = text.indexOf(first) + first.length;
+    return text.slice(from, text.indexOf(second, from));
+  };
+  const four = format(["A", "B", "C", "D"]);
+  const two = format(["A", "B"]);
+  if (!two.startsWith("A") || !two.endsWith("B") || !four.startsWith("A") || !four.endsWith("D")) {
+    throw new Error(`${language} ${style} unit list: text outside the elements in "${two}" or "${four}"`);
+  }
+  const patterns = {
+    two: `{0}${between(two, "A", "B")}{1}`,
+    start: `{0}${between(four, "A", "B")}{1}`,
+    middle: `{0}${between(four, "B", "C")}{1}`,
+    end: `{0}${between(four, "C", "D")}{1}`,
+  };
+  for (const sample of LIST_SAMPLES) {
+    if (joinList(sample, patterns) !== format(sample)) {
+      throw new Error(`${language} ${style} unit list: built "${joinList(sample, patterns)}", CLDR has "${format(sample)}"`);
+    }
+  }
+  return patterns;
+}
+/** [items] joined by [patterns], the way the library joins them. */
+function joinList(items, patterns) {
+  const fill = (template, first, second) => template.replace("{0}", () => first).replace("{1}", () => second);
+  if (items.length === 2) return fill(patterns.two, items[0], items[1]);
+  let text = fill(patterns.start, items[0], items[1]);
+  for (let i = 2; i < items.length - 1; i++) text = fill(patterns.middle, text, items[i]);
+  return fill(patterns.end, text, items[items.length - 1]);
+}
+/**
+ * The list pattern the parts of a duration are joined with: CLDR's narrow unit list, the compact
+ * joining that most languages write without a conjunction. Where the narrow list runs its
+ * elements together with nothing between them and the language's own unit phrase has a space
+ * inside it (Japanese "1 時間", Traditional Chinese "1 小時"), the short list is taken instead:
+ * the narrow list is written for narrow units ("1時間"), which this library does not write.
+ */
+function durationListOf(language) {
+  const narrow = listPatternsOf(language, "narrow");
+  const unitHasSpace = /\s/.test(durationPhrase(language, "hour", 1, "short"));
+  return narrow.two === "{0}{1}" && unitHasSpace ? listPatternsOf(language, "short") : narrow;
+}
+
+/** What separates the fields of a clock-style duration ("1:02:05") in [language]. */
+function clockSeparatorOf(language) {
+  const text = clockText(language);
+  const separator = text[1];
+  if (text !== `1${separator}02${separator}05`) throw new Error(`${language} clock: unexpected form "${text}"`);
+  return separator;
+}
+const clockText = (language) =>
+  clean(new Intl.DurationFormat(`${language}-u-nu-latn`, { style: "digital" }).format({ hours: 1, minutes: 2, seconds: 5 }));
+
 const kotlinString = (text) => JSON.stringify(text).replace(/\$/g, "\\$");
 const sets = LANGUAGES.map((language) => build(language));
 const shortSets = SHORT_LANGUAGES.map((language) => build(language, "short"));
 const durationSets = DURATION_LANGUAGES.map((language) => buildDuration(language, "long"));
 const shortDurationSets = SHORT_LANGUAGES.map((language) => buildDuration(language, "short"));
 const nowWords = NOW_LANGUAGES.map((language) => [language, nowWord(language)]);
+// English writes its own short form, but its millisecond word, list and clock come from CLDR.
+const PARTS_LANGUAGES = ["en", ...SHORT_LANGUAGES];
+const millisecondSets = PARTS_LANGUAGES.map(buildMilliseconds);
+const listSets = PARTS_LANGUAGES.map((language) => [language, durationListOf(language)]);
+const clockSeparators = PARTS_LANGUAGES.map((language) => [language, clockSeparatorOf(language)]);
 const cldr = process.versions.cldr;
 
 const relativeEntry = (s) => `    "${s.language}" to RelativeTimePatterns(
@@ -197,6 +284,10 @@ const fixtureLines = (language, style = "long") =>
     SAMPLE_COUNTS[unit].map((n) => `${unit}|${n}|${phrase(language, unit, n, -1, style)}|${phrase(language, unit, n, 1, style)}`));
 const durationFixtureLines = (language, unitDisplay) =>
   UNITS.flatMap((unit) => SAMPLE_COUNTS[unit].map((n) => `${unit}|${n}|${durationPhrase(language, unit, n, unitDisplay)}`));
+const MILLISECOND_COUNTS = [1, 2, 3, 4, 5, 10, 11, 12, 20, 21, 22, 25, 100, 101, 102, 111, 420, 500, 999];
+const millisecondFixtureLines = (language) =>
+  MILLISECOND_COUNTS.map((n) => `${n}|${millisecondPhrase(language, n, "long")}|${millisecondPhrase(language, n, "short")}`);
+const listFixtureLines = (language) => LIST_SAMPLES.map((sample) => joinList(sample, durationListOf(language)));
 const fixtureMap = (name, doc, languages, lines) => `/** ${doc} */
 internal val ${name}: Map<String, String> = mapOf(
 ${languages.map((language) => `    "${language}" to """
@@ -215,9 +306,19 @@ const fixture = `package io.github.aughtone.readable.relative
 ${fixtureMap("relativeTimeCldrFixture", "What Unicode CLDR says for a sample of counts in each unit, per language, one case per line as `unit|count|past phrase|future phrase`.", LANGUAGES, (l) => fixtureLines(l))}
 ${fixtureMap("shortRelativeTimeCldrFixture", "As [relativeTimeCldrFixture], for CLDR's short phrases.", SHORT_LANGUAGES, (l) => fixtureLines(l, "short"))}`;
 
+const categoryList = (categories) => `listOf(${categories.map((c) => `PluralCategory.${KOTLIN_CATEGORY[c]}`).join(", ")})`;
+const millisecondEntry = (s) => `    "${s.language}" to MillisecondPatterns(
+        ${categoryList(s.categories)},
+        long = listOf(${s.long.map(kotlinString).join(", ")}),
+        short = listOf(${s.short.map(kotlinString).join(", ")}),
+    ),`;
+const listEntry = ([language, p]) =>
+  `    "${language}" to ListPatterns(two = ${kotlinString(p.two)}, start = ${kotlinString(p.start)}, middle = ${kotlinString(p.middle)}, end = ${kotlinString(p.end)}),`;
+
 const durationData = `package io.github.aughtone.readable.duration
 
 import io.github.aughtone.readable.PluralCategory
+import io.github.aughtone.readable.list.ListPatterns
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Generated from Unicode CLDR ${cldr} by tools/cldr/relative-time.mjs — do not edit by
@@ -257,6 +358,49 @@ ${shortDurationSets.map(durationEntry).join("\n")}
 internal val cldrDurationNow: Map<String, String> = mapOf(
 ${nowWords.map(([language, word]) => `    "${language}" to ${kotlinString(word)},`).join("\n")}
 )
+
+/**
+ * The millisecond phrases of one language, as Unicode CLDR publishes them, with \`{0}\` where the
+ * count goes.
+ *
+ * @property categories The plural forms the language distinguishes for whole numbers, in the
+ *   order the pattern lists use.
+ * @property long The full phrase ("{0} milliseconds") by plural form in [categories] order.
+ * @property short The abbreviated phrase ("{0} ms") in the same order.
+ */
+internal class MillisecondPatterns(
+    val categories: List<PluralCategory>,
+    val long: List<String>,
+    val short: List<String>,
+)
+
+/**
+ * Millisecond phrases for English and every bundled language the short duration phrases cover,
+ * keyed by CLDR identifier. The seven larger units are in the tables above and in
+ * \`Duration.resources.kt\`.
+ */
+internal val cldrMillisecondPatterns: Map<String, MillisecondPatterns> = mapOf(
+${millisecondSets.map(millisecondEntry).join("\n")}
+)
+
+/**
+ * The list pattern the parts of a duration in more than one unit are joined with ("1 h 2 min",
+ * "1 Std., 2 Min."), keyed by CLDR identifier: Unicode CLDR's narrow unit list, the compact
+ * joining most languages write without a conjunction. Japanese and Traditional Chinese take the
+ * short unit list, because the narrow one runs its elements together and their unit phrases are
+ * written here with a space inside ("1 時間").
+ */
+internal val cldrDurationListPatterns: Map<String, ListPatterns> = mapOf(
+${listSets.map(listEntry).join("\n")}
+)
+
+/**
+ * The separator of the clock form of a duration ("1.02.05") for the languages that do not write
+ * a colon, keyed by CLDR identifier.
+ */
+internal val cldrClockSeparators: Map<String, Char> = mapOf(
+${clockSeparators.filter(([, separator]) => separator !== ":").map(([language, separator]) => `    "${language}" to '${separator}',`).join("\n")}
+)
 `;
 
 const durationFixture = `package io.github.aughtone.readable.duration
@@ -267,7 +411,14 @@ const durationFixture = `package io.github.aughtone.readable.duration
 // ─────────────────────────────────────────────────────────────────────────────
 
 ${fixtureMap("durationCldrFixture", "What Unicode CLDR writes for a sample of durations, per language, one case per line as `unit|count|phrase`.", DURATION_LANGUAGES, (l) => durationFixtureLines(l, "long"))}
-${fixtureMap("shortDurationCldrFixture", "As [durationCldrFixture], for CLDR's short phrases.", SHORT_LANGUAGES, (l) => durationFixtureLines(l, "short"))}`;
+${fixtureMap("shortDurationCldrFixture", "As [durationCldrFixture], for CLDR's short phrases.", SHORT_LANGUAGES, (l) => durationFixtureLines(l, "short"))}
+${fixtureMap("millisecondCldrFixture", "What Unicode CLDR writes for a sample of millisecond counts, per language, one case per line as `count|long phrase|short phrase`.", PARTS_LANGUAGES, millisecondFixtureLines)}
+${fixtureMap("durationListCldrFixture", "The elements A to E joined as the parts of a duration are, per language: two, three, four and five of them, one per line.", PARTS_LANGUAGES, listFixtureLines)}
+/** The clock form of one hour, two minutes and five seconds as Unicode CLDR writes it, per language. */
+internal val clockCldrFixture: Map<String, String> = mapOf(
+${PARTS_LANGUAGES.map((language) => `    "${language}" to ${kotlinString(clockText(language))},`).join("\n")}
+)
+`;
 
 const base = "readable/src";
 const dataPath = `${base}/commonMain/kotlin/io/github/aughtone/readable/relative/RelativeTimePatterns.resources.kt`;
@@ -277,5 +428,6 @@ const durationFixturePath = `${base}/commonTest/kotlin/io/github/aughtone/readab
 const outputs = [[dataPath, data], [fixturePath, fixture], [durationDataPath, durationData], [durationFixturePath, durationFixture]];
 for (const [path, text] of outputs) writeFileSync(path, text);
 console.log(`CLDR ${cldr}: ${sets.length} long and ${shortSets.length} short relative-time languages, ` +
-  `${durationSets.length} long and ${shortDurationSets.length} short duration languages`);
+  `${durationSets.length} long and ${shortDurationSets.length} short duration languages, ` +
+  `${millisecondSets.length} with millisecond, list and clock data`);
 for (const [path, text] of outputs) console.log(`wrote ${path} (${text.length} characters)`);

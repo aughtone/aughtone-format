@@ -114,6 +114,7 @@ Aughtone Format 3.1.0 focuses on relative-time expressiveness and completing loc
 - **Automatic Fallback**: Smartly switches from relative to absolute formatting based on configurable thresholds.
 - **Ordinal Numbers**: Localized ordinal suffix support (e.g., 1st, 2nd, 3.º, 第1).
 - **Duration Scaling**: Human-friendly duration strings with perceptual rounding (e.g., "2 weeks" vs "14 days").
+- **Durations in Several Units**: "1 minute 30 seconds" or "1h 2m" with `units`, a unit held with `largestUnit` ("10 days", not "1 week"), milliseconds with `smallestUnit`, and a clock form ("1:05") from `formatReadableClock`.
 - **Duration Parsing**: A `Duration` read from text such as "10s", "5 minutes" or "1h 30m" (`Duration.parseReadable` in `:readable`), English units only.
 - **Numeric Abbreviations**: Scaling large numbers into abbreviated forms (e.g., 1.5K, 1.2M).
 - **Geospatial Formatting**: Localized altitude, azimuth (with cardinal directions), and coordinates.
@@ -171,6 +172,12 @@ println(123L.formatReadableOrdinal(Locales.French))  // "123e"
 println(90.minutes.formatReadable(locale = Locales.English)) // "2 hours"
 println(90.minutes.formatReadable(locale = Locales.Spanish)) // "2 horas"
 
+// Durations said as they are — several units, a unit held, or a clock
+println(90.seconds.formatReadable(locale = Locales.English, units = 2))                          // "1 minute 30 seconds"
+println(3_725.seconds.formatReadable(RelativeStyle.Short, Locales.English, units = 2))           // "1h 2m"
+println(10.days.formatReadable(locale = Locales.English, largestUnit = ReadableDurationUnit.Day)) // "10 days"
+println(65.seconds.formatReadableClock(Locales.English))                                         // "1:05"
+
 // Durations read from text — English units, for a config value or a command-line option
 println(Duration.parseReadable("1h 30m"))          // 1h 30m
 println(Duration.parseReadableOrNull("5 minutes")) // 5m
@@ -188,8 +195,9 @@ println(instant.formatReadableRelative(locale = Locales.German))  // "vor 3 Minu
 val alarm = LocalTime(1, 0)
 println(alarm.formatReadableRelative(now = LocalTime(23, 0), direction = RelativeDirection.Future)) // "in 2 hours"
 
-// Data Sizes
+// Data Sizes — binary steps of 1,024 by default, decimal steps of 1,000 on request
 println(1048576L.formatReadableDataSize()) // "1 MiB"
+println(1500000L.formatReadableDataSize(scale = DataSizeScale.Decimal)) // "1.5 MB"
 ```
 
 ### Dates with Chosen Fields (`:readable`)
