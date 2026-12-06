@@ -4,20 +4,21 @@ versionName = "4.4.0"
 # versionNameSiffix = ""
 android-minSdk = "24" ### this will impact all projects that import the library.
 android-compileSdk = "37"
+android-compileSdkMinor = "2"
 
-agp = "9.4.1"
-kotlin = "2.4.21"
-compose-multiplatform = "1.12.2"
-kotlinx-coroutines = "1.10.1"
-kotlinx-serialization = "1.12.0"
+agp = "9.5.3"
+kotlin = "2.5.0"
+compose-multiplatform = "1.13.0"
+kotlinx-coroutines = "1.11.0"
+kotlinx-serialization = "1.13.0"
 kotlinx-datetime = "0.8.0"
 rules = "1.7.0"
 runner = "1.7.0"
 vanniktech = "0.37.0"
 androidx-startup = "1.2.0"
 
-aughtone-types = "4.3.0"
-aughtone-phonenumber = "0.0.4"
+aughtone-types = "4.4.0"
+aughtone-phonenumber = "0.0.5"
 # Test only: the ICU that Android, Apple platforms and the JVM format ranges with, as an oracle.
 # 78.x carries CLDR 48, the data the library bundles.
 icu4j = "78.3"

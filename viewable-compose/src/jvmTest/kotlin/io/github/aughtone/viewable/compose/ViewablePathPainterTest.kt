@@ -1,20 +1,33 @@
 package io.github.aughtone.viewable.compose
 
+import androidx.compose.ui.InternalComposeUiApi
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Canvas
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.drawscope.CanvasDrawScope
 import androidx.compose.ui.graphics.toPixelMap
+import androidx.compose.ui.platform.registerSkikoComposeImplementation
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.LayoutDirection
 import io.github.aughtone.viewable.PathCommand
 import io.github.aughtone.viewable.ViewablePath
 import io.github.aughtone.viewable.ViewableRect
+import kotlin.test.BeforeTest
 import kotlin.test.Test
 import kotlin.test.assertEquals
 
 class ViewablePathPainterTest {
+
+    /**
+     * Installs Compose's Skia graphics. From Compose Multiplatform 1.13 a window or a scene installs
+     * them as it is created, and these tests draw into a bitmap with neither, so an `ImageBitmap`
+     * would fail with "No Compose UI graphics implementation is registered". The function is the
+     * one a window calls; it is internal to Compose, and registering twice is harmless.
+     */
+    @OptIn(InternalComposeUiApi::class)
+    @BeforeTest
+    fun installSkiaGraphics() = registerSkikoComposeImplementation()
 
     /** Draws [path] in red into a transparent bitmap of the given size and returns its pixels. */
     private fun render(path: ViewablePath, width: Int, height: Int) = ImageBitmap(width, height).also { bitmap ->

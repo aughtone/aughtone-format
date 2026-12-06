@@ -2,6 +2,17 @@
 
 Aught One Format is a suite of Kotlin Multiplatform libraries designed to provide consistent, localized formatting for Dates, Times, Numbers, and other human-readable metrics across all platforms.
 
+## 🚀 Major Updates in 4.5.0
+
+Durations said as they are, data sizes in decimal units, and a newer toolchain. A call that passes none of the new arguments writes what 4.4.0 wrote; the [CHANGELOG](CHANGELOG.md) lists every change.
+
+- **Durations in several units** (`:readable`): `90.seconds.formatReadable(units = 2)` is "1 minute 30 seconds", and "1h 2m" in the short style, joined the way each language joins measures ("1 Std., 2 Min.").
+- **A unit held in place** (`:readable`): `largestUnit = ReadableDurationUnit.Day` keeps 10 days as "10 days" where it would be "1 week"; `smallestUnit = ReadableDurationUnit.Millisecond` counts a short run ("420 milliseconds") where it would read "now".
+- **A clock form** (`:readable`): `Duration.formatReadableClock` writes "1:05" and "1:02:03", with the locale's separator.
+- **Decimal data sizes** (`:readable`): `formatReadableDataSize(scale = DataSizeScale.Decimal)` writes "1.5 MB" in steps of 1,000; binary ("1.5 KiB") stays the default.
+- **Toolchain**: Kotlin 2.5.0, Compose Multiplatform 1.13.0, Android Gradle Plugin 9.5.3, Gradle 9.9.3, kotlinx-serialization 1.13.0. Android modules compile against API 37.2.
+- **Dependencies**: `aughtone-types` 4.4.0, with which a Linux process that has no locale set formats in US English where it threw; `aughtone-phonenumber` 0.0.5.
+
 ## 🚀 Major Updates in 4.4.0
 
 Numbers and money from Unicode CLDR, native desktop targets, control over which spaces wrap, and durations read from text. **Output bytes change for most non-English numbers, for every range, for phone numbers, and for weekday names on their own in five languages**; the [CHANGELOG](CHANGELOG.md) lists every change.

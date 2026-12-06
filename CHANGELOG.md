@@ -15,6 +15,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 A call that passes none of the new arguments writes what 4.4.0 wrote, and code compiled against 4.4.0 keeps linking.
 
+### Changed
+- Toolchain bumps: Kotlin 2.5.0, Compose Multiplatform 1.13.0, Android Gradle Plugin 9.5.3, Gradle 9.9.3.
+- kotlinx-serialization 1.13.0.
+- `aughtone-types` 4.4.0, which every module but `:astronomy`, `:calendars` and `:identifiers` re-exports. **On Linux, the default locale is `en-US` where the environment names none** (`LANG` unset, or `C`), where a formatter called without a locale threw `IllegalArgumentException`; a container or a service now formats in US English unless it is given a locale. Its bundled locale names follow Unicode CLDR 49.
+- `aughtone-phonenumber` 0.0.5 (`:identifiers`), which carries libphonenumber metadata 9.0.45, with format data updated in 56 regions; `formatPhone` writes what that data gives.
+- Android modules compile against API 37.2 (`compileSdk` 37 with minor API level 2); `minSdk` is unchanged at 24.
+
 ## [4.4.0] - 2026-11-26
 
 ### Added

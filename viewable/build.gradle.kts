@@ -17,7 +17,9 @@ kotlin {
     android {
         namespace = "${libs.versions.namespace.get()}.format.viewable"
         compileSdk {
-            version = release(libs.versions.android.compileSdk.get().toInt())
+            version = release(libs.versions.android.compileSdk.get().toInt()) {
+                minorApiLevel = libs.versions.android.compileSdkMinor.get().toInt()
+            }
         }
         minSdk {
             version = release(libs.versions.android.minSdk.get().toInt())
