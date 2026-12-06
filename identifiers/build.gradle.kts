@@ -50,6 +50,7 @@ kotlin {
     macosArm64()
     linuxX64()
     linuxArm64()
+    mingwX64()
 
     sourceSets {
         val commonMain by getting {

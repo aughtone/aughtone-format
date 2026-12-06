@@ -44,11 +44,19 @@ The `:readable` module uses a custom pluralization system to ensure grammatical 
 
 ## 🧪 Running the Tests
 
-The shared suites run on every target with one command; the two Linux targets are linked, not run, on a Mac:
+The shared suites run on every target with one command; the Linux and Windows targets are linked, not run, on a Mac:
 
 ```bash
-./gradlew allTests linkDebugTestLinuxX64 linkDebugTestLinuxArm64 --continue
+./gradlew allTests linkDebugTestLinuxX64 linkDebugTestLinuxArm64 linkDebugTestMingwX64 --continue
 ```
+
+A Mac with a container engine can run the `linuxArm64` binary of a module. A container with no locale set reads `en-US`; a few tests compare the default locale's output with English text, so they fail under a non-English `LANG`.
+
+```bash
+docker run --rm -v "$PWD/readable/build/bin/linuxArm64/debugTest:/t:ro" ubuntu:24.04 /t/test.kexe
+```
+
+Nothing here runs the Windows binary; it needs a Windows machine.
 
 **That run compiles Android but does not test it.** The shared code is covered by the JVM run, and the notice "android host tests are not enabled" is expected: a host test runs against a stub `android.jar`, where Android's ICU and settings throw "not mocked", so it cannot reach the code that is Android's alone. That code has device tests in `src/androidDeviceTest`, which need a connected device or a running emulator:
 

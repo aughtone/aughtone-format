@@ -10,6 +10,7 @@ Durations said as they are, data sizes in decimal units, and a newer toolchain. 
 - **A unit held in place** (`:readable`): `largestUnit = ReadableDurationUnit.Day` keeps 10 days as "10 days" where it would be "1 week"; `smallestUnit = ReadableDurationUnit.Millisecond` counts a short run ("420 milliseconds") where it would read "now".
 - **A clock form** (`:readable`): `Duration.formatReadableClock` writes "1:05" and "1:02:03", with the locale's separator.
 - **Decimal data sizes** (`:readable`): `formatReadableDataSize(scale = DataSizeScale.Decimal)` writes "1.5 MB" in steps of 1,000; binary ("1.5 KiB") stays the default.
+- **Windows native target** (every module but `:viewable-compose`): `mingwX64`, beside `macosArm64`, `linuxX64` and `linuxArm64`.
 - **Toolchain**: Kotlin 2.5.0, Compose Multiplatform 1.13.0, Android Gradle Plugin 9.5.3, Gradle 9.9.3, kotlinx-serialization 1.13.0. Android modules compile against API 37.2.
 - **Dependencies**: `aughtone-types` 4.4.0, with which a Linux process that has no locale set formats in US English where it threw; `aughtone-phonenumber` 0.0.5.
 
