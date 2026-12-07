@@ -1,5 +1,6 @@
 package io.github.aughtone.datetime.format
 
+import io.github.aughtone.datetime.format.platform.platformGenericZoneName
 import io.github.aughtone.types.locale.Locale
 import kotlinx.datetime.TimeZone
 import kotlin.test.Test
@@ -14,9 +15,13 @@ class GenericZoneNameTest {
     private val english = Locale(languageCode = "en", regionCode = "US", displayName = "en-US")
     private val french = Locale(languageCode = "fr", displayName = "fr")
 
+    /** Kotlin/Native on Linux and Windows has no zone names of its own; the JVM, Android, Apple and the browsers do. */
+    private fun platformNames(zone: TimeZone): Boolean = platformGenericZoneName(zone, abbreviated = false, english) != null
+
     @Test
     fun torontoIsEasternTimeInEnglish() {
         val toronto = zone("America/Toronto") ?: return
+        if (!platformNames(toronto)) return
         assertEquals("Eastern Time", toronto.genericDisplayName(TextWidth.Full, english))
         assertEquals("ET", toronto.genericDisplayName(TextWidth.Abbreviated, english))
     }
@@ -24,8 +29,19 @@ class GenericZoneNameTest {
     @Test
     fun frenchHasItsOwnName() {
         val toronto = zone("America/Toronto") ?: return
+        if (!platformNames(toronto)) return
         val name = toronto.genericDisplayName(TextWidth.Full, french)
         assertTrue(name.startsWith("heure") && "Est" in name, name)
+    }
+
+    @Test
+    fun aPlatformWithNoNamesGivesTheCity() {
+        val toronto = zone("America/Toronto") ?: return
+        if (platformNames(toronto)) return
+        for (locale in listOf(english, french)) for (width in TextWidth.entries) {
+            assertEquals("Toronto", toronto.genericDisplayName(width, locale))
+        }
+        zone("America/New_York")?.let { assertEquals("New York", it.genericDisplayName(TextWidth.Full, english)) }
     }
 
     @Test

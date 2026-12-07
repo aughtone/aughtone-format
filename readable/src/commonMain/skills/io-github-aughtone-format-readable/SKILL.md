@@ -39,7 +39,7 @@ Turning a raw value into the short, localized phrase a person reads:
 
 Reach for it instead of assembling these strings by hand — the plural rules, unit thresholds, and locale grouping are the whole point.
 
-**Called from Kotlin only.** The library publishes Kotlin Multiplatform artifacts (common, JVM, Android, iOS, macOS, Linux, JavaScript and Wasm); there is no separate Swift or JavaScript API.
+**Called from Kotlin only.** The library publishes Kotlin Multiplatform artifacts (common, JVM, Android, iOS, macOS, Linux, Windows, JavaScript and Wasm); there is no separate Swift or JavaScript API.
 
 ## How it is meant to be used
 

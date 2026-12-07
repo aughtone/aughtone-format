@@ -28,7 +28,7 @@ Formatting a date or time for display, by *style* rather than by pattern string,
 
 It formats `kotlinx.datetime` `LocalDate`/`LocalTime`/`LocalDateTime`, `kotlin.time.Instant`, and nullable `Pair` ranges, and offers `Long`-epoch-millis conversions into those types.
 
-**Called from Kotlin only.** The library publishes Kotlin Multiplatform artifacts (common, JVM, Android, iOS, macOS, Linux, JavaScript and Wasm); there is no separate Swift or JavaScript API.
+**Called from Kotlin only.** The library publishes Kotlin Multiplatform artifacts (common, JVM, Android, iOS, macOS, Linux, Windows, JavaScript and Wasm); there is no separate Swift or JavaScript API.
 
 ## How it is meant to be used
 
@@ -112,6 +112,10 @@ Month.MARCH.displayName(TextWidth.Abbreviated, localeFor("en")!!)   // "Mar"
 - The Windows zone names `"Alberta Standard Time"`, `"British Columbia Standard Time"` and `"Manitoba Standard Time"` are mapped.
 
 Inuktitut keeps the patterns it had: CLDR 49 no longer publishes any for it.
+
+**New in 4.5.0: a Windows native target (`mingwX64`), and `TimeZone.ofIanaIdOrNull` and `TimeZone.ofWindowsNameOrNull`.** Kotlin/Native on Windows knows seven zones by an older identifier only, so `TimeZone.of("Asia/Kolkata")` throws there, as do `"Europe/Kyiv"`, `"America/Argentina/Buenos_Aires"`, `"America/Nuuk"`, `"Asia/Yangon"`, `"Asia/Kathmandu"` and `"America/Indiana/Indianapolis"`. `TimeZone.ofIanaIdOrNull(id)` opens a zone by whichever of its names the runtime knows, and `TimeZone.ofWindowsNameOrNull(name, territory)` does the same from a Windows name. Use them for an identifier from a server, a file or `ianaIdForWindowsName`, in place of `TimeZone.of`, in code that runs on Windows. Both return `null` and never throw. The zone they return may carry the older identifier; `displayName` and `windowsNameForIanaId` read it the same.
+
+**On Kotlin/Native for Linux and Windows there are no platform zone names.** `TimeZone.displayName` gives the library's English name in every language for the zones it lists (`"Eastern Standard Time"`, `"India Standard Time"`) and the UTC offset (`"+06:00"`) for any other zone; `genericDisplayName` gives the city of the identifier (`"Toronto"`). The 12 or 24 hour clock comes from the locale, not from a system setting. The JVM, Android, Apple platforms and browsers are unchanged.
 
 **New in 4.3.0: Canadian Indigenous locales are found, and written in English.** `localeFor` now returns locales for Cree, Ojibwe, Mi'kmaq, Mohawk and 21 more (`cr-CA`, `hur-CA`, `atj-CA`, …). This library has no text in those languages, so they format in English, the same text as before they were found — do not read a non-null locale as a sign its output is in that language. Inuktitut (`iu`) is the one with its own text.
 

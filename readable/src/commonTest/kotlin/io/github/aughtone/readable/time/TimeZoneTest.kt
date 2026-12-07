@@ -1,5 +1,7 @@
 package io.github.aughtone.readable.time
 
+import io.github.aughtone.datetime.format.TextWidth
+import io.github.aughtone.datetime.format.genericDisplayName
 import io.github.aughtone.readable.Locales
 import io.github.aughtone.types.locale.Locale
 import kotlin.time.Instant
@@ -82,6 +84,9 @@ class TimeZoneTest {
         val frFull = tz.formatReadable(instant = winterInstant, useFullName = true, locale = fr)
         val enFull = tz.formatReadable(instant = winterInstant, useFullName = true, locale = Locales.English)
         assertTrue(frFull.isNotBlank(), "expected a French zone name")
-        assertNotEquals(enFull, frFull, "French full name should differ from English")
+        // Kotlin/Native on Linux and Windows has no zone names of its own: a generic name there is
+        // the zone's city, and every language reads the library's English name.
+        val platformHasNames = tz.genericDisplayName(TextWidth.Full, Locales.English) != "New York"
+        if (platformHasNames) assertNotEquals(enFull, frFull, "French full name should differ from English") else assertEquals(enFull, frFull)
     }
 }
