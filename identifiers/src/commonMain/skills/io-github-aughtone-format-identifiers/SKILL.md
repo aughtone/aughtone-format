@@ -17,7 +17,7 @@ description: >-
   io.github.aughtone:format-readable.
 license: Apache-2.0
 metadata:
-  version: "4.4.0"
+  version: "4.5.0"
   repository: https://github.com/aughtone/aughtone-format
 ---
 
@@ -29,7 +29,7 @@ You hold an identifier that is already valid and canonical, and you need it to *
 
 This is the "I already have the value, I just need the right spelling" layer — the fiddly string work you would otherwise hand-roll and get subtly wrong (IPv6 longest-zero-run compression, Amex `4-6-5` grouping, Punycode's bias adaptation).
 
-**Called from Kotlin only.** The library publishes Kotlin Multiplatform artifacts (common, JVM, Android, iOS, macOS, Linux, JavaScript and Wasm); there is no separate Swift or JavaScript API.
+**Called from Kotlin only.** The library publishes Kotlin Multiplatform artifacts (common, JVM, Android, iOS, macOS, Linux, Windows, JavaScript and Wasm); there is no separate Swift or JavaScript API.
 
 ## How it is meant to be used
 

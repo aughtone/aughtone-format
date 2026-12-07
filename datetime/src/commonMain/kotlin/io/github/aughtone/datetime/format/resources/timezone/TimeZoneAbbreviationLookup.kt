@@ -196,6 +196,8 @@ object TimeZoneAbbreviationLookup {
     val timeZoneAbbreviatedMap: Map<String, Map<String, String>> = mapOf(
         "America/Toronto" to mapOf("-05:00" to "EST", "-04:00" to "EDT"),
         "America/New_York" to mapOf("-05:00" to "EST", "-04:00" to "EDT"),
+        "America/Indiana/Indianapolis" to mapOf("-05:00" to "EST", "-04:00" to "EDT"),
+        "America/Argentina/Buenos_Aires" to mapOf("-03:00" to "ART"),
         "America/Chicago" to mapOf("-06:00" to "CST", "-05:00" to "CDT"),
         "America/Denver" to mapOf("-07:00" to "MST", "-06:00" to "MDT"),
         "America/Los_Angeles" to mapOf("-08:00" to "PST", "-07:00" to "PDT"),
@@ -212,6 +214,7 @@ object TimeZoneAbbreviationLookup {
         "Europe/Stockholm" to mapOf("+01:00" to "CET", "+02:00" to "CEST"),
         "Europe/Helsinki" to mapOf("+02:00" to "EET", "+03:00" to "EEST"),
         "Europe/Bucharest" to mapOf("+02:00" to "EET", "+03:00" to "EEST"),
+        "Europe/Kyiv" to mapOf("+02:00" to "EET", "+03:00" to "EEST"),
         "Europe/Moscow" to mapOf("+03:00" to "MSK"),
         "Europe/Istanbul" to mapOf("+03:00" to "TRT"),
         "Asia/Tokyo" to mapOf("+09:00" to "JST"),
@@ -237,6 +240,7 @@ object TimeZoneAbbreviationLookup {
         "Asia/Manila" to mapOf("+08:00" to "PHT"),
         "Asia/Taipei" to mapOf("+08:00" to "CST"),
         "Asia/Kathmandu" to mapOf("+05:45" to "NPT"),
+        "Asia/Yangon" to mapOf("+06:30" to "MMT"),
         "Asia/Riyadh" to mapOf("+03:00" to "AST"),
         "Asia/Amman" to mapOf("+02:00" to "EET", "+03:00" to "EEST"),
         "Asia/Damascus" to mapOf("+02:00" to "EET", "+03:00" to "EEST"),
@@ -276,8 +280,16 @@ object TimeZoneAbbreviationLookup {
         "UTC" to mapOf("+00:00" to "UTC", "Z" to "UTC")
     )
 
-    fun getTimeZoneVariants(timeZone: TimeZone): Map<String, String>? =
-        timeZoneAbbreviatedMap[timeZone.id]
+    fun getTimeZoneVariants(timeZone: TimeZone): Map<String, String>? = timeZoneAbbreviatedMap.forZone(timeZone)
+
+    /**
+     * This table's entry for [timeZone]: by its identifier, and failing that by the current IANA
+     * name of a zone the runtime knows by an older one. Kotlin/Native on Windows gives India's zone
+     * as "Asia/Calcutta" and Ukraine's as "Europe/Kiev", and the tables here are keyed by
+     * "Asia/Kolkata" and "Europe/Kyiv".
+     */
+    private fun <V> Map<String, V>.forZone(timeZone: TimeZone): V? =
+        this[timeZone.id] ?: windowsZoneAliases[timeZone.id]?.let { this[it] }
 
     /**
      * English full names for the zones whose abbreviation also belongs to another zone, keyed by
@@ -300,7 +312,7 @@ object TimeZoneAbbreviationLookup {
 
     /** The English full name for [abbreviation] as [timeZone] uses it, or `null` if none is listed. */
     private fun englishFullNameFor(timeZone: TimeZone, abbreviation: String): String? =
-        zoneFullNameOverrides[timeZone.id]?.get(abbreviation) ?: timeZoneFullNameMap[abbreviation]
+        zoneFullNameOverrides.forZone(timeZone)?.get(abbreviation) ?: timeZoneFullNameMap[abbreviation]
 
     /**
      * The English abbreviation the scaffolding lists for [timeZone] at [offset], or the offset's

@@ -11,7 +11,8 @@ Durations said as they are, data sizes in decimal units, Unicode CLDR 49, and a 
 - **A clock form** (`:readable`): `Duration.formatReadableClock` writes "1:05" and "1:02:03", with the locale's separator.
 - **Decimal data sizes** (`:readable`): `formatReadableDataSize(scale = DataSizeScale.Decimal)` writes "1.5 MB" in steps of 1,000; binary ("1.5 KiB") stays the default.
 - **Unicode CLDR 49** (`:datetime`, `:readable`, `:calendars`): every bundled table moves from CLDR 48, with ICU4J 79 as the test oracle. **Output changes in the locales CLDR changed**: Canadian English ranges follow US English ("June 1 – 3"), Russian ranges use an em dash, Azerbaijani and Armenian dates are reordered, and the Japanese calendar begins at Meiji.
-- **Windows native target** (every module but `:viewable-compose`): `mingwX64`, beside `macosArm64`, `linuxX64` and `linuxArm64`.
+- **Windows native target** (every module but `:viewable-compose`): `mingwX64`, beside `macosArm64`, `linuxX64` and `linuxArm64`, tested on Windows. `TimeZone.ofIanaIdOrNull` and `TimeZone.ofWindowsNameOrNull` open a zone by whichever name the runtime knows, since Windows knows some by an older one.
+- **Images on native desktop** (`:viewable`): `toImage` and `toByteArray` draw PNG and JPEG on Kotlin/Native for Windows, Linux and macOS, with the library's own rasteriser.
 - **Toolchain**: Kotlin 2.5.0, Compose Multiplatform 1.13.0, Android Gradle Plugin 9.5.3, Gradle 9.9.3, kotlinx-serialization 1.13.0. Android modules compile against API 37.2.
 - **Dependencies**: `aughtone-types` 4.4.0, with which a Linux process that has no locale set formats in US English where it threw; `aughtone-phonenumber` 0.0.5.
 

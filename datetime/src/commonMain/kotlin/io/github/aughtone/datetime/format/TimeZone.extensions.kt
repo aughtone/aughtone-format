@@ -34,6 +34,10 @@ import kotlinx.datetime.TimeZone
  * name and finally to the zone's **UTC offset string** (for example `"-05:00"`)
  * rather than throwing or returning null.
  *
+ * Kotlin/Native on Linux and Windows has no zone names of its own. There the name is the
+ * library's English one in every language, for the zones it lists ("Eastern Standard Time",
+ * "India Standard Time"), and the offset for any other zone.
+ *
  * ```kotlin
  * val toronto = TimeZone.of("America/Toronto")
  * val winter = Instant.parse("2024-01-15T12:00:00Z")
@@ -73,7 +77,8 @@ fun TimeZone.displayName(
  * the reader's operating system and runtime. Where a zone has no generic name in [locale], the
  * platform applies CLDR's fallback: a location form ("Germany Time", "heure : Toronto"), or for
  * a zone with no location an offset ("GMT-05:00"). Where the platform gives nothing at all, the
- * result is the city part of the zone's identifier ("Toronto"), then the identifier itself.
+ * result is the city part of the zone's identifier ("Toronto"), then the identifier itself;
+ * that is every zone on Kotlin/Native on Linux and Windows, which have no zone names of their own.
  * Inuktitut has no bundled generic names, and gets what the platform gives. This never throws.
  *
  * ```kotlin
