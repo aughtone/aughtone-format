@@ -4,12 +4,13 @@ Aught One Format is a suite of Kotlin Multiplatform libraries designed to provid
 
 ## 🚀 Major Updates in 4.5.0
 
-Durations said as they are, data sizes in decimal units, and a newer toolchain. A call that passes none of the new arguments writes what 4.4.0 wrote; the [CHANGELOG](CHANGELOG.md) lists every change.
+Durations said as they are, data sizes in decimal units, Unicode CLDR 49, and a newer toolchain. A call that passes none of the new arguments writes what 4.4.0 wrote, except where CLDR 49 changed a locale's data; the [CHANGELOG](CHANGELOG.md) lists every change.
 
 - **Durations in several units** (`:readable`): `90.seconds.formatReadable(units = 2)` is "1 minute 30 seconds", and "1h 2m" in the short style, joined the way each language joins measures ("1 Std., 2 Min.").
 - **A unit held in place** (`:readable`): `largestUnit = ReadableDurationUnit.Day` keeps 10 days as "10 days" where it would be "1 week"; `smallestUnit = ReadableDurationUnit.Millisecond` counts a short run ("420 milliseconds") where it would read "now".
 - **A clock form** (`:readable`): `Duration.formatReadableClock` writes "1:05" and "1:02:03", with the locale's separator.
 - **Decimal data sizes** (`:readable`): `formatReadableDataSize(scale = DataSizeScale.Decimal)` writes "1.5 MB" in steps of 1,000; binary ("1.5 KiB") stays the default.
+- **Unicode CLDR 49** (`:datetime`, `:readable`, `:calendars`): every bundled table moves from CLDR 48, with ICU4J 79 as the test oracle. **Output changes in the locales CLDR changed**: Canadian English ranges follow US English ("June 1 – 3"), Russian ranges use an em dash, Azerbaijani and Armenian dates are reordered, and the Japanese calendar begins at Meiji.
 - **Windows native target** (every module but `:viewable-compose`): `mingwX64`, beside `macosArm64`, `linuxX64` and `linuxArm64`.
 - **Toolchain**: Kotlin 2.5.0, Compose Multiplatform 1.13.0, Android Gradle Plugin 9.5.3, Gradle 9.9.3, kotlinx-serialization 1.13.0. Android modules compile against API 37.2.
 - **Dependencies**: `aughtone-types` 4.4.0, with which a Linux process that has no locale set formats in US English where it threw; `aughtone-phonenumber` 0.0.5.

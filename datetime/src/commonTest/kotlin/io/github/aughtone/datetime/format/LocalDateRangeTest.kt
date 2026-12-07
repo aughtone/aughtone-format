@@ -44,8 +44,8 @@ class LocalDateRangeTest {
         assertEquals("2024년 3월 3일~5일", range(march3, march5, locale("ko")))
         assertEquals("3.–5. 3. 2024", range(march3, march5, locale("cs")))
         // Separators.Ascii, the default, writes CLDR's narrow no-break space before "г." as a plain space.
-        assertEquals("3–5 марта 2024 г.", range(march3, march5, locale("ru")))
-        assertEquals("3–5\u00A0марта\u00A02024\u202Fг.", march3.formatRange(march5, DateTimeStyle.Long, locale("ru"), separators = Separators.Typographic))
+        assertEquals("3—5 марта 2024 г.", range(march3, march5, locale("ru")))
+        assertEquals("3—5\u00A0марта\u00A02024\u202Fг.", march3.formatRange(march5, DateTimeStyle.Long, locale("ru"), separators = Separators.Typographic))
     }
 
     @Test

@@ -76,8 +76,20 @@ const ADJUSTMENTS = {
 const adjust = (language, text) => (ADJUSTMENTS[language] ? ADJUSTMENTS[language](text) : text);
 const phrase = (language, unit, count, sign, style = "long") =>
   adjust(language, clean(formatter(language, style).format(sign * count, unit)));
-const durationPhrase = (language, unit, count, unitDisplay) =>
-  adjust(language, clean(unitFormatter(language, unit, unitDisplay).format(count)));
+const hasLatinLetters = (text) => /[A-Za-z]/.test(text);
+/**
+ * A duration phrase as CLDR writes it. A short phrase in Latin letters, in a language whose full
+ * phrase has none, is not the language's own: it is the root locale's "sec", "min" or "hr",
+ * which CLDR 49 gives Malayalam where it had its own abbreviations. The full phrase is written
+ * there instead. The millisecond is left alone, because "ms" is the unit's symbol everywhere.
+ */
+const durationPhrase = (language, unit, count, unitDisplay) => {
+  const text = (display) => adjust(language, clean(unitFormatter(language, unit, display).format(count)));
+  const phrase = text(unitDisplay);
+  if (unitDisplay !== "short" || unit === "millisecond") return phrase;
+  const full = text("long");
+  return hasLatinLetters(phrase) && !hasLatinLetters(full) ? full : phrase;
+};
 // The word a language uses for "now": CLDR's phrase for zero seconds, in its words-first form.
 const nowWord = (language) =>
   clean(new Intl.RelativeTimeFormat(`${language}-u-nu-latn`, { numeric: "auto" }).format(0, "second"));

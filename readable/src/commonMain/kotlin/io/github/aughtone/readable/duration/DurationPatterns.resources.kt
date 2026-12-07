@@ -4,7 +4,7 @@ import io.github.aughtone.readable.PluralCategory
 import io.github.aughtone.readable.list.ListPatterns
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Generated from Unicode CLDR 48.0 by tools/cldr/relative-time.mjs — do not edit by
+// Generated from Unicode CLDR 49.0 by tools/cldr/relative-time.mjs — do not edit by
 // hand; change the generator and run it again.
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -49,10 +49,10 @@ internal val cldrDurationPatterns: Map<String, DurationPatterns> = mapOf(
     "kn" to durationEntry(
         listOf(PluralCategory.One, PluralCategory.Other),
         /* second */ listOf("{0} ಸೆಕೆಂಡ್", "{0} ಸೆಕೆಂಡುಗಳು"),
-        /* minute */ listOf("{0} ನಿಮಿಷವು", "{0} ನಿಮಿಷಗಳು"),
+        /* minute */ listOf("{0} ನಿಮಿಷ", "{0} ನಿಮಿಷಗಳು"),
         /* hour   */ listOf("{0} ಗಂಟೆ", "{0} ಗಂಟೆಗಳು"),
-        /* day    */ listOf("{0} ದಿನವು", "{0} ದಿನಗಳು"),
-        /* week   */ listOf("{0} ವಾರವು", "{0} ವಾರಗಳು"),
+        /* day    */ listOf("{0} ದಿನ", "{0} ದಿನಗಳು"),
+        /* week   */ listOf("{0} ವಾರ", "{0} ವಾರಗಳು"),
         /* month  */ listOf("{0} ತಿಂಗಳು", "{0} ತಿಂಗಳು"),
         /* year   */ listOf("{0} ವರ್ಷ", "{0} ವರ್ಷಗಳು"),
     ),
@@ -89,8 +89,8 @@ internal val cldrDurationPatterns: Map<String, DurationPatterns> = mapOf(
     "ta" to durationEntry(
         listOf(PluralCategory.One, PluralCategory.Other),
         /* second */ listOf("{0} விநாடி", "{0} விநாடிகள்"),
-        /* minute */ listOf("{0} நிமி.", "{0} நிமிடங்கள்"),
-        /* hour   */ listOf("{0} ம.", "{0} ம."),
+        /* minute */ listOf("{0} நிமிடம்", "{0} நிமிடங்கள்"),
+        /* hour   */ listOf("{0} மணிநேரம்", "{0} மணிநேரம்"),
         /* day    */ listOf("{0} நாள்", "{0} நாட்கள்"),
         /* week   */ listOf("{0} வாரம்", "{0} வாரங்கள்"),
         /* month  */ listOf("{0} மாதம்", "{0} மாதங்கள்"),
@@ -234,14 +234,14 @@ internal val cldrShortDurationPatterns: Map<String, DurationPatterns> = mapOf(
         /* year   */ listOf("{0} v", "{0} v"),
     ),
     "vi" to durationEntry(
-        listOf(PluralCategory.Other),
-        /* second */ listOf("{0} giây"),
-        /* minute */ listOf("{0} phút"),
-        /* hour   */ listOf("{0} giờ"),
-        /* day    */ listOf("{0} ngày"),
-        /* week   */ listOf("{0} tuần"),
-        /* month  */ listOf("{0} tháng"),
-        /* year   */ listOf("{0} năm"),
+        listOf(PluralCategory.One, PluralCategory.Other),
+        /* second */ listOf("{0} giây", "{0} giây"),
+        /* minute */ listOf("{0} phút", "{0} phút"),
+        /* hour   */ listOf("{0} tiếng", "{0} tiếng"),
+        /* day    */ listOf("{0} ngày", "{0} ngày"),
+        /* week   */ listOf("{0} tuần", "{0} tuần"),
+        /* month  */ listOf("{0} tháng", "{0} tháng"),
+        /* year   */ listOf("{0} năm", "{0} năm"),
     ),
     "el" to durationEntry(
         listOf(PluralCategory.One, PluralCategory.Other),
@@ -705,9 +705,9 @@ internal val cldrShortDurationPatterns: Map<String, DurationPatterns> = mapOf(
     ),
     "ml" to durationEntry(
         listOf(PluralCategory.One, PluralCategory.Other),
-        /* second */ listOf("{0} സെ.", "{0} സെ."),
-        /* minute */ listOf("{0} മി.", "{0} മി."),
-        /* hour   */ listOf("{0} മ", "{0} മ"),
+        /* second */ listOf("{0} സെക്കൻഡ്", "{0} സെക്കൻഡ്"),
+        /* minute */ listOf("{0} മിനിറ്റ്", "{0} മിനിറ്റ്"),
+        /* hour   */ listOf("{0} മണിക്കൂർ", "{0} മണിക്കൂർ"),
         /* day    */ listOf("{0} ദിവസം‌", "{0} ദിവസം‌"),
         /* week   */ listOf("{0} ആ", "{0} ആ"),
         /* month  */ listOf("{0} മാസം", "{0} മാസം"),
@@ -716,7 +716,7 @@ internal val cldrShortDurationPatterns: Map<String, DurationPatterns> = mapOf(
     "mr" to durationEntry(
         listOf(PluralCategory.One, PluralCategory.Other),
         /* second */ listOf("{0} से", "{0} से"),
-        /* minute */ listOf("{0} मिनि", "{0} मिनि"),
+        /* minute */ listOf("{0} मि.", "{0} मि."),
         /* hour   */ listOf("{0} ता", "{0} ता"),
         /* day    */ listOf("{0} दिवस", "{0} दिवस"),
         /* week   */ listOf("{0} आ", "{0} आ"),
@@ -911,9 +911,9 @@ internal val cldrMillisecondPatterns: Map<String, MillisecondPatterns> = mapOf(
         short = listOf("{0} ms", "{0} ms"),
     ),
     "vi" to MillisecondPatterns(
-        listOf(PluralCategory.Other),
-        long = listOf("{0} mili giây"),
-        short = listOf("{0} mili giây"),
+        listOf(PluralCategory.One, PluralCategory.Other),
+        long = listOf("{0} mili giây", "{0} mili giây"),
+        short = listOf("{0} mili giây", "{0} mili giây"),
     ),
     "el" to MillisecondPatterns(
         listOf(PluralCategory.One, PluralCategory.Other),
@@ -1142,13 +1142,13 @@ internal val cldrMillisecondPatterns: Map<String, MillisecondPatterns> = mapOf(
     ),
     "kn" to MillisecondPatterns(
         listOf(PluralCategory.One, PluralCategory.Other),
-        long = listOf("{0} ಮಿಲಿಸೆಕೆಂಡ್", "{0} ಮಿಲಿಸೆಕೆಂಡುಗಳು"),
+        long = listOf("{0} ಮಿಲಿಸೆಕೆಂಡ್", "{0} ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು"),
         short = listOf("{0} ಮಿ.ಸೆ.", "{0} ಮಿ.ಸೆ."),
     ),
     "ml" to MillisecondPatterns(
         listOf(PluralCategory.One, PluralCategory.Other),
         long = listOf("{0} മില്ലിസെക്കൻഡ്", "{0} മില്ലിസെക്കൻഡ്"),
-        short = listOf("{0} മി.സെ.", "{0} മി.സെ."),
+        short = listOf("{0} ms", "{0} ms"),
     ),
     "mr" to MillisecondPatterns(
         listOf(PluralCategory.One, PluralCategory.Other),
@@ -1163,7 +1163,7 @@ internal val cldrMillisecondPatterns: Map<String, MillisecondPatterns> = mapOf(
     "ta" to MillisecondPatterns(
         listOf(PluralCategory.One, PluralCategory.Other),
         long = listOf("{0} மில்லிவிநாடி", "{0} மில்லிவிநாடிகள்"),
-        short = listOf("{0} மி.வி.", "{0} மி.வி."),
+        short = listOf("{0} ms", "{0} ms"),
     ),
     "te" to MillisecondPatterns(
         listOf(PluralCategory.One, PluralCategory.Other),

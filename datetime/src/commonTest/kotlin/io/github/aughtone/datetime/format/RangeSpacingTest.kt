@@ -22,10 +22,10 @@ class RangeSpacingTest {
         // CLDR's thin spaces; the shared year is written once, after the end.
         assertEquals("Jun 1 – Sep 30, 2026", june1.formatRange(sep30, DateTimeStyle.Medium, locale("en-US")))
         assertEquals("Mon – Fri", DayOfWeek.MONDAY.formatRange(DayOfWeek.FRIDAY, TextWidth.Abbreviated, locale("en-US")))
-        // Russian spaces its dash with ordinary spaces; the one before becomes U+00A0.
+        // Russian writes an em dash with ordinary spaces; the one before becomes U+00A0.
         val russian = june1.formatRange(sep30, DateTimeStyle.Long, locale("ru"))
-        val dash = russian.indexOf('–')
-        assertEquals(" – ", russian.substring(dash - 1, dash + 2), russian)
+        val dash = russian.indexOf('\u2014')
+        assertEquals("\u00A0\u2014 ", russian.substring(dash - 1, dash + 2), russian)
     }
 
     @Test
@@ -52,7 +52,7 @@ class RangeSpacingTest {
 
     @Test
     fun asciiSeparatorsWritePlainSpacesInsideTheEnds() {
-        val end = june1.formatRange(sep30, DateTimeStyle.Long, locale("ru")).substringAfter('–')
+        val end = june1.formatRange(sep30, DateTimeStyle.Long, locale("ru")).substringAfter('\u2014')
         assertFalse(' ' in end || ' ' in end, end)
     }
 

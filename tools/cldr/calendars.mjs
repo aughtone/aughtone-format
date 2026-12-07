@@ -50,8 +50,9 @@ ${banner(`Unicode CLDR ${cldr}`)}
 
 /**
  * The Japanese eras, oldest first: each era's code and the proleptic Gregorian date it begins.
- * The code is CLDR's where CLDR gives one ("meiji", "taisho", "showa", "heisei", "reiwa"), and
- * otherwise the era's CLDR number as a string ("0" for Taika).
+ * The code is CLDR's ("meiji", "taisho", "showa", "heisei", "reiwa"); an era CLDR gives no code
+ * has its CLDR number as a string. From CLDR 49 the list begins at Meiji: CLDR no longer
+ * publishes the eras before it, so a date before Meiji has no Japanese date.
  */
 internal val japaneseEras: List<JapaneseEra> = listOf(
 ${eras.map((e) => `    JapaneseEra(${kotlinString(e.code)}, ${e.y}, ${e.m}, ${e.d}),`).join("\n")}

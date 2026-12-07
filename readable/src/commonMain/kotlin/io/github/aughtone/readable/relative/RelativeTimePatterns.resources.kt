@@ -3,7 +3,7 @@ package io.github.aughtone.readable.relative
 import io.github.aughtone.readable.PluralCategory
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Generated from Unicode CLDR 48.0 by tools/cldr/relative-time.mjs — do not edit by
+// Generated from Unicode CLDR 49.0 by tools/cldr/relative-time.mjs — do not edit by
 // hand; change the generator and run it again.
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -327,7 +327,7 @@ internal val cldrRelativeTimePatterns: Map<String, RelativeTimePatterns> = mapOf
     "bn" to RelativeTimePatterns(
         categories = listOf(PluralCategory.One, PluralCategory.Other),
         past = listOf(
-            /* second */ listOf("{0} সেকেন্ড আগে", "{0} সেকেন্ড পূর্বে"),
+            /* second */ listOf("{0} সেকেন্ড আগে", "{0} সেকেন্ড আগে"),
             /* minute */ listOf("{0} মিনিট আগে", "{0} মিনিট আগে"),
             /* hour   */ listOf("{0} ঘণ্টা আগে", "{0} ঘণ্টা আগে"),
             /* day    */ listOf("{0} দিন আগে", "{0} দিন আগে"),
@@ -733,24 +733,24 @@ internal val cldrShortRelativeTimePatterns: Map<String, RelativeTimePatterns> = 
         ),
     ),
     "vi" to RelativeTimePatterns(
-        categories = listOf(PluralCategory.Other),
+        categories = listOf(PluralCategory.One, PluralCategory.Other),
         past = listOf(
-            /* second */ listOf("{0} giây trước"),
-            /* minute */ listOf("{0} phút trước"),
-            /* hour   */ listOf("{0} giờ trước"),
-            /* day    */ listOf("{0} ngày trước"),
-            /* week   */ listOf("{0} tuần trước"),
-            /* month  */ listOf("{0} tháng trước"),
-            /* year   */ listOf("{0} năm trước"),
+            /* second */ listOf("{0} giây trước", "{0} giây trước"),
+            /* minute */ listOf("{0} phút trước", "{0} phút trước"),
+            /* hour   */ listOf("{0} giờ trước", "{0} giờ trước"),
+            /* day    */ listOf("{0} ngày trước", "{0} ngày trước"),
+            /* week   */ listOf("{0} tuần trước", "{0} tuần trước"),
+            /* month  */ listOf("{0} tháng trước", "{0} tháng trước"),
+            /* year   */ listOf("{0} năm trước", "{0} năm trước"),
         ),
         future = listOf(
-            /* second */ listOf("sau {0} giây nữa"),
-            /* minute */ listOf("sau {0} phút nữa"),
-            /* hour   */ listOf("sau {0} giờ nữa"),
-            /* day    */ listOf("sau {0} ngày nữa"),
-            /* week   */ listOf("sau {0} tuần nữa"),
-            /* month  */ listOf("sau {0} tháng nữa"),
-            /* year   */ listOf("sau {0} năm nữa"),
+            /* second */ listOf("sau {0} giây nữa", "sau {0} giây nữa"),
+            /* minute */ listOf("sau {0} phút nữa", "sau {0} phút nữa"),
+            /* hour   */ listOf("sau {0} giờ nữa", "sau {0} giờ nữa"),
+            /* day    */ listOf("sau {0} ngày nữa", "sau {0} ngày nữa"),
+            /* week   */ listOf("sau {0} tuần nữa", "sau {0} tuần nữa"),
+            /* month  */ listOf("sau {0} tháng nữa", "sau {0} tháng nữa"),
+            /* year   */ listOf("sau {0} năm nữa", "sau {0} năm nữa"),
         ),
     ),
     "el" to RelativeTimePatterns(
@@ -972,7 +972,7 @@ internal val cldrShortRelativeTimePatterns: Map<String, RelativeTimePatterns> = 
             /* day    */ listOf("pred {0} dnevom", "pred {0} dnevoma", "pred {0} dnevi", "pred {0} dnevi"),
             /* week   */ listOf("pred {0} ted.", "pred {0} ted.", "pred {0} ted.", "pred {0} ted."),
             /* month  */ listOf("pred {0} mes.", "pred {0} mes.", "pred {0} mes.", "pred {0} mes."),
-            /* year   */ listOf("pred {0} letom", "pred {0} letoma", "pred {0} leti", "pred {0} leti"),
+            /* year   */ listOf("pred {0} l.", "pred {0} l.", "pred {0} leti", "pred {0} leti"),
         ),
         future = listOf(
             /* second */ listOf("čez {0} s", "čez {0} s", "čez {0} s", "čez {0} s"),
@@ -1239,7 +1239,7 @@ internal val cldrShortRelativeTimePatterns: Map<String, RelativeTimePatterns> = 
     "he" to RelativeTimePatterns(
         categories = listOf(PluralCategory.One, PluralCategory.Two, PluralCategory.Other),
         past = listOf(
-            /* second */ listOf("לפני שנ׳ ({0})", "לפני שתי שנ׳", "לפני {0} שנ׳"),
+            /* second */ listOf("לפני שני׳ ({0})", "לפני שתי שני׳", "לפני {0} שני׳"),
             /* minute */ listOf("לפני דק׳ ({0})", "לפני {0} דק׳", "לפני {0} דק׳"),
             /* hour   */ listOf("לפני שע׳ ({0})", "לפני שעתיים ({0})", "לפני {0} שע׳"),
             /* day    */ listOf("לפני יום אחד ({0})", "לפני יומיים ({0})", "לפני {0} ימים"),
@@ -1248,7 +1248,7 @@ internal val cldrShortRelativeTimePatterns: Map<String, RelativeTimePatterns> = 
             /* year   */ listOf("לפני שנה ({0})", "לפני שנתיים ({0})", "לפני {0} שנים"),
         ),
         future = listOf(
-            /* second */ listOf("בעוד שנ׳ ({0})", "בעוד {0} שנ׳", "בעוד {0} שנ׳"),
+            /* second */ listOf("בעוד שני׳ ({0})", "בעוד {0} שני׳", "בעוד {0} שני׳"),
             /* minute */ listOf("בעוד דק׳ ({0})", "בעוד {0} דק׳", "בעוד {0} דק׳"),
             /* hour   */ listOf("בעוד שעה ({0})", "בעוד שעתיים ({0})", "בעוד {0} שע׳"),
             /* day    */ listOf("בעוד יום אחד ({0})", "בעוד יומיים ({0})", "בעוד {0} ימים"),
@@ -1470,22 +1470,22 @@ internal val cldrShortRelativeTimePatterns: Map<String, RelativeTimePatterns> = 
     "az" to RelativeTimePatterns(
         categories = listOf(PluralCategory.One, PluralCategory.Other),
         past = listOf(
-            /* second */ listOf("{0} saniyə öncə", "{0} saniyə öncə"),
-            /* minute */ listOf("{0} dəqiqə öncə", "{0} dəqiqə öncə"),
-            /* hour   */ listOf("{0} saat öncə", "{0} saat öncə"),
-            /* day    */ listOf("{0} gün öncə", "{0} gün öncə"),
-            /* week   */ listOf("{0} həftə öncə", "{0} həftə öncə"),
-            /* month  */ listOf("{0} ay öncə", "{0} ay öncə"),
-            /* year   */ listOf("{0} il öncə", "{0} il öncə"),
+            /* second */ listOf("{0} san əvvəl", "{0} san əvvəl"),
+            /* minute */ listOf("{0} dəq əvvəl", "{0} dəq əvvəl"),
+            /* hour   */ listOf("{0} st əvvəl", "{0} st əvvəl"),
+            /* day    */ listOf("{0} gün əvvəl", "{0} gün əvvəl"),
+            /* week   */ listOf("{0} hft əvvəl", "{0} hft əvvəl"),
+            /* month  */ listOf("{0} ay əvvəl", "{0} ay əvvəl"),
+            /* year   */ listOf("{0} il əvvəl", "{0} il əvvəl"),
         ),
         future = listOf(
-            /* second */ listOf("{0} saniyə ərzində", "{0} saniyə ərzində"),
-            /* minute */ listOf("{0} dəqiqə ərzində", "{0} dəqiqə ərzində"),
-            /* hour   */ listOf("{0} saat ərzində", "{0} saat ərzində"),
-            /* day    */ listOf("{0} gün ərzində", "{0} gün ərzində"),
-            /* week   */ listOf("{0} həftə ərzində", "{0} həftə ərzində"),
-            /* month  */ listOf("{0} ay ərzində", "{0} ay ərzində"),
-            /* year   */ listOf("{0} il ərzində", "{0} il ərzində"),
+            /* second */ listOf("{0} san sonra", "{0} san sonra"),
+            /* minute */ listOf("{0} dəq sonra", "{0} dəq sonra"),
+            /* hour   */ listOf("{0} st sonra", "{0} st sonra"),
+            /* day    */ listOf("{0} gün sonra", "{0} gün sonra"),
+            /* week   */ listOf("{0} hft sonra", "{0} hft sonra"),
+            /* month  */ listOf("{0} ay sonra", "{0} ay sonra"),
+            /* year   */ listOf("{0} il sonra", "{0} il sonra"),
         ),
     ),
     "uz" to RelativeTimePatterns(
@@ -1665,7 +1665,7 @@ internal val cldrShortRelativeTimePatterns: Map<String, RelativeTimePatterns> = 
             /* day    */ listOf("{0} দিন আগে", "{0} দিন আগে"),
             /* week   */ listOf("{0} সপ্তাহ আগে", "{0} সপ্তাহ আগে"),
             /* month  */ listOf("{0} মাস আগে", "{0} মাস আগে"),
-            /* year   */ listOf("{0} বছর পূর্বে", "{0} বছর পূর্বে"),
+            /* year   */ listOf("{0} বছর আগে", "{0} বছর আগে"),
         ),
         future = listOf(
             /* second */ listOf("{0} সেকেন্ডে", "{0} সেকেন্ডে"),

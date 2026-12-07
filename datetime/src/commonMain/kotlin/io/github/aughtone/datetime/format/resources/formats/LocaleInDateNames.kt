@@ -1,7 +1,7 @@
 package io.github.aughtone.datetime.format.resources.formats
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Generated from Unicode CLDR 48.0.0 by tools/cldr/format-names.mjs — do not edit by
+// Generated from Unicode CLDR 49.0.0 by tools/cldr/format-names.mjs — do not edit by
 // hand; change the generator and run it again.
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -23,6 +23,10 @@ internal class InDateNames(
 
 /** In-date names keyed by language code, for the languages whose in-date names differ. */
 internal val localeInDateNames: Map<String, InDateNames> = mapOf(
+    "az" to InDateNames(
+        monthsFull = listOf("yanvar", "fevral", "mart", "aprel", "may", "iyun", "iyul", "avqust", "sentyabr", "oktyabr", "noyabr", "dekabr"),
+        monthsAbbreviated = listOf("yan", "fev", "mar", "apr", "may", "iyn", "iyl", "avq", "sen", "okt", "noy", "dek"),
+    ),
     "cs" to InDateNames(
         monthsFull = listOf("ledna", "února", "března", "dubna", "května", "června", "července", "srpna", "září", "října", "listopadu", "prosince"),
         monthsAbbreviated = listOf("led", "úno", "bře", "dub", "kvě", "čvn", "čvc", "srp", "zář", "říj", "lis", "pro"),

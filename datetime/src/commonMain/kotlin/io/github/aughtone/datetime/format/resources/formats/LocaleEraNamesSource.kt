@@ -107,8 +107,8 @@ internal val localeEraNamesSource by lazy {
             abbreviated = EraNames(bce = "v.C.", ce = "n.C.")
         ) },
         "az" to lazy { EraNamesData(
-            full = EraNames(bce = "eramızdan əvvəl", ce = "yeni era"),
-            abbreviated = EraNames(bce = "e.ə.", ce = "y.e.")
+            full = EraNames(bce = "eramızdan əvvəl", ce = "bizim era"),
+            abbreviated = EraNames(bce = "e.ə.", ce = "b.e.")
         ) },
         "be" to lazy { EraNamesData(
             full = EraNames(bce = "да нараджэння Хрыстова", ce = "ад нараджэння Хрыстова"),

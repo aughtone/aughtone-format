@@ -77,11 +77,11 @@ ObservedIslamicCalendar.predictMonthStart(1445, 9, 21.4225, 39.8262, TimeZone.of
 
 **A leap month is the month it follows, with `isLeapMonth` set — RFC 7529's `5L`.** The Hebrew Adar I, inserted after Shevat (5) in a leap year, is `month = 5, isLeapMonth = true`; Adar, or Adar II in a leap year, is month 6, and Nisan is 7. Symptom: Nisan reported as month 8, or a "13th month" in a Hebrew year — that is a different numbering, not this one.
 
-**Converting from an ISO date returns a `CalendarResult`, not a date.** `Resolved` carries the `CalendarDate`; `Unresolved` carries a reason, for a date the calendar cannot place (a Japanese date before the first era). Symptom: a `when` that does not compile without both branches — handle `Unresolved`.
+**Converting from an ISO date returns a `CalendarResult`, not a date.** `Resolved` carries the `CalendarDate`; `Unresolved` carries a reason, for a date the calendar cannot place (a Japanese date before Meiji, the first era it has). Symptom: a `when` that does not compile without both branches — handle `Unresolved`.
 
 **A date that does not exist converts to `null`; nothing throws.** `CalendarDate` can describe the 30th day of a 29-day month, a leap month in a year without one, or Heisei 1 on 7 January (Heisei began on the 8th): `toLocalDate()` is `null` for each, and `daysInMonth` is `null` for a month that does not exist.
 
-**Japanese dates need their era.** `year` counts from 1 within the era, and `era` is CLDR's code ("reiwa", "heisei", "showa", "taisho", "meiji"; earlier eras, which CLDR does not name, are their CLDR number as a string). A Japanese `CalendarDate` without `era` converts to `null`. Every other calendar ignores `era`.
+**Japanese dates need their era.** `year` counts from 1 within the era, and `era` is CLDR's code: "reiwa", "heisei", "showa", "taisho" or "meiji". There is no era before Meiji, which begins on 23 October 1868. A Japanese `CalendarDate` without `era` converts to `null`. Every other calendar ignores `era`.
 
 **Years run on one continuous axis.** The year before year 1 is 0, then -1: in the Republic of China calendar 1911 is year 0, not "1 before Minguo". The Ethiopic Amete Alem calendar (`ethioaa`) counts the Amete Mihret years plus 5500.
 
@@ -99,9 +99,11 @@ ObservedIslamicCalendar.predictMonthStart(1445, 9, 21.4225, 39.8262, TimeZone.of
 
 **Thirteen months in Coptic and Ethiopic years.** Twelve months of 30 days and a 13th of 5, or 6 in a leap year.
 
-**Before 1873, Japanese era boundaries are a convention.** CLDR writes earlier era starts with the lunisolar month and day of the time; a date is placed by comparing year, month and day as written against the proleptic Gregorian date, as ICU does with its own calendar.
+**Before 1873, Japanese era boundaries are a convention.** CLDR writes the start of Meiji with the lunisolar month and day of the time; a date is placed by comparing year, month and day as written against the proleptic Gregorian date, as ICU does with its own calendar.
 
 ## What moved, and what it used to be called
+
+**Changed in 4.5.0: the Japanese calendar begins at Meiji.** The era list follows Unicode CLDR 49, which no longer publishes the eras before Meiji. A date before 23 October 1868 converts to `Unresolved`, where it was placed in an older era whose code was a number as a string (`"0"` to `"231"`); a `CalendarDate` carrying one of those codes converts to `null`. The five eras from Meiji on are unchanged.
 
 **New in 4.2.1.** This module did not exist before 4.2.1; there is no earlier API to migrate from, and no calendar arithmetic elsewhere in `aughtone-format`. It depends on `io.github.aughtone:format-astronomy` for the new moons and solar terms of the Chinese and Korean calendars and for crescent predictions.
 

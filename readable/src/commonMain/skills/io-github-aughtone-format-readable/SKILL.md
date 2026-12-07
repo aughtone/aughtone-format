@@ -171,6 +171,15 @@ The `geo`/`quantitative` families split by package: `Coordinates` extensions are
 
 **New in 4.5.0: `Duration.formatReadableClock`, in `io.github.aughtone.readable.duration`.** `"1:05"` for 65 seconds and `"1:02:03"` from one hour, for a timer or a track length. Hours count past 24 (`"25:00:03"`), the value is cut to the whole second and not rounded, the sign is dropped, and the separator is the locale's: a full stop in Danish, Finnish and Indonesian (`"1.02.03"`).
 
+**Output changed in 4.5.0: the bundled data is Unicode CLDR 49,** up from CLDR 48. Most locales read as before; these do not, and a literal written for an earlier version no longer matches:
+
+- Numbers: Galician groups digits with a no-break space (`"1 234 567,89"`, U+00A0, was `"1.234.567,89"`); Urdu writes the Arabic percent sign U+066A, which `Separators.Ascii` turns back into `%`; Afrikaans compact forms end in a period (`"1,5 m."`); Tamil compact numbers read `"1.5M"`.
+- Money: English in a eurozone country writes a currency other than the euro the country's way, `"1.234,56 US$"` in `en-DE` (was `"US$1,234.56"`); the euro there is unchanged. Tamil groups in thousands with a space after the symbol.
+- Durations and relative times: a Vietnamese hour is `"5 tiếng"` (was `"5 giờ"`); Bengali writes the past with `"আগে"`; Kannada, Tamil and Marathi unit words, and Hebrew, Slovenian and Azerbaijani short phrases, follow CLDR's new wording. The Urdu "Yesterday" label is `"کل"`.
+- Lists: Hindi has no comma before `"और"`, and a Hebrew `ListType.Unit` list is joined with commas alone.
+- `formatReadableFieldsRange` and `formatReadableFields` take `format-datetime`'s changes: Canadian English follows US English (`"June 1 – 3"`), and Russian ranges use an em dash.
+- `ordinalCategoryFor` returns `Few` for Afrikaans 2 to 19 in each hundred, and `One`, `Two` and `Few` for Bulgarian, where both returned `Other` for every number. `formatReadableOrdinal` writes what it wrote.
+
 **New in 4.5.0: `scale` on `formatReadableDataSize`,** with `DataSizeScale.Binary` (the default, and what every earlier version wrote) and `DataSizeScale.Decimal`. Code written for earlier versions divides by a power of 1,000 itself and appends `"MB"` to a formatted number.
 
 **Output changed in 4.4.0: number separators and signs come from Unicode CLDR.** Same calls, different bytes:

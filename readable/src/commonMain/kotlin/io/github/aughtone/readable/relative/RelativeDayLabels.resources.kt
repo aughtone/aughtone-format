@@ -5,7 +5,7 @@ package io.github.aughtone.readable.relative
  * configuration does not spell them out itself.
  *
  * The words are the Unicode CLDR relative-day names (the `day` field with offsets 0, 1 and -1),
- * with the first letter capitalised because the label always stands alone. CLDR version 48.0.
+ * with the first letter capitalised because the label always stands alone. CLDR version 49.0.
  */
 internal val cldrRelativeDayLabels: Map<String, List<String>> = mapOf(
     "et" to listOf("Täna", "Homme", "Eile"),
@@ -40,7 +40,7 @@ internal val cldrRelativeDayLabels: Map<String, List<String>> = mapOf(
     "ar" to listOf("اليوم", "غدًا", "أمس"),
     "he" to listOf("היום", "מחר", "אתמול"),
     "fa" to listOf("امروز", "فردا", "دیروز"),
-    "ur" to listOf("آج", "آئندہ کل", "گزشتہ کل"),
+    "ur" to listOf("آج", "آئندہ کل", "کل"),
     "th" to listOf("วันนี้", "พรุ่งนี้", "เมื่อวาน"),
     "ko" to listOf("오늘", "내일", "어제"),
     "ja" to listOf("今日", "明日", "昨日"),

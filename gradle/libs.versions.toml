@@ -20,8 +20,8 @@ androidx-startup = "1.2.0"
 aughtone-types = "4.4.0"
 aughtone-phonenumber = "0.0.5"
 # Test only: the ICU that Android, Apple platforms and the JVM format ranges with, as an oracle.
-# 78.x carries CLDR 48, the data the library bundles.
-icu4j = "78.3"
+# 79.x carries CLDR 49, the data the library bundles.
+icu4j = "79.1"
 
 [libraries]
 androidx-rules = { module = "androidx.test:rules", version.ref = "rules" }

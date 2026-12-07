@@ -497,8 +497,9 @@ private fun buildWrittenDurationFormatter(tag: String, locale: Locale, style: Re
                                    "秒","分钟","小时","天","周","个月","年"), "")
         "th" -> buildFormatter(locale, u2("วินาที","นาที","ชั่วโมง","วัน","สัปดาห์","เดือน","ปี",
                                    "วินาที","นาที","ชั่วโมง","วัน","สัปดาห์","เดือน","ปี"), " ")
-        "vi" -> buildFormatter(locale, u2("giây","phút","giờ","ngày","tuần","tháng","năm",
-                                   "giây","phút","giờ","ngày","tuần","tháng","năm"), " ")
+        // "tiếng" is an hour as a length of time; "giờ" is the hour on a clock.
+        "vi" -> buildFormatter(locale, u2("giây","phút","tiếng","ngày","tuần","tháng","năm",
+                                   "giây","phút","tiếng","ngày","tuần","tháng","năm"), " ")
         "iu" -> buildFormatter(locale, u4("ᓯᑲᓐᑎ","ᓯᑲᓐᑎᒃ","ᓯᑲᓐᑎᑦ","ᓯᑲᓐᑎᑦ",
                                    "ᒥᓂᑎ","ᒥᓂᑎᒃ","ᒥᓂᑎᑦ","ᒥᓂᑎᑦ",
                                    "ᐃᑲᕐᕋᖅ","ᐃᑲᕐᕋᒃ","ᐃᑲᕐᕋᐃᑦ","ᐃᑲᕐᕋᐃᑦ",

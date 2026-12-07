@@ -78,11 +78,17 @@ function shape(parts) {
 
 // Saturday 1 June 2024, 04:05:06 in Toronto: every number below ten, so padding shows.
 const sample = new Date("2024-06-01T08:05:06Z");
+// Cases left out because ICU's answer is not one to compare with. CLDR 49's German pattern for a
+// long month with a weekday and an era has the week-based year in it ("d MMMM Y G, E"), which
+// formatToParts has no part for: Node stops with a fatal error there. The library writes that
+// pattern with the calendar year; see tools/cldr/field-formats.mjs.
+const LEFT_OUT = ["de|GyMMMMEEEEd"];
 const lines = [];
 for (const key of keys) {
   // The Gregorian calendar, which Persian and Thai do not default to, and Latin digits.
   const tag = `${TAG[key] ?? key}-u-ca-gregory-nu-latn`;
   for (const skeleton of skeletons) {
+    if (LEFT_OUT.includes(`${key}|${skeleton}`)) continue;
     const parts = new Intl.DateTimeFormat(tag, optionsFor(skeleton)).formatToParts(sample);
     lines.push(`${key}|${skeleton}|${shape(parts)}`);
   }

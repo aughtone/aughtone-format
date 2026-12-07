@@ -175,6 +175,22 @@ fun ordinalCategoryFor(locale: Locale, n: Long): PluralCategory {
             if ((n10 == 1L || n10 == 2L) && n100 != 11L && n100 != 12L) PluralCategory.One else PluralCategory.Other
         }
 
+        // ── Afrikaans ────────────────────────────────────────────────
+        // "2de" to "19de", and the same in every hundred; every other number takes "ste".
+        "af" -> if ((n % 100).absoluteValue in 2L..19L) PluralCategory.Few else PluralCategory.Other
+
+        // ── Bulgarian ────────────────────────────────────────────────
+        "bg" -> {
+            val n10 = (n % 10).absoluteValue
+            val n100 = (n % 100).absoluteValue
+            when {
+                n10 == 1L && n100 != 11L -> PluralCategory.One
+                n10 == 2L && n100 != 12L -> PluralCategory.Two
+                (n10 == 3L || n10 == 4L) && n100 != 13L && n100 != 14L -> PluralCategory.Few
+                else -> PluralCategory.Other
+            }
+        }
+
         // ── Armenian / Georgian ───────────────────────────────────────────────
         "hy", "ka" -> if (n == 1L || n == -1L) PluralCategory.One else PluralCategory.Other
 

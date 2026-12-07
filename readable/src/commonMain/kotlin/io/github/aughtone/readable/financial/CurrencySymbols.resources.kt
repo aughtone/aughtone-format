@@ -1,7 +1,7 @@
 package io.github.aughtone.readable.financial
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Generated from Unicode CLDR 48.0 by tools/cldr/number-symbols.mjs — do not edit by
+// Generated from Unicode CLDR 49.0 by tools/cldr/number-symbols.mjs — do not edit by
 // hand; change the generator and run it again.
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -38,7 +38,7 @@ internal val englishCurrencySymbols: Map<String, String> = mapOf(
     "BZD" to "BZD|\$",
     "CAD" to "CA\$|\$",
     "CDF" to "CDF|CDF",
-    "CHF" to "CHF|CHF",
+    "CHF" to "CHF|Fr.",
     "CLP" to "CLP|\$",
     "CNY" to "CN\u00A5|\u00A5",
     "COP" to "COP|\$",
@@ -182,9 +182,9 @@ internal val englishCurrencySymbols: Map<String, String> = mapOf(
  * `"CODE|standard|narrow;…"`; a form left empty is the one the tag's parent shows.
  */
 internal val cldrCurrencySymbols: Map<String, String> = mapOf(
-    "af" to "BYN||\u0440.;CAD|CAD|;JPY|JP\u00A5|;MXN|MXN|;PHP|PHP|;RON||leu;THB|\u0E3F|;TWD||NT\$;USD|USD|;ZAR|R|",
+    "af" to "BYN||\u0440.;CAD|CAD|;CHF||fr;JPY|JP\u00A5|;MXN|MXN|;PHP|PHP|;RON||leu;THB|\u0E3F|;TWD||NT\$;USD|USD|;ZAR|R|",
     "af-NA" to "NAD|\$|",
-    "ar" to "AED|\u062F.\u0625.|\u062F.\u0625.;ARS||AR\$;AUD|AU\$|AU\$;BBD||BB\$;BHD|\u062F.\u0628.|\u062F.\u0628.;BMD||BM\$;BND||BN\$;BSD||BS\$;BYN||\u0440.;BZD||BZ\$;CAD||CA\$;CLP||CL\$;CNY||CN\u00A5;COP||CO\$;CUP||CU\$;DOP||DO\$;DZD|\u062F.\u062C.|\u062F.\u062C.;EGP|\u062C.\u0645.|;FJD||FJ\$;GBP|UK\u00A3|UK\u00A3;GYD||GY\$;HKD||HK\$;IQD|\u062F.\u0639.|\u062F.\u0639.;IRR|\u0631.\u0625.|\u0631.\u0625.;JMD||JM\$;JOD|\u062F.\u0623.|\u062F.\u0623.;JPY|JP\u00A5|JP\u00A5;KWD|\u062F.\u0643.|\u062F.\u0643.;KYD||KY\$;LBP|\u0644.\u0644.|;LRD||\$LR;LYD|\u062F.\u0644.|\u062F.\u0644.;MAD|\u062F.\u0645.|\u062F.\u0645.;MRU|\u0623.\u0645.|\u0623.\u0645.;MXN||MX\$;NZD||NZ\$;OMR|\u0631.\u0639.|\u0631.\u0639.;PHP|PHP|;QAR|\u0631.\u0642.|\u0631.\u0642.;SAR|\u0631.\u0633.|\u0631.\u0633.;SBD||SB\$;SDG|\u062C.\u0633.|\u062C.\u0633.;SRD||SR\$;SYP|\u0644.\u0633.|;THB|\u0E3F|;TND|\u062F.\u062A.|\u062F.\u062A.;TTD||TT\$;TWD||NT\$;USD|US\$|US\$;UYU||UY\$;YER|\u0631.\u064A.|\u0631.\u064A.",
+    "ar" to "AED|\u062F.\u0625.|\u062F.\u0625.;ARS||AR\$;AUD|AU\$|AU\$;BBD||BB\$;BHD|\u062F.\u0628.|\u062F.\u0628.;BMD||BM\$;BND||BN\$;BSD||BS\$;BYN||\u0440.;BZD||BZ\$;CAD||CA\$;CHF||Fr;CLP||CL\$;CNY||CN\u00A5;COP||CO\$;CUP||CU\$;DOP||DO\$;DZD|\u062F.\u062C.|\u062F.\u062C.;EGP|\u062C.\u0645.|;FJD||FJ\$;GBP|UK\u00A3|UK\u00A3;GYD||GY\$;HKD||HK\$;IQD|\u062F.\u0639.|\u062F.\u0639.;IRR|\u0631.\u0625.|\u0631.\u0625.;JMD||JM\$;JOD|\u062F.\u0623.|\u062F.\u0623.;JPY|JP\u00A5|JP\u00A5;KWD|\u062F.\u0643.|\u062F.\u0643.;KYD||KY\$;LBP|\u0644.\u0644.|;LRD||\$LR;LYD|\u062F.\u0644.|\u062F.\u0644.;MAD|\u062F.\u0645.|\u062F.\u0645.;MRU|\u0623.\u0645.|\u0623.\u0645.;MXN||MX\$;NZD||NZ\$;OMR|\u0631.\u0639.|\u0631.\u0639.;PHP|PHP|;QAR|\u0631.\u0642.|\u0631.\u0642.;SAR|\u0631.\u0633.|\u0631.\u0633.;SBD||SB\$;SDG|\u062C.\u0633.|\u062C.\u0633.;SRD||SR\$;SYP|\u0644.\u0633.|;THB|\u0E3F|;TND|\u062F.\u062A.|\u062F.\u062A.;TTD||TT\$;TWD||NT\$;USD|US\$|US\$;UYU||UY\$;YER|\u0631.\u064A.|\u0631.\u064A.",
     "ar-AE" to "BND||\$",
     "ar-DJ" to "DJF|Fdj|Fdj",
     "ar-ER" to "ERN|Nfk|Nfk",
@@ -197,7 +197,7 @@ internal val cldrCurrencySymbols: Map<String, String> = mapOf(
     "bg" to "AFN||Af;AMD||AMD;ARS||ARS;AUD|AUD|AUD;AZN||AZN;BBD||BBD;BDT||BDT;BGN|\u043B\u0432.|\u043B\u0432.;BMD||BMD;BND||BND;BRL|BRL|BRL;BSD||BSD;BZD||BZD;CAD|CAD|CAD;CLP||CLP;CNY|CNY|CNY;COP||COP;CRC||CRC;CUP||CUP;DOP||DOP;FJD||FJD;FKP||FKP;GBP|GBP|;GHS||GHS;GIP||GIP;GYD||GYD;HKD|HKD|HKD;ILS|ILS|ILS;INR|INR|INR;JMD||JMD;JPY|JPY|;KHR||KHR;KRW|KRW|KRW;KYD||KYD;KZT||KZT;LAK||LAK;LRD||LRD;MNT||MNT;MXN|MXN|MXN;NAD||NAD;NGN||NGN;NZD|NZD|NZD;PHP|PHP|PHP;PYG||PYG;RON||RON;SBD||SBD;SGD||SGD;SRD||SRD;SSP||SSP;TRY||TRY;TTD||TTD;TWD|TWD|TWD;UAH||UAH;USD|\u0449.\u0434.|;UYU||UYU;VND|VND|VND;XCD|XCD|",
     "ca" to "AUD|AU\$|;BRL|BRL|;BYN||\u0440.;CAD|CAD|;CNY|CNY|;MXN|MXN|;PHP|PHP|;THB|\u0E3F|;USD|USD|;XCD|XCD|;XCG|XCG|XCG",
     "cs" to "AUD|AU\$|;BYN||\u0440.;CZK|K\u010D|;ILS|ILS|;INR|INR|;JPY|JP\u00A5|;PHP|PHP|;RON||L;TWD||NT\$;USD|US\$|;VND|VND|",
-    "da" to "AUD|AU\$|;BYN||Br.;DKK|kr.|kr.;ISK||kr.;JPY|JP\u00A5|;NOK||kr.;PHP|PHP|;RON||L;SEK||kr.;THB|\u0E3F|;TWD||NT\$;USD|US\$|",
+    "da" to "AUD|AU\$|;BYN||Br.;CAD|CAD|;DKK|kr.|kr.;ISK||kr.;JPY|JP\u00A5|;NOK||kr.;PHP|PHP|;RON||L;SEK||kr.;THB|\u0E3F|;TWD||NT\$;USD|USD|",
     "de" to "AUD|AU\$|;BYN||\u0440.;CUC||Cub\$;FKP||Fl\u00A3;GHS||\u20B5;GNF||F.G.;KMF||FC;PHP|PHP|;RON||L;RWF||F.Rw;SYP||SYP;THB|\u0E3F|;TWD||NT\$;ZMW||K",
     "de-CH" to "EUR|EUR|EUR",
     "de-LI" to "EUR|EUR|",
@@ -338,11 +338,11 @@ internal val cldrCurrencySymbols: Map<String, String> = mapOf(
     "es-US" to "EGP||E\u00A3;EUR|EUR|;JPY|\u00A5|;RON||lei;THB|THB|;USD|\$|;VND|VND|",
     "es-UY" to "EGP||E\u00A3;EUR|EUR|;FKP||FK\u00A3;SSP||SD\u00A3;SYP||S\u00A3;THB|THB|;UYU|\$|;VND|VND|",
     "es-VE" to "EGP||E\u00A3;EUR|EUR|;FKP||FK\u00A3;SSP||SD\u00A3;SYP||S\u00A3;THB|THB|;USD|USD|;VES|Bs.S|Bs.S;VND|VND|",
-    "et" to "AUD|AU\$|;PHP|PHP|;THB|\u0E3F|;TWD||NT\$",
+    "et" to "AUD|AU\$|;CHF||Fr;PHP|PHP|;THB|\u0E3F|;TWD||NT\$",
     "eu" to "BYN||\u0440.;JPY|JP\u00A5|;PHP|PHP|;THB|\u0E3F|;TWD||NT\$;USD|US\$|",
-    "fa" to "AFN|\u060B|;BYN||Br;CAD|\$CA|;CNY|\u00A5CN|;HKD|\$HK|;IRR|\u0631\u06CC\u0627\u0644|\u0631\u06CC\u0627\u0644;MXN|\$MX|;NZD|\$NZ|;PHP|PHP|;THB|\u0E3F|;XCD|\$EC|;XOF|\u0641\u0631\u0627\u0646\u06A9\u202FCFA|\u0641\u0631\u0627\u0646\u06A9\u202FCFA",
+    "fa" to "AFN|\u060B|;BYN||Br;CAD|\$CA|;CNY|\u00A5CN|;HKD|\$HK|;IRR|\u0631\u06CC\u0627\u0644|\u0631\u06CC\u0627\u0644;MXN|\$MX|;NZD|\$NZ|;PHP|PHP|;THB|\u0E3F|;XCD|\$EC|;XCG|XCG|XCG;XOF|\u0641\u0631\u0627\u0646\u06A9\u202FCFA|\u0641\u0631\u0627\u0646\u06A9\u202FCFA",
     "fi" to "AOA||AOA;ARS||ARS;AUD|AUD|AUD;BAM||BAM;BBD||BBD;BDT||BDT;BMD||BMD;BND||BND;BOB||BOB;BRL|BRL|BRL;BSD||BSD;BWP||BWP;BZD||BZD;CAD|CAD|CAD;CLP||CLP;CNY|CNY|CNY;COP||COP;CRC||CRC;CUC||CUC;CUP||CUP;CZK||CZK;DKK||DKK;DOP||DOP;EGP||EGP;FJD||FJD;FKP||FKP;GEL||GEL;GIP||GIP;GNF||GNF;GTQ||GTQ;GYD||GYD;HKD|HKD|HKD;HNL||HNL;HRK||HRK;HUF||HUF;IDR||IDR;ILS|ILS|ILS;INR|INR|INR;ISK||ISK;JMD||JMD;KHR||KHR;KMF||KMF;KPW||KPW;KRW|KRW|KRW;KYD||KYD;KZT||KZT;LAK||LAK;LBP||LBP;LKR||LKR;LRD||LRD;MGA||MGA;MMK||MMK;MNT||MNT;MUR||MUR;MXN|MXN|MXN;MYR||MYR;NAD||NAD;NGN||NGN;NIO||NIO;NOK||NOK;NPR||NPR;NZD|NZD|NZD;PHP|PHP|PHP;PKR||PKR;PLN||PLN;PYG||PYG;RON||RON;RWF||RWF;SBD||SBD;SEK||SEK;SGD||SGD;SHP||SHP;SRD||SRD;SSP||SSP;STN||STD;SYP||SYP;THB||THB;TOP||TOP;TRY||TRY;TTD||TTD;TWD|TWD|TWD;UAH||UAH;UYU||UYU;VND|VND|VND;XCD|XCD|XCD;XPF|XPF|XPF;ZAR||ZAR;ZMW||ZMW",
-    "fr" to "ARS|\$AR|;AUD|\$AU|;BMD|\$BM|;BND|\$BN|;BYN||\u0440.;BZD|\$BZ|;CAD|\$CA|;CLP|\$CL|;CNY|CNY|;COP|\$CO|;EGP||\u00A3E;FJD|\$FJ|;FKP|\u00A3FK|;GBP|\u00A3GB|;GIP|\u00A3GI|;HKD|HKD|;JPY|JPY|;KMF||FC;LBP|\u00A3LB|\u00A3L;MXN|\$MX|;NAD|\$NA|;NIO||\$C;NZD|\$NZ|;PHP|PHP|;RON||L;RWF||FR;SBD|\$SB|;SGD|\$SG|;SRD|\$SR|;TOP||\$T;TTD|\$TT|;TWD|TWD|NT\$;USD|\$US|;UYU|\$UY|;WST|\$WS|\$WS;XCD|XCD|;XPF|FCFP|FCFP;ZMW||Kw",
+    "fr" to "ARS|\$AR|;AUD|\$AU|;BMD|\$BM|;BND|\$BN|;BYN||\u0440.;BZD|\$BZ|;CAD|\$CA|;CHF||fr.;CLP|\$CL|;CNY|CNY|;COP|\$CO|;EGP||\u00A3E;FJD|\$FJ|;FKP|\u00A3FK|;GBP|\u00A3GB|;GIP|\u00A3GI|;HKD|HKD|;JPY|JPY|;KMF||FC;LBP|\u00A3LB|\u00A3L;MXN|\$MX|;NAD|\$NA|;NIO||\$C;NZD|\$NZ|;PHP|PHP|;RON||L;RWF||FR;SBD|\$SB|;SGD|\$SG|;SRD|\$SR|;TOP||\$T;TTD|\$TT|;TWD|TWD|NT\$;USD|\$US|;UYU|\$UY|;WST|\$WS|\$WS;XCD|XCD|;XPF|FCFP|FCFP;ZMW||Kw",
     "fr-BI" to "BIF|FBu|FBu",
     "fr-CA" to "ARS|ARS|;AUD|\$\u00A0AU|;BMD|BMD|;BND|BND|;BYN||Br;BZD|BZD|;CAD|\$|;CLP|CLP|;CNY|CN\u00A5|;COP|COP|;FJD|FJD|;FKP|FKP|;GBP|\u00A3|;GEL||GEL;GIP|GIP|;HKD|\$\u00A0HK|;ILS|ILS|;INR|INR|;JPY|\u00A5|;KMF||CF;KRW|KRW|;LBP|LBP|;MXN|MXN|;NAD|NAD|;NIO||C\$;NZD|\$\u00A0NZ|;SBD|SBD|;SGD|\$\u00A0SG|;SRD|SRD|;TTD|TTD|;USD|\$\u00A0US|;UYU|UYU|;VND|VND|;WST|WST|WST;XAF|XAF|XAF;XOF|XOF|XOF;XPF|XPF|XPF;ZMW||ZK",
     "fr-CD" to "CDF|FC|FC",
@@ -382,7 +382,7 @@ internal val cldrCurrencySymbols: Map<String, String> = mapOf(
     "ms-ID" to "IDR|Rp|",
     "ms-SG" to "SGD|\$|",
     "nb" to "AUD|AUD|;BRL|BRL|;BYN||\u0440.;CAD|CAD|;CNY|CNY|;HKD|HKD|;ILS|ILS|;INR|INR|;JPY|JPY|;KRW|KRW|;MXN|MXN|;NOK|kr|;NZD|NZD|;PHP|PHP|;RON||L;TWD|TWD|NT\$;USD|USD|;VND|VND|;XAF|XAF|XAF;XCD|XCD|;XPF|XPF|XPF",
-    "nl" to "AUD|AU\$|;BYN||\u0440.;CAD|C\$|;FJD|FJ\$|;JPY|JP\u00A5|;PHP|PHP|;SBD|SI\$|;THB|\u0E3F|;TWD||NT\$;USD|US\$|;XCG||Cg;XPF|XPF|XPF;ZWG|ZiG|ZiG",
+    "nl" to "AUD|AU\$|;BYN||Br;CAD|C\$|;FJD|FJ\$|;JPY|JP\u00A5|;PHP|PHP|;SBD|SI\$|;THB|\u0E3F|;TWD||NT\$;USD|US\$|;XCG||Cg;XPF|XPF|XPF;ZWG|ZiG|ZiG",
     "nl-AW" to "AWG|Afl.|Afl.",
     "nl-BQ" to "USD|\$|",
     "nl-CW" to "ANG|NAf.|NAf.",

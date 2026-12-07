@@ -57,17 +57,14 @@ class FieldRangeCldrTest {
      */
     private val knownDifferences: Map<String, String> = buildMap {
         // ICU writes the weekday of a one-day range of times in its stand-alone form ("sáb",
-        // "lau", "сб"); the library keeps the form its single value of the same fields uses.
-        for (key in listOf("es", "nn")) for (skeleton in listOf("Ehm", "EHm")) for (end in listOf("17:00", "11:30", "09:30")) {
-            put("$key $skeleton 2024-06-01T09:00–2024-06-01T$end", "stand-alone weekday")
+        // "сб"); the library keeps the form its single value of the same fields uses.
+        for (skeleton in listOf("Ehm", "EHm")) for (end in listOf("17:00", "11:30", "09:30")) {
+            put("es $skeleton 2024-06-01T09:00–2024-06-01T$end", "stand-alone weekday")
         }
         for (end in listOf("17:00", "11:30", "09:30")) put("kk EHm 2024-06-01T09:00–2024-06-01T$end", "stand-alone weekday")
         // Across years ICU shortens the Russian weekday in its fallback ("сб"); the library keeps
         // the requested full weekday.
         put("ru MMMMEEEEd 2024-06-01T09:00–2025-06-01T09:00", "fallback weekday width")
-        // ICU widens Australian English months a year apart to full names; the library keeps the
-        // requested abbreviation.
-        put("en-AU MMM 2024-06-01T09:00–2025-06-01T09:00", "fallback month width")
     }
 
     private fun tagOf(key: String): String = when (key) {
