@@ -30,7 +30,9 @@ kotlin {
     android {
         namespace = "io.github.aughtone.datetime.format.native"
         compileSdk {
-            version = release(libs.versions.android.compileSdk.get().toInt())
+            version = release(libs.versions.android.compileSdk.get().toInt()) {
+                minorApiLevel = libs.versions.android.compileSdkMinor.get().toInt()
+            }
         }
     }
     @OptIn(ExperimentalWasmDsl::class)

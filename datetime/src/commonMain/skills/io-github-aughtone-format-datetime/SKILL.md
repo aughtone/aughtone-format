@@ -16,7 +16,7 @@ description: >-
   pattern strings such as "yyyy-MM-dd"; and not a parser.
 license: Apache-2.0
 metadata:
-  version: "4.4.0"
+  version: "4.5.0"
   repository: https://github.com/aughtone/aughtone-format
 ---
 
@@ -28,7 +28,7 @@ Formatting a date or time for display, by *style* rather than by pattern string,
 
 It formats `kotlinx.datetime` `LocalDate`/`LocalTime`/`LocalDateTime`, `kotlin.time.Instant`, and nullable `Pair` ranges, and offers `Long`-epoch-millis conversions into those types.
 
-**Called from Kotlin only.** The library publishes Kotlin Multiplatform artifacts (common, JVM, Android, iOS, macOS, Linux, JavaScript and Wasm); there is no separate Swift or JavaScript API.
+**Called from Kotlin only.** The library publishes Kotlin Multiplatform artifacts (common, JVM, Android, iOS, macOS, Linux, Windows, JavaScript and Wasm); there is no separate Swift or JavaScript API.
 
 ## How it is meant to be used
 
@@ -88,7 +88,7 @@ Month.MARCH.displayName(TextWidth.Abbreviated, localeFor("en")!!)   // "Mar"
 
 **No style shows the era unless asked.** `DateTimeStyle.Full` is "Saturday, January 12, 1952"; pass `showEra = true` (on `LocalDate.format`, `LocalDateTime.format` and `Instant.format`) for the locale's abbreviation, "… 1952 CE", or `eraNames = EraNames(bce = …, ce = …)` for words of your own, which also shows it. A date before year 1 always shows its era, at every style, with the year counted from one ("January 1, 501 BCE"): without it the year would read as one of the common era. Symptom: an unexpected "BCE" on an ancient date, or a missing era you expected from `Full`.
 
-**Some locales default to native digits, and Arabic's depend on the region.** With `numberingSystem = null` the digits are CLDR's default for the locale: native for Persian (`fa`), Bengali (`bn`), Marathi (`mr`) and Urdu in India (`ur-IN`); Arabic-Indic for Arabic in Egypt, Saudi Arabia, Iraq, Jordan and the other regions that write them, but Latin for bare `ar`, the UAE and the Maghreb; Latin for Hindi, Thai and Urdu in Pakistan. Symptom: non-ASCII digits for `ar-EG` but not for `ar` — force a system with `numberingSystem = NumberingSystem.LATN` (or `DEVA`, `THAI`, `ARAB`, …).
+**Some locales default to native digits, and Arabic's depend on the region.** With `numberingSystem = null` the digits are CLDR's default for the locale: native for Persian (`fa`), Bengali outside India (`bn`; `bn-IN` writes Latin digits), Marathi (`mr`) and Urdu in India (`ur-IN`); Arabic-Indic for Arabic in Egypt, Saudi Arabia, Iraq, Jordan and the other regions that write them, but Latin for bare `ar`, the UAE and the Maghreb; Latin for Hindi, Thai and Urdu in Pakistan. Symptom: non-ASCII digits for `ar-EG` but not for `ar` — force a system with `numberingSystem = NumberingSystem.LATN` (or `DEVA`, `THAI`, `ARAB`, …).
 
 **`is24HourFormat` detection differs by platform — pass it explicitly for reproducible output.** The default probes the platform: it is a real system setting on Android (needs the app `Context`, wired via `androidx.startup`) and on iOS, and on JS and Wasm it is the hour cycle `Intl` resolves for the browser's own locale. On the JVM there is no detection at all — it uses the CLDR convention for the `locale` you pass: 12-hour for `en`, `en-US`, `es-MX`, `ko`, `hi`; 24-hour for `en-GB`, `de`, `fr`. A language it does not know follows its region (12-hour in the US, Canada, Australia, India, Mexico and a few others) and is otherwise 24-hour. So off the JVM the *device* decides and the `locale` argument does not. Symptom: the same locale renders 12- vs 24-hour differently across targets — supply `is24HourFormat = true/false` when determinism matters.
 
@@ -98,9 +98,24 @@ Month.MARCH.displayName(TextWidth.Abbreviated, localeFor("en")!!)   // "Mar"
 
 **These `Instant`s are `kotlin.time.Instant`, not `kotlinx.datetime.Instant`.** The `Instant` and `Pair<Instant?, Instant?>` APIs use the standard library's `kotlin.time.Instant`. Symptom: a type mismatch when you pass a `kotlinx.datetime.Instant`.
 
-**No bundled pattern throws.** `None`/`None` yields `""`, and there are no `@Throws` and no deprecated symbols in this module. Two things outside the patterns can still throw: the default `locale = Locale.current` throws `IllegalArgumentException` if the platform reports no locale at all, and an `Instant` outside the range `LocalDateTime` can hold throws from kotlinx-datetime when it is converted.
+**No bundled pattern throws.** `None`/`None` yields `""`, and there are no `@Throws` and no deprecated symbols in this module. Two things outside the patterns can still throw: the default `locale = Locale.current` throws `IllegalArgumentException` if the platform reports no locale at all (on Linux a process whose environment names none, `LANG` unset or `C`, reads `en-US` and does not throw), and an `Instant` outside the range `LocalDateTime` can hold throws from kotlinx-datetime when it is converted.
 
 ## What moved, and what it used to be called
+
+**Output changed in 4.5.0: the bundled data is Unicode CLDR 49,** up from CLDR 48. Most locales read as before; these do not, and a literal written for an earlier version no longer matches:
+
+- Canadian English (`en-CA`) follows US English in ranges and chosen fields, where it followed international English: `"June 1 – 3"` with spaces round the dash (was `"June 1–3"`). Its four date styles are unchanged.
+- Russian ranges are joined with an em dash, U+2014: `"3—5 марта 2024 г."` (was an en dash). Code that splits a range on `'–'` finds nothing in Russian; do not split on the dash at all, since each locale has its own.
+- Azerbaijani: `DateTimeStyle.Full` leads with the weekday (`"Şənbə, 1 iyun 2024"`), `DayOfWeek.displayName` and `Month.displayName` are capitalised (`"Şənbə"`, `"İyun"`, with the dotted capital), and the era reads `"b.e."`.
+- Armenian `Long` and `Medium` dates lead with the year (`"2024 թ. հունիսի 1"`); Indonesian `Short` dates are unpadded (`"1/6/24"`); a Thai `Short` time ends in `"น."`.
+- Spanish in Argentina, Chile, Paraguay and Uruguay defaults to the 24-hour clock where no platform setting says otherwise, and Bengali in India to Latin digits.
+- The Windows zone names `"Alberta Standard Time"`, `"British Columbia Standard Time"` and `"Manitoba Standard Time"` are mapped.
+
+Inuktitut keeps the patterns it had: CLDR 49 no longer publishes any for it.
+
+**New in 4.5.0: a Windows native target (`mingwX64`), and `TimeZone.ofIanaIdOrNull` and `TimeZone.ofWindowsNameOrNull`.** Kotlin/Native on Windows knows seven zones by an older identifier only, so `TimeZone.of("Asia/Kolkata")` throws there, as do `"Europe/Kyiv"`, `"America/Argentina/Buenos_Aires"`, `"America/Nuuk"`, `"Asia/Yangon"`, `"Asia/Kathmandu"` and `"America/Indiana/Indianapolis"`. `TimeZone.ofIanaIdOrNull(id)` opens a zone by whichever of its names the runtime knows, and `TimeZone.ofWindowsNameOrNull(name, territory)` does the same from a Windows name. Use them for an identifier from a server, a file or `ianaIdForWindowsName`, in place of `TimeZone.of`, in code that runs on Windows. Both return `null` and never throw. The zone they return may carry the older identifier; `displayName` and `windowsNameForIanaId` read it the same.
+
+**On Kotlin/Native for Linux and Windows there are no platform zone names.** `TimeZone.displayName` gives the library's English name in every language for the zones it lists (`"Eastern Standard Time"`, `"India Standard Time"`) and the UTC offset (`"+06:00"`) for any other zone; `genericDisplayName` gives the city of the identifier (`"Toronto"`). The 12 or 24 hour clock comes from the locale, not from a system setting. The JVM, Android, Apple platforms and browsers are unchanged.
 
 **New in 4.3.0: Canadian Indigenous locales are found, and written in English.** `localeFor` now returns locales for Cree, Ojibwe, Mi'kmaq, Mohawk and 21 more (`cr-CA`, `hur-CA`, `atj-CA`, …). This library has no text in those languages, so they format in English, the same text as before they were found — do not read a non-null locale as a sign its output is in that language. Inuktitut (`iu`) is the one with its own text.
 

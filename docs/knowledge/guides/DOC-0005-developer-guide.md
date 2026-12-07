@@ -41,14 +41,28 @@ The `:readable` module uses a custom pluralization system to ensure grammatical 
 - **AM/PM Markers**: Ensure `LocaleAmPmStrings.kt` contains markers for all **55 supported languages**, even if they primarily use 24-hour time, to support user-forced 12-hour formatting.
 - **Time-zone names** come from the platform's own CLDR at runtime (see [ADR-0005](../decisions/ADR-0005-time-zone-names-from-the-platform.md)). Only languages no platform ships, chiefly Inuktitut, are bundled, in `TimeZoneNameSupplement.kt`.
 - **Generated data**: CLDR-derived tables are written by the scripts in `tools/cldr/` and say so at the top. Change the script and run it again; never edit a generated file by hand.
+- **Moving to a new CLDR release**: three things have to name the same release, and the build does not check that they do.
+    - *The Node runtime.* Six generators (`number-symbols`, `relative-time`, `locale-scripts`, `calendars`, `field-fixture`, `interval-fixture`) read CLDR from the ICU inside Node, so run them with a Node whose `process.versions.cldr` is the release wanted.
+    - *The CLDR JSON packages.* `field-formats`, `format-names` and `interval-formats` take the path of `cldr-dates-full/main`; `calendars` takes `cldr-core`; `windows-zones` takes `cldr-core` and `cldr-bcp47`. Use the packages of the same release.
+    - *ICU4J*, the JVM test oracle in the version catalog, in the ICU release that carries it.
+- **The hand-kept tables are not rebuilt by any script**: date and time style patterns, month, weekday and era names, AM and PM, preferred clock, default digits, list patterns, day labels, the long relative-time and duration words, and the ordinal rules. After a move, compare what the old and the new release say for each and change the entries that held the old value; an entry the library words differently on purpose stays.
+- **CLDR does not only add.** A release can drop a locale it used to publish, change a locale's parent, or lose a language's own short forms to the root's. The generators stop on a locale with no data and on a pattern letter the library does not format, and each departure from CLDR is written beside the code that makes it.
 
 ## 🧪 Running the Tests
 
-The shared suites run on every target with one command; the two Linux targets are linked, not run, on a Mac:
+The shared suites run on every target with one command; the Linux and Windows targets are linked, not run, on a Mac:
 
 ```bash
-./gradlew allTests linkDebugTestLinuxX64 linkDebugTestLinuxArm64 --continue
+./gradlew allTests linkDebugTestLinuxX64 linkDebugTestLinuxArm64 linkDebugTestMingwX64 --continue
 ```
+
+A Mac with a container engine can run the `linuxArm64` binary of a module. A container with no locale set reads `en-US`; a few tests compare the default locale's output with English text, so they fail under a non-English `LANG`.
+
+```bash
+docker run --rm -v "$PWD/readable/build/bin/linuxArm64/debugTest:/t:ro" ubuntu:24.04 /t/test.kexe
+```
+
+Nothing here runs the Windows binary; it needs a Windows machine.
 
 **That run compiles Android but does not test it.** The shared code is covered by the JVM run, and the notice "android host tests are not enabled" is expected: a host test runs against a stub `android.jar`, where Android's ICU and settings throw "not mocked", so it cannot reach the code that is Android's alone. That code has device tests in `src/androidDeviceTest`, which need a connected device or a running emulator:
 

@@ -1,7 +1,7 @@
 package io.github.aughtone.datetime.format.resources.timezone
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Generated from Unicode CLDR 48.0.0 by tools/cldr/windows-zones.mjs — do not edit by
+// Generated from Unicode CLDR 49.0.0 by tools/cldr/windows-zones.mjs — do not edit by
 // hand; change the generator and run it again.
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -13,6 +13,7 @@ package io.github.aughtone.datetime.format.resources.timezone
 internal val windowsZoneMapping: Map<String, List<Pair<String, String>>> = mapOf(
     "Afghanistan Standard Time" to listOf("001" to "Asia/Kabul", "AF" to "Asia/Kabul"),
     "Alaskan Standard Time" to listOf("001" to "America/Anchorage", "US" to "America/Anchorage America/Juneau America/Metlakatla America/Nome America/Sitka America/Yakutat"),
+    "Alberta Standard Time" to listOf("001" to "America/Edmonton", "CA" to "America/Edmonton America/Inuvik"),
     "Aleutian Standard Time" to listOf("001" to "America/Adak", "US" to "America/Adak"),
     "Altai Standard Time" to listOf("001" to "Asia/Barnaul", "RU" to "Asia/Barnaul"),
     "Arab Standard Time" to listOf("001" to "Asia/Riyadh", "BH" to "Asia/Bahrain", "KW" to "Asia/Kuwait", "QA" to "Asia/Qatar", "SA" to "Asia/Riyadh", "YE" to "Asia/Aden"),
@@ -30,6 +31,7 @@ internal val windowsZoneMapping: Map<String, List<Pair<String, String>>> = mapOf
     "Bangladesh Standard Time" to listOf("001" to "Asia/Dhaka", "BD" to "Asia/Dhaka", "BT" to "Asia/Thimphu"),
     "Belarus Standard Time" to listOf("001" to "Europe/Minsk", "BY" to "Europe/Minsk"),
     "Bougainville Standard Time" to listOf("001" to "Pacific/Bougainville", "PG" to "Pacific/Bougainville"),
+    "British Columbia Standard Time" to listOf("001" to "America/Vancouver", "CA" to "America/Vancouver"),
     "Canada Central Standard Time" to listOf("001" to "America/Regina", "CA" to "America/Regina America/Swift_Current"),
     "Cape Verde Standard Time" to listOf("001" to "Atlantic/Cape_Verde", "CV" to "Atlantic/Cape_Verde", "ZZ" to "Etc/GMT+1"),
     "Caucasus Standard Time" to listOf("001" to "Asia/Yerevan", "AM" to "Asia/Yerevan"),
@@ -40,7 +42,7 @@ internal val windowsZoneMapping: Map<String, List<Pair<String, String>>> = mapOf
     "Central Europe Standard Time" to listOf("001" to "Europe/Budapest", "AL" to "Europe/Tirane", "CZ" to "Europe/Prague", "HU" to "Europe/Budapest", "ME" to "Europe/Podgorica", "RS" to "Europe/Belgrade", "SI" to "Europe/Ljubljana", "SK" to "Europe/Bratislava"),
     "Central European Standard Time" to listOf("001" to "Europe/Warsaw", "BA" to "Europe/Sarajevo", "HR" to "Europe/Zagreb", "MK" to "Europe/Skopje", "PL" to "Europe/Warsaw"),
     "Central Pacific Standard Time" to listOf("001" to "Pacific/Guadalcanal", "AQ" to "Antarctica/Casey", "FM" to "Pacific/Pohnpei Pacific/Kosrae", "NC" to "Pacific/Noumea", "SB" to "Pacific/Guadalcanal", "VU" to "Pacific/Efate", "ZZ" to "Etc/GMT-11"),
-    "Central Standard Time" to listOf("001" to "America/Chicago", "CA" to "America/Winnipeg America/Rankin_Inlet America/Resolute", "MX" to "America/Matamoros America/Ojinaga", "US" to "America/Chicago America/Indiana/Knox America/Indiana/Tell_City America/Menominee America/North_Dakota/Beulah America/North_Dakota/Center America/North_Dakota/New_Salem"),
+    "Central Standard Time" to listOf("001" to "America/Chicago", "CA" to "America/Rankin_Inlet America/Resolute", "MX" to "America/Matamoros America/Ojinaga", "US" to "America/Chicago America/Indiana/Knox America/Indiana/Tell_City America/Menominee America/North_Dakota/Beulah America/North_Dakota/Center America/North_Dakota/New_Salem"),
     "Central Standard Time (Mexico)" to listOf("001" to "America/Mexico_City", "MX" to "America/Mexico_City America/Bahia_Banderas America/Merida America/Monterrey America/Chihuahua "),
     "Chatham Islands Standard Time" to listOf("001" to "Pacific/Chatham", "NZ" to "Pacific/Chatham"),
     "China Standard Time" to listOf("001" to "Asia/Shanghai", "CN" to "Asia/Shanghai", "HK" to "Asia/Hong_Kong", "MO" to "Asia/Macau"),
@@ -75,12 +77,13 @@ internal val windowsZoneMapping: Map<String, List<Pair<String, String>>> = mapOf
     "Lord Howe Standard Time" to listOf("001" to "Australia/Lord_Howe", "AU" to "Australia/Lord_Howe"),
     "Magadan Standard Time" to listOf("001" to "Asia/Magadan", "RU" to "Asia/Magadan"),
     "Magallanes Standard Time" to listOf("001" to "America/Punta_Arenas", "CL" to "America/Punta_Arenas America/Coyhaique"),
+    "Manitoba Standard Time" to listOf("001" to "America/Winnipeg", "CA" to "America/Winnipeg"),
     "Marquesas Standard Time" to listOf("001" to "Pacific/Marquesas", "PF" to "Pacific/Marquesas"),
     "Mauritius Standard Time" to listOf("001" to "Indian/Mauritius", "MU" to "Indian/Mauritius", "RE" to "Indian/Reunion", "SC" to "Indian/Mahe"),
     "Middle East Standard Time" to listOf("001" to "Asia/Beirut", "LB" to "Asia/Beirut"),
     "Montevideo Standard Time" to listOf("001" to "America/Montevideo", "UY" to "America/Montevideo"),
     "Morocco Standard Time" to listOf("001" to "Africa/Casablanca", "EH" to "Africa/El_Aaiun", "MA" to "Africa/Casablanca"),
-    "Mountain Standard Time" to listOf("001" to "America/Denver", "CA" to "America/Edmonton America/Cambridge_Bay America/Inuvik", "MX" to "America/Ciudad_Juarez", "US" to "America/Denver America/Boise"),
+    "Mountain Standard Time" to listOf("001" to "America/Denver", "CA" to "America/Cambridge_Bay", "MX" to "America/Ciudad_Juarez", "US" to "America/Denver America/Boise"),
     "Mountain Standard Time (Mexico)" to listOf("001" to "America/Mazatlan", "MX" to "America/Mazatlan"),
     "Myanmar Standard Time" to listOf("001" to "Asia/Yangon", "CC" to "Indian/Cocos", "MM" to "Asia/Yangon"),
     "N. Central Asia Standard Time" to listOf("001" to "Asia/Novosibirsk", "RU" to "Asia/Novosibirsk"),
@@ -94,7 +97,7 @@ internal val windowsZoneMapping: Map<String, List<Pair<String, String>>> = mapOf
     "North Korea Standard Time" to listOf("001" to "Asia/Pyongyang", "KP" to "Asia/Pyongyang"),
     "Omsk Standard Time" to listOf("001" to "Asia/Omsk", "RU" to "Asia/Omsk"),
     "Pacific SA Standard Time" to listOf("001" to "America/Santiago", "CL" to "America/Santiago"),
-    "Pacific Standard Time" to listOf("001" to "America/Los_Angeles", "CA" to "America/Vancouver", "US" to "America/Los_Angeles"),
+    "Pacific Standard Time" to listOf("001" to "America/Los_Angeles", "US" to "America/Los_Angeles"),
     "Pacific Standard Time (Mexico)" to listOf("001" to "America/Tijuana", "MX" to "America/Tijuana"),
     "Pakistan Standard Time" to listOf("001" to "Asia/Karachi", "PK" to "Asia/Karachi"),
     "Paraguay Standard Time" to listOf("001" to "America/Asuncion", "PY" to "America/Asuncion"),
@@ -221,7 +224,6 @@ internal val windowsZoneAliases: Map<String, String> = mapOf(
     "Brazil/East" to "America/Sao_Paulo",
     "Brazil/West" to "America/Manaus",
     "CET" to "Europe/Brussels",
-    "CST6CDT" to "America/Chicago",
     "Canada/Atlantic" to "America/Halifax",
     "Canada/Central" to "America/Winnipeg",
     "Canada/East-Saskatchewan" to "America/Regina",
@@ -236,7 +238,6 @@ internal val windowsZoneAliases: Map<String, String> = mapOf(
     "Cuba" to "America/Havana",
     "EET" to "Europe/Athens",
     "EST" to "America/Panama",
-    "EST5EDT" to "America/New_York",
     "Egypt" to "Africa/Cairo",
     "Eire" to "Europe/Dublin",
     "Etc/GMT+0" to "Etc/GMT",
@@ -270,7 +271,6 @@ internal val windowsZoneAliases: Map<String, String> = mapOf(
     "Libya" to "Africa/Tripoli",
     "MET" to "Europe/Brussels",
     "MST" to "America/Phoenix",
-    "MST7MDT" to "America/Denver",
     "Mexico/BajaNorte" to "America/Tijuana",
     "Mexico/BajaSur" to "America/Mazatlan",
     "Mexico/General" to "America/Mexico_City",
@@ -278,7 +278,6 @@ internal val windowsZoneAliases: Map<String, String> = mapOf(
     "NZ-CHAT" to "Pacific/Chatham",
     "Navajo" to "America/Denver",
     "PRC" to "Asia/Shanghai",
-    "PST8PDT" to "America/Los_Angeles",
     "Pacific/Enderbury" to "Pacific/Kanton",
     "Pacific/Johnston" to "Pacific/Honolulu",
     "Pacific/Ponape" to "Pacific/Pohnpei",

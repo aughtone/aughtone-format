@@ -40,8 +40,16 @@ fun List<String>.formatReadableList(
 ): String {
     if (isEmpty()) return ""
     if (size == 1) return this[0]
+    return joinedWith(listPatternsFor(locale, type))
+}
 
-    val patterns = listPatternsFor(locale, type)
+/**
+ * These strings joined by [patterns], each emitted as it is and in the order given. Empty returns
+ * `""` and a single element returns that element, whatever the patterns.
+ */
+internal fun List<String>.joinedWith(patterns: ListPatterns): String {
+    if (isEmpty()) return ""
+    if (size == 1) return this[0]
     if (size == 2) return patterns.two.fill(this[0], this[1])
 
     var accumulated = patterns.start.fill(this[0], this[1])

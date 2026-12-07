@@ -1,7 +1,7 @@
 package io.github.aughtone.datetime.format
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Generated from Unicode CLDR 48.0 (through ICU 78.2) by
+// Generated from Unicode CLDR 49.0 (through ICU 79.1) by
 // tools/cldr/field-fixture.mjs — do not edit by hand; change the generator and run it again.
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -19,57 +19,57 @@ CA|EEEE|<Et>
 CA|EEEEd|<Et> <dn>
 CA|M|<Mn>
 CA|Md|<MN>-<dN>
-CA|ME|<Mn> <Et>
+CA|ME|<Et>, <Mn>
 CA|MEd|<Et>, <MN>-<dN>
-CA|MEEEE|<Mn> <Et>
+CA|MEEEE|<Et>, <Mn>
 CA|MEEEEd|<Et>, <MN>-<dN>
 CA|MM|<MN>
 CA|MMd|<MN>-<dn>
 CA|MME|<Et> (month: <MN>)
 CA|MMEd|<Et>, <MN>-<dN>
-CA|MMEEEE|<MN> <Et>
+CA|MMEEEE|<Et>, <MN>
 CA|MMEEEEd|<Et>, <MN>-<dN>
 CA|MMM|<Mt>
 CA|MMMd|<Mt> <dn>
-CA|MMME|<Mt> <Et>
+CA|MMME|<Et>, <Mt>
 CA|MMMEd|<Et>, <Mt> <dn>
-CA|MMMEEEE|<Mt> <Et>
+CA|MMMEEEE|<Et>, <Mt>
 CA|MMMEEEEd|<Et>, <Mt> <dn>
 CA|MMMM|<Mt>
 CA|MMMMd|<Mt> <dn>
 CA|MMMME|<Et> (month: <Mt>)
 CA|MMMMEd|<Et>, <Mt> <dn>
-CA|MMMMEEEE|<Mt> <Et>
+CA|MMMMEEEE|<Et>, <Mt>
 CA|MMMMEEEEd|<Et>, <Mt> <dn>
 CA|y|<yn>
 CA|yd|<yn> (day: <dn>)
-CA|yE|<yn> <Et>
+CA|yE|<Et>, <yn>
 CA|yEd|<Et> <dn> <yn>
-CA|yEEEE|<yn> <Et>
+CA|yEEEE|<Et>, <yn>
 CA|yEEEEd|<Et> <dn> <yn>
 CA|yM|<yn>-<MN>
 CA|yMd|<yn>-<MN>-<dN>
-CA|yME|<yn>-<MN> <Et>
+CA|yME|<Et>, <yn>-<MN>
 CA|yMEd|<Et>, <yn>-<MN>-<dN>
-CA|yMEEEE|<yn>-<MN> <Et>
+CA|yMEEEE|<Et>, <yn>-<MN>
 CA|yMEEEEd|<Et>, <yn>-<MN>-<dN>
 CA|yMM|<yn>-<MN>
 CA|yMMd|<yn>-<MN>-<dn>
-CA|yMME|<yn>-<MN> <Et>
+CA|yMME|<Et>, <yn>-<MN>
 CA|yMMEd|<Et>, <yn>-<MN>-<dN>
-CA|yMMEEEE|<yn>-<MN> <Et>
+CA|yMMEEEE|<Et>, <yn>-<MN>
 CA|yMMEEEEd|<Et>, <yn>-<MN>-<dN>
 CA|yMMM|<Mt> <yn>
 CA|yMMMd|<Mt> <dn>, <yn>
-CA|yMMME|<Mt> <yn> <Et>
+CA|yMMME|<Et>, <Mt> <yn>
 CA|yMMMEd|<Et>, <Mt> <dn>, <yn>
-CA|yMMMEEEE|<Mt> <yn> <Et>
+CA|yMMMEEEE|<Et>, <Mt> <yn>
 CA|yMMMEEEEd|<Et>, <Mt> <dn>, <yn>
 CA|yMMMM|<Mt> <yn>
 CA|yMMMMd|<Mt> <dn>, <yn>
-CA|yMMMME|<Mt> <yn> <Et>
+CA|yMMMME|<Et>, <Mt> <yn>
 CA|yMMMMEd|<Et>, <Mt> <dn>, <yn>
-CA|yMMMMEEEE|<Mt> <yn> <Et>
+CA|yMMMMEEEE|<Et>, <Mt> <yn>
 CA|yMMMMEEEEd|<Et>, <Mt> <dn>, <yn>
 CA|Gy|<yn> <Gt>
 CA|GyMMMd|<Mt> <dn>, <yn> <Gt>
@@ -97,11 +97,11 @@ CA|hms|<hn>:<mN>:<sN> <at>
 CA|hmsz|<hn>:<mN>:<sN> <at> <zt>
 CA|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 CA|H|<hN>
-CA|Hz|<hN>h <zt>
-CA|Hzzzz|<hN>h <zt>
+CA|Hz|<hN> <zt>
+CA|Hzzzz|<hN> <zt>
 CA|Hs|<hN> (second: <sn>)
-CA|Hsz|<hN>h <zt> (second: <sn>)
-CA|Hszzzz|<hN>h <zt> (second: <sn>)
+CA|Hsz|<hN> <zt> (second: <sn>)
+CA|Hszzzz|<hN> <zt> (second: <sn>)
 CA|Hm|<hN>:<mN>
 CA|Hmz|<hN>:<mN> <zt>
 CA|Hmzzzz|<hN>:<mN> <zt>
@@ -163,62 +163,62 @@ af|EEEE|<Et>
 af|EEEEd|<Et> <dn>
 af|M|<Mn>
 af|Md|<dN>-<MN>
-af|ME|<Mn> <Et>
+af|ME|<Et> <Mn>
 af|MEd|<Et> <dn>/<Mn>
-af|MEEEE|<Mn> <Et>
+af|MEEEE|<Et> <Mn>
 af|MEEEEd|<Et> <dn>/<Mn>
 af|MM|<MN>
 af|MMd|<dN>-<MN>
 af|MME|<Et> (maand: <MN>)
 af|MMEd|<Et> <dn>/<MN>
-af|MMEEEE|<MN> <Et>
+af|MMEEEE|<Et> <MN>
 af|MMEEEEd|<Et> <dn>/<MN>
 af|MMM|<Mt>
 af|MMMd|<dn> <Mt>
-af|MMME|<Mt> <Et>
+af|MMME|<Et> <Mt>
 af|MMMEd|<Et> <dn> <Mt>
-af|MMMEEEE|<Mt> <Et>
+af|MMMEEEE|<Et> <Mt>
 af|MMMEEEEd|<Et> <dn> <Mt>
 af|MMMM|<Mt>
 af|MMMMd|<dn> <Mt>
 af|MMMME|<Et> (maand: <Mt>)
 af|MMMMEd|<Et> <dn> <Mt>
-af|MMMMEEEE|<Mt> <Et>
+af|MMMMEEEE|<Et> <Mt>
 af|MMMMEEEEd|<Et> <dn> <Mt>
 af|y|<yn>
 af|yd|<yn> (dag: <dn>)
-af|yE|<yn> <Et>
+af|yE|<Et> <yn>
 af|yEd|<yn> <Et> <dn>
-af|yEEEE|<yn> <Et>
+af|yEEEE|<Et> <yn>
 af|yEEEEd|<yn> <Et> <dn>
 af|yM|<MN>-<yn>
 af|yMd|<yn>-<MN>-<dN>
-af|yME|<MN>-<yn> <Et>
+af|yME|<Et> <MN>-<yn>
 af|yMEd|<Et> <yn>-<MN>-<dN>
-af|yMEEEE|<MN>-<yn> <Et>
+af|yMEEEE|<Et> <MN>-<yn>
 af|yMEEEEd|<Et> <yn>-<MN>-<dN>
 af|yMM|<MN>-<yn>
 af|yMMd|<yn>-<MN>-<dn>
-af|yMME|<MN>-<yn> <Et>
+af|yMME|<Et> <MN>-<yn>
 af|yMMEd|<Et> <yn>-<MN>-<dN>
-af|yMMEEEE|<MN>-<yn> <Et>
+af|yMMEEEE|<Et> <MN>-<yn>
 af|yMMEEEEd|<Et> <yn>-<MN>-<dN>
 af|yMMM|<Mt> <yn>
 af|yMMMd|<dn> <Mt> <yn>
-af|yMMME|<Mt> <yn> <Et>
+af|yMMME|<Et> <Mt> <yn>
 af|yMMMEd|<Et> <dn> <Mt> <yn>
-af|yMMMEEEE|<Mt> <yn> <Et>
+af|yMMMEEEE|<Et> <Mt> <yn>
 af|yMMMEEEEd|<Et> <dn> <Mt> <yn>
 af|yMMMM|<Mt> <yn>
 af|yMMMMd|<dn> <Mt> <yn>
-af|yMMMME|<Mt> <yn> <Et>
+af|yMMMME|<Et> <Mt> <yn>
 af|yMMMMEd|<Et> <dn> <Mt> <yn>
-af|yMMMMEEEE|<Mt> <yn> <Et>
+af|yMMMMEEEE|<Et> <Mt> <yn>
 af|yMMMMEEEEd|<Et> <dn> <Mt> <yn>
 af|Gy|<yn> <Gt>
 af|GyMMMd|<dN> <Mt> <yn> <Gt>
-af|GyMMMMEEEEd|<Et> <dN> <Mt> <yn> <Gt>
-af|GyMd|<Gt> <yn>-<MN>-<dN>
+af|GyMMMMEEEEd|<Et> <dn> <Mt> <yn> <Gt>
+af|GyMd|<yn>-<MN>-<dN> <Gt>
 af|s|<sn>
 af|sz|<sn> <zt>
 af|szzzz|<sn> <zt>
@@ -241,11 +241,11 @@ af|hms|<hn>:<mN>:<sN> <at>
 af|hmsz|<hn>:<mN>:<sN> <at> <zt>
 af|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 af|H|<hN>
-af|Hz|<hN>h <zt>
-af|Hzzzz|<hN>h <zt>
+af|Hz|<hN> <zt>
+af|Hzzzz|<hN> <zt>
 af|Hs|<hN> (sekonde: <sn>)
-af|Hsz|<hN>h <zt> (sekonde: <sn>)
-af|Hszzzz|<hN>h <zt> (sekonde: <sn>)
+af|Hsz|<hN> <zt> (sekonde: <sn>)
+af|Hszzzz|<hN> <zt> (sekonde: <sn>)
 af|Hm|<hN>:<mN>
 af|Hmz|<hN>:<mN> <zt>
 af|Hmzzzz|<hN>:<mN> <zt>
@@ -307,61 +307,61 @@ ar|EEEE|<Et>
 ar|EEEEd|<Et>، <dn>
 ar|M|<Mn>
 ar|Md|<dn>/<Mn>
-ar|ME|<Mn> <Et>
+ar|ME|<Et> <Mn>
 ar|MEd|<Et>، <dn>/<Mn>
-ar|MEEEE|<Mn> <Et>
+ar|MEEEE|<Et> <Mn>
 ar|MEEEEd|<Et>، <dn>/<Mn>
 ar|MM|<MN>
 ar|MMd|<dn>/<MN>
 ar|MME|<Et> (الشهر: <MN>)
 ar|MMEd|<Et>، <dn>/<MN>
-ar|MMEEEE|<MN> <Et>
+ar|MMEEEE|<Et> <MN>
 ar|MMEEEEd|<Et>، <dn>/<MN>
 ar|MMM|<Mt>
 ar|MMMd|<dn> <Mt>
-ar|MMME|<Mt> <Et>
+ar|MMME|<Et> <Mt>
 ar|MMMEd|<Et>، <dn> <Mt>
-ar|MMMEEEE|<Mt> <Et>
+ar|MMMEEEE|<Et> <Mt>
 ar|MMMEEEEd|<Et>، <dn> <Mt>
 ar|MMMM|<Mt>
 ar|MMMMd|<dn> <Mt>
 ar|MMMME|<Et> (الشهر: <Mt>)
 ar|MMMMEd|<Et>، <dn> <Mt>
-ar|MMMMEEEE|<Mt> <Et>
+ar|MMMMEEEE|<Et> <Mt>
 ar|MMMMEEEEd|<Et>، <dn> <Mt>
 ar|y|<yn>
 ar|yd|<yn> (يوم: <dn>)
-ar|yE|<yn> <Et>
+ar|yE|<Et> <yn>
 ar|yEd|<yn> <Et>، <dn>
-ar|yEEEE|<yn> <Et>
+ar|yEEEE|<Et> <yn>
 ar|yEEEEd|<yn> <Et>، <dn>
 ar|yM|<Mn>/<yn>
 ar|yMd|<dn>/<Mn>/<yn>
-ar|yME|<Mn>/<yn> <Et>
+ar|yME|<Et> <Mn>/<yn>
 ar|yMEd|<Et>، <dn>/<Mn>/<yn>
-ar|yMEEEE|<Mn>/<yn> <Et>
+ar|yMEEEE|<Et> <Mn>/<yn>
 ar|yMEEEEd|<Et>، <dn>/<Mn>/<yn>
 ar|yMM|<MN>/<yn>
 ar|yMMd|<dn>/<MN>/<yn>
-ar|yMME|<MN>/<yn> <Et>
+ar|yMME|<Et> <MN>/<yn>
 ar|yMMEd|<Et>، <dn>/<MN>/<yn>
-ar|yMMEEEE|<MN>/<yn> <Et>
+ar|yMMEEEE|<Et> <MN>/<yn>
 ar|yMMEEEEd|<Et>، <dn>/<MN>/<yn>
 ar|yMMM|<Mt> <yn>
 ar|yMMMd|<dn> <Mt> <yn>
-ar|yMMME|<Mt> <yn> <Et>
+ar|yMMME|<Et> <Mt> <yn>
 ar|yMMMEd|<Et>، <dn> <Mt> <yn>
-ar|yMMMEEEE|<Mt> <yn> <Et>
+ar|yMMMEEEE|<Et> <Mt> <yn>
 ar|yMMMEEEEd|<Et>، <dn> <Mt> <yn>
 ar|yMMMM|<Mt> <yn>
 ar|yMMMMd|<dn> <Mt> <yn>
-ar|yMMMME|<Mt> <yn> <Et>
+ar|yMMMME|<Et> <Mt> <yn>
 ar|yMMMMEd|<Et>، <dn> <Mt> <yn>
-ar|yMMMMEEEE|<Mt> <yn> <Et>
+ar|yMMMMEEEE|<Et> <Mt> <yn>
 ar|yMMMMEEEEd|<Et>، <dn> <Mt> <yn>
 ar|Gy|<yn> <Gt>
 ar|GyMMMd|<dn> <Mt> <yn> <Gt>
-ar|GyMMMMEEEEd|<Et>، <dn> <Mt> <yn> <Gt>
+ar|GyMMMMEEEEd|<Gt> <yn> <Mt> <dn>, <Et>
 ar|GyMd|<dN>-<MN>-<yn> <Gt>
 ar|s|<sn>
 ar|sz|<sn> <zt>
@@ -385,11 +385,11 @@ ar|hms|<hn>:<mN>:<sN> <at>
 ar|hmsz|<hn>:<mN>:<sN> <at> <zt>
 ar|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 ar|H|<hN>
-ar|Hz|<hN>h <zt>
-ar|Hzzzz|<hN>h <zt>
+ar|Hz|<hN> <zt>
+ar|Hzzzz|<hN> <zt>
 ar|Hs|<hN> (الثواني: <sn>)
-ar|Hsz|<hN>h <zt> (الثواني: <sn>)
-ar|Hszzzz|<hN>h <zt> (الثواني: <sn>)
+ar|Hsz|<hN> <zt> (الثواني: <sn>)
+ar|Hszzzz|<hN> <zt> (الثواني: <sn>)
 ar|Hm|<hN>:<mN>
 ar|Hmz|<hN>:<mN> <zt>
 ar|Hmzzzz|<hN>:<mN> <zt>
@@ -451,61 +451,61 @@ az|EEEE|<Et>
 az|EEEEd|<dn> <Et>
 az|M|<Mn>
 az|Md|<dN>.<MN>
-az|ME|<Mn> <Et>
-az|MEd|<dN>.<MN>, <Et>
-az|MEEEE|<Mn> <Et>
-az|MEEEEd|<dN>.<MN>, <Et>
+az|ME|<Et> <Mn>
+az|MEd|<Et>, <dN>.<MN>
+az|MEEEE|<Et> <Mn>
+az|MEEEEd|<Et>, <dN>.<MN>
 az|MM|<MN>
 az|MMd|<dN>.<MN>
-az|MME|<Et> (Ay: <MN>)
-az|MMEd|<dN>.<MN>, <Et>
-az|MMEEEE|<MN> <Et>
-az|MMEEEEd|<dN>.<MN>, <Et>
+az|MME|<Et> (ay: <MN>)
+az|MMEd|<Et>, <dN>.<MN>
+az|MMEEEE|<Et> <MN>
+az|MMEEEEd|<Et>, <dN>.<MN>
 az|MMM|<Mt>
 az|MMMd|<dn> <Mt>
-az|MMME|<Mt> <Et>
-az|MMMEd|<dn> <Mt>, <Et>
-az|MMMEEEE|<Mt> <Et>
-az|MMMEEEEd|<dn> <Mt>, <Et>
+az|MMME|<Et> <Mt>
+az|MMMEd|<Et>, <dn> <Mt>
+az|MMMEEEE|<Et> <Mt>
+az|MMMEEEEd|<Et>, <dn> <Mt>
 az|MMMM|<Mt>
 az|MMMMd|<dn> <Mt>
-az|MMMME|<Et> (Ay: <Mt>)
-az|MMMMEd|<dn> <Mt>, <Et>
-az|MMMMEEEE|<Mt> <Et>
-az|MMMMEEEEd|<dn> <Mt>, <Et>
+az|MMMME|<Et> (ay: <Mt>)
+az|MMMMEd|<Et>, <dn> <Mt>
+az|MMMMEEEE|<Et> <Mt>
+az|MMMMEEEEd|<Et>, <dn> <Mt>
 az|y|<yn>
-az|yd|<yn> (Gün: <dn>)
-az|yE|<yn> <Et>
+az|yd|<yn> (gün: <dn>)
+az|yE|<Et> <yn>
 az|yEd|<yn> <dn> <Et>
-az|yEEEE|<yn> <Et>
+az|yEEEE|<Et> <yn>
 az|yEEEEd|<yn> <dn> <Et>
 az|yM|<MN>.<yn>
 az|yMd|<dN>.<MN>.<yn>
-az|yME|<MN>.<yn> <Et>
+az|yME|<Et> <MN>.<yn>
 az|yMEd|<dN>.<MN>.<yn>, <Et>
-az|yMEEEE|<MN>.<yn> <Et>
+az|yMEEEE|<Et> <MN>.<yn>
 az|yMEEEEd|<dN>.<MN>.<yn>, <Et>
 az|yMM|<MN>.<yn>
 az|yMMd|<dN>.<MN>.<yn>
-az|yMME|<MN>.<yn> <Et>
+az|yMME|<Et> <MN>.<yn>
 az|yMMEd|<dN>.<MN>.<yn>, <Et>
-az|yMMEEEE|<MN>.<yn> <Et>
+az|yMMEEEE|<Et> <MN>.<yn>
 az|yMMEEEEd|<dN>.<MN>.<yn>, <Et>
 az|yMMM|<Mt> <yn>
 az|yMMMd|<dn> <Mt> <yn>
-az|yMMME|<Mt> <yn> <Et>
-az|yMMMEd|<dn> <Mt> <yn>, <Et>
-az|yMMMEEEE|<Mt> <yn> <Et>
-az|yMMMEEEEd|<dn> <Mt> <yn>, <Et>
+az|yMMME|<Et> <Mt> <yn>
+az|yMMMEd|<Et>, <dn> <Mt> <yn>
+az|yMMMEEEE|<Et> <Mt> <yn>
+az|yMMMEEEEd|<Et>, <dn> <Mt> <yn>
 az|yMMMM|<Mt> <yn>
 az|yMMMMd|<dn> <Mt> <yn>
-az|yMMMME|<Mt> <yn> <Et>
-az|yMMMMEd|<dn> <Mt> <yn>, <Et>
-az|yMMMMEEEE|<Mt> <yn> <Et>
-az|yMMMMEEEEd|<dn> <Mt> <yn>, <Et>
+az|yMMMME|<Et> <Mt> <yn>
+az|yMMMMEd|<Et>, <dn> <Mt> <yn>
+az|yMMMMEEEE|<Et> <Mt> <yn>
+az|yMMMMEEEEd|<Et>, <dn> <Mt> <yn>
 az|Gy|<Gt> <yn>
 az|GyMMMd|<Gt> <dn> <Mt> <yn>
-az|GyMMMMEEEEd|<Gt> <dn> <Mt> <yn>, <Et>
+az|GyMMMMEEEEd|<Gt> <Et>, <dn> <Mt> <yn>
 az|GyMd|<Gt> <dn> <Mn> <yn>
 az|s|<sn>
 az|sz|<sn> <zt>
@@ -519,9 +519,9 @@ az|mszzzz|<mN>:<sN> <zt>
 az|h|<hn> <at>
 az|hz|<hn> <at> <zt>
 az|hzzzz|<hn> <at> <zt>
-az|hs|<hn> <at> (Saniyə: <sn>)
-az|hsz|<hn> <at> <zt> (Saniyə: <sn>)
-az|hszzzz|<hn> <at> <zt> (Saniyə: <sn>)
+az|hs|<hn> <at> (saniyə: <sn>)
+az|hsz|<hn> <at> <zt> (saniyə: <sn>)
+az|hszzzz|<hn> <at> <zt> (saniyə: <sn>)
 az|hm|<hn>:<mN> <at>
 az|hmz|<hn>:<mN> <at> <zt>
 az|hmzzzz|<hn>:<mN> <at> <zt>
@@ -529,11 +529,11 @@ az|hms|<hn>:<mN>:<sN> <at>
 az|hmsz|<hn>:<mN>:<sN> <at> <zt>
 az|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 az|H|<hN>
-az|Hz|<hN>h <zt>
-az|Hzzzz|<hN>h <zt>
-az|Hs|<hN> (Saniyə: <sn>)
-az|Hsz|<hN>h <zt> (Saniyə: <sn>)
-az|Hszzzz|<hN>h <zt> (Saniyə: <sn>)
+az|Hz|<hN> <zt>
+az|Hzzzz|<hN> <zt>
+az|Hs|<hN> (saniyə: <sn>)
+az|Hsz|<hN> <zt> (saniyə: <sn>)
+az|Hszzzz|<hN> <zt> (saniyə: <sn>)
 az|Hm|<hN>:<mN>
 az|Hmz|<hN>:<mN> <zt>
 az|Hmzzzz|<hN>:<mN> <zt>
@@ -546,12 +546,12 @@ az|yMMMdHm|<dn> <Mt> <yn>, <hN>:<mN>
 az|yMMMdhmz|<dn> <Mt> <yn>, <hn>:<mN> <at> <zt>
 az|yMMMdHms|<dn> <Mt> <yn>, <hN>:<mN>:<sN>
 az|yMMMdHmzzzz|<dn> <Mt> <yn>, <hN>:<mN> <zt>
-az|MMMEdh|<dn> <Mt>, <Et>, <hn> <at>
-az|MMMEdhm|<dn> <Mt>, <Et>, <hn>:<mN> <at>
-az|MMMEdHm|<dn> <Mt>, <Et>, <hN>:<mN>
-az|MMMEdhmz|<dn> <Mt>, <Et>, <hn>:<mN> <at> <zt>
-az|MMMEdHms|<dn> <Mt>, <Et>, <hN>:<mN>:<sN>
-az|MMMEdHmzzzz|<dn> <Mt>, <Et>, <hN>:<mN> <zt>
+az|MMMEdh|<Et>, <dn> <Mt>, <hn> <at>
+az|MMMEdhm|<Et>, <dn> <Mt>, <hn>:<mN> <at>
+az|MMMEdHm|<Et>, <dn> <Mt>, <hN>:<mN>
+az|MMMEdhmz|<Et>, <dn> <Mt>, <hn>:<mN> <at> <zt>
+az|MMMEdHms|<Et>, <dn> <Mt>, <hN>:<mN>:<sN>
+az|MMMEdHmzzzz|<Et>, <dn> <Mt>, <hN>:<mN> <zt>
 az|yMdh|<dN>.<MN>.<yn>, <hn> <at>
 az|yMdhm|<dN>.<MN>.<yn>, <hn>:<mN> <at>
 az|yMdHm|<dN>.<MN>.<yn>, <hN>:<mN>
@@ -576,12 +576,12 @@ az|MMMMdHm|<dn> <Mt>/<hN>:<mN>
 az|MMMMdhmz|<dn> <Mt>/<hn>:<mN> <at> <zt>
 az|MMMMdHms|<dn> <Mt>/<hN>:<mN>:<sN>
 az|MMMMdHmzzzz|<dn> <Mt>/<hN>:<mN> <zt>
-az|yMMMMEEEEdh|<dn> <Mt> <yn>, <Et>/<hn> <at>
-az|yMMMMEEEEdhm|<dn> <Mt> <yn>, <Et>/<hn>:<mN> <at>
-az|yMMMMEEEEdHm|<dn> <Mt> <yn>, <Et>/<hN>:<mN>
-az|yMMMMEEEEdhmz|<dn> <Mt> <yn>, <Et>/<hn>:<mN> <at> <zt>
-az|yMMMMEEEEdHms|<dn> <Mt> <yn>, <Et>/<hN>:<mN>:<sN>
-az|yMMMMEEEEdHmzzzz|<dn> <Mt> <yn>, <Et>/<hN>:<mN> <zt>
+az|yMMMMEEEEdh|<Et>, <dn> <Mt> <yn>/<hn> <at>
+az|yMMMMEEEEdhm|<Et>, <dn> <Mt> <yn>/<hn>:<mN> <at>
+az|yMMMMEEEEdHm|<Et>, <dn> <Mt> <yn>/<hN>:<mN>
+az|yMMMMEEEEdhmz|<Et>, <dn> <Mt> <yn>/<hn>:<mN> <at> <zt>
+az|yMMMMEEEEdHms|<Et>, <dn> <Mt> <yn>/<hN>:<mN>:<sN>
+az|yMMMMEEEEdHmzzzz|<Et>, <dn> <Mt> <yn>/<hN>:<mN> <zt>
 az|EEEEdh|<dn> <Et>, <hn> <at>
 az|EEEEdhm|<dn> <Et>, <hn>:<mN> <at>
 az|EEEEdHm|<dn> <Et>, <hN>:<mN>
@@ -595,57 +595,57 @@ be|EEEE|<Et>
 be|EEEEd|<dn>, <Et>
 be|M|<Mn>
 be|Md|<dn>.<Mn>
-be|ME|<Mn> <Et>
+be|ME|<Et>, <Mn>
 be|MEd|<Et>, <dn>.<Mn>
-be|MEEEE|<Mn> <Et>
+be|MEEEE|<Et>, <Mn>
 be|MEEEEd|<Et>, <dn>.<Mn>
 be|MM|<MN>
 be|MMd|<dn>.<MN>
 be|MME|<Et> (месяц: <MN>)
 be|MMEd|<Et>, <dn>.<MN>
-be|MMEEEE|<MN> <Et>
+be|MMEEEE|<Et>, <MN>
 be|MMEEEEd|<Et>, <dn>.<MN>
 be|MMM|<Mt>
 be|MMMd|<dn> <Mt>
-be|MMME|<Mt> <Et>
+be|MMME|<Et>, <Mt>
 be|MMMEd|<Et>, <dn> <Mt>
-be|MMMEEEE|<Mt> <Et>
+be|MMMEEEE|<Et>, <Mt>
 be|MMMEEEEd|<Et>, <dn> <Mt>
 be|MMMM|<Mt>
 be|MMMMd|<dn> <Mt>
 be|MMMME|<Et> (месяц: <Mt>)
 be|MMMMEd|<Et>, <dn> <Mt>
-be|MMMMEEEE|<Mt> <Et>
+be|MMMMEEEE|<Et>, <Mt>
 be|MMMMEEEEd|<Et>, <dn> <Mt>
 be|y|<yn>
 be|yd|<yn> (дзень: <dn>)
-be|yE|<yn> <Et>
+be|yE|<Et>, <yn>
 be|yEd|<yn> <dn>, <Et>
-be|yEEEE|<yn> <Et>
+be|yEEEE|<Et>, <yn>
 be|yEEEEd|<yn> <dn>, <Et>
 be|yM|<Mn>.<yn>
 be|yMd|<dn>.<Mn>.<yn>
-be|yME|<Mn>.<yn> <Et>
+be|yME|<Et>, <Mn>.<yn>
 be|yMEd|<Et>, <dn>.<Mn>.<yn>
-be|yMEEEE|<Mn>.<yn> <Et>
+be|yMEEEE|<Et>, <Mn>.<yn>
 be|yMEEEEd|<Et>, <dn>.<Mn>.<yn>
 be|yMM|<MN>.<yn>
 be|yMMd|<dn>.<MN>.<yn>
-be|yMME|<MN>.<yn> <Et>
+be|yMME|<Et>, <MN>.<yn>
 be|yMMEd|<Et>, <dn>.<MN>.<yn>
-be|yMMEEEE|<MN>.<yn> <Et>
+be|yMMEEEE|<Et>, <MN>.<yn>
 be|yMMEEEEd|<Et>, <dn>.<MN>.<yn>
 be|yMMM|<Mt> <yn>
 be|yMMMd|<dn> <Mt> <yn>
-be|yMMME|<Mt> <yn> <Et>
+be|yMMME|<Et>, <Mt> <yn>
 be|yMMMEd|<Et>, <dn> <Mt> <yn>
-be|yMMMEEEE|<Mt> <yn> <Et>
+be|yMMMEEEE|<Et>, <Mt> <yn>
 be|yMMMEEEEd|<Et>, <dn> <Mt> <yn> г.
 be|yMMMM|<Mt> <yn>
 be|yMMMMd|<dn> <Mt> <yn> г.
-be|yMMMME|<Mt> <yn> <Et>
+be|yMMMME|<Et>, <Mt> <yn>
 be|yMMMMEd|<Et>, <dn> <Mt> <yn> г.
-be|yMMMMEEEE|<Mt> <yn> <Et>
+be|yMMMMEEEE|<Et>, <Mt> <yn>
 be|yMMMMEEEEd|<Et>, <dn> <Mt> <yn> г.
 be|Gy|<yn> г. <Gt>
 be|GyMMMd|<dn> <Mt> <yn> г. <Gt>
@@ -673,11 +673,11 @@ be|hms|<hn>:<mN>:<sN> <at>
 be|hmsz|<hn>:<mN>:<sN> <at> <zt>
 be|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 be|H|<hn>
-be|Hz|<hN> г <zt>
-be|Hzzzz|<hN> г <zt>
+be|Hz|<hN> <zt>
+be|Hzzzz|<hN> <zt>
 be|Hs|<hn> (секунда: <sn>)
-be|Hsz|<hN> г <zt> (секунда: <sn>)
-be|Hszzzz|<hN> г <zt> (секунда: <sn>)
+be|Hsz|<hN> <zt> (секунда: <sn>)
+be|Hszzzz|<hN> <zt> (секунда: <sn>)
 be|Hm|<hN>:<mN>
 be|Hmz|<hN>:<mN> <zt>
 be|Hmzzzz|<hN>:<mN> <zt>
@@ -738,72 +738,72 @@ bg|Ed|<Et>, <dn>
 bg|EEEE|<Et>
 bg|EEEEd|<Et>, <dn>
 bg|M|<Mn>
-bg|Md|<dn>.<MN>
-bg|ME|<Mn> <Et>
-bg|MEd|<Et>, <dn>.<MN>
-bg|MEEEE|<Mn> <Et>
-bg|MEEEEd|<Et>, <dn>.<MN>
+bg|Md|<dn>.<MN>.
+bg|ME|<Et>, <Mn>
+bg|MEd|<Et>, <dn>.<MN>.
+bg|MEEEE|<Et>, <Mn>
+bg|MEEEEd|<Et>, <dn>.<MN>.
 bg|MM|<MN>
-bg|MMd|<dn>.<MN>
+bg|MMd|<dn>.<MN>.
 bg|MME|<Et> (месец: <MN>)
-bg|MMEd|<Et>, <dn>.<MN>
-bg|MMEEEE|<MN> <Et>
-bg|MMEEEEd|<Et>, <dn>.<MN>
-bg|MMM|<MN>
-bg|MMMd|<dn>.<MN>
-bg|MMME|<MN> <Et>
-bg|MMMEd|<Et>, <dn>.<MN>
-bg|MMMEEEE|<MN> <Et>
-bg|MMMEEEEd|<Et>, <dn>.<MN>
+bg|MMEd|<Et>, <dn>.<MN>.
+bg|MMEEEE|<Et>, <MN>
+bg|MMEEEEd|<Et>, <dn>.<MN>.
+bg|MMM|<MN>.
+bg|MMMd|<dn>.<MN>.
+bg|MMME|<Et>, <MN>.
+bg|MMMEd|<Et>, <dn>.<MN>.
+bg|MMMEEEE|<Et>, <MN>.
+bg|MMMEEEEd|<Et>, <dn>.<MN>.
 bg|MMMM|<Mt>
 bg|MMMMd|<dn> <Mt>
-bg|MMMME|<Mt> <Et>
+bg|MMMME|<Et>, <Mt>
 bg|MMMMEd|<Et>, <dn> <Mt>
-bg|MMMMEEEE|<Mt> <Et>
+bg|MMMMEEEE|<Et>, <Mt>
 bg|MMMMEEEEd|<Et>, <dn> <Mt>
 bg|y|<yn> г.
 bg|yd|<yn> г. (ден: <dn>)
-bg|yE|<yn> г. <Et>
+bg|yE|<Et>, <yn> г.
 bg|yEd|<yn> г. <Et>, <dn>
-bg|yEEEE|<yn> г. <Et>
+bg|yEEEE|<Et>, <yn> г.
 bg|yEEEEd|<yn> г. <Et>, <dn>
 bg|yM|<MN>.<yn> г.
 bg|yMd|<dn>.<MN>.<yn> г.
-bg|yME|<MN>.<yn> г. <Et>
+bg|yME|<Et>, <MN>.<yn> г.
 bg|yMEd|<Et>, <dn>.<MN>.<yn> г.
-bg|yMEEEE|<MN>.<yn> г. <Et>
+bg|yMEEEE|<Et>, <MN>.<yn> г.
 bg|yMEEEEd|<Et>, <dn>.<MN>.<yn> г.
 bg|yMM|<MN>.<yn> г.
 bg|yMMd|<dn>.<MN>.<yn> г.
-bg|yMME|<MN>.<yn> г. <Et>
+bg|yMME|<Et>, <MN>.<yn> г.
 bg|yMMEd|<Et>, <dn>.<MN>.<yn> г.
-bg|yMMEEEE|<MN>.<yn> г. <Et>
+bg|yMMEEEE|<Et>, <MN>.<yn> г.
 bg|yMMEEEEd|<Et>, <dn>.<MN>.<yn> г.
 bg|yMMM|<MN>.<yn> г.
 bg|yMMMd|<dn>.<MN>.<yn> г.
-bg|yMMME|<MN>.<yn> г. <Et>
+bg|yMMME|<Et>, <MN>.<yn> г.
 bg|yMMMEd|<Et>, <dn>.<MN>.<yn> г.
-bg|yMMMEEEE|<MN>.<yn> г. <Et>
+bg|yMMMEEEE|<Et>, <MN>.<yn> г.
 bg|yMMMEEEEd|<Et>, <dn> <Mt> <yn> г.
 bg|yMMMM|<Mt> <yn> г.
 bg|yMMMMd|<dn> <Mt> <yn> г.
-bg|yMMMME|<Mt> <yn> г. <Et>
+bg|yMMMME|<Et>, <Mt> <yn> г.
 bg|yMMMMEd|<Et>, <dn> <Mt> <yn> г.
-bg|yMMMMEEEE|<Mt> <yn> г. <Et>
+bg|yMMMMEEEE|<Et>, <Mt> <yn> г.
 bg|yMMMMEEEEd|<Et>, <dn> <Mt> <yn> г.
 bg|Gy|<yn> г. <Gt>
 bg|GyMMMd|<dn>.<MN>.<yn> г. <Gt>
 bg|GyMMMMEEEEd|<Et>, <dn> <Mt> <yn> г. <Gt>
 bg|GyMd|<dN>.<MN>.<yn> г. <Gt>
 bg|s|<sn>
-bg|sz|<sn> <zt>
-bg|szzzz|<sn> <zt>
+bg|sz|<sn> ч. <zt>
+bg|szzzz|<sn> ч. <zt>
 bg|m|<mn>
-bg|mz|<mn> <zt>
-bg|mzzzz|<mn> <zt>
+bg|mz|<mn> ч. <zt>
+bg|mzzzz|<mn> ч. <zt>
 bg|ms|<mn>:<sN>
-bg|msz|<mn>:<sN> <zt>
-bg|mszzzz|<mn>:<sN> <zt>
+bg|msz|<mn>:<sN> ч. <zt>
+bg|mszzzz|<mn>:<sN> ч. <zt>
 bg|h|<hn> ч. <at>
 bg|hz|<hn> ч. <at> <zt>
 bg|hzzzz|<hn> ч. <at> <zt>
@@ -828,36 +828,36 @@ bg|Hmzzzz|<hN>:<mN> ч. <zt>
 bg|Hms|<hN>:<mN>:<sN> ч.
 bg|Hmsz|<hn>:<mN>:<sN> ч. <zt>
 bg|Hmszzzz|<hn>:<mN>:<sN> ч. <zt>
-bg|yMMMdh|<dn>.<MN>.<yn> г., <hn> ч. <at>
-bg|yMMMdhm|<dn>.<MN>.<yn> г., <hn>:<mN> ч. <at>
-bg|yMMMdHm|<dn>.<MN>.<yn> г., <hN>:<mN> ч.
-bg|yMMMdhmz|<dn>.<MN>.<yn> г., <hn>:<mN> ч. <at> <zt>
-bg|yMMMdHms|<dn>.<MN>.<yn> г., <hN>:<mN>:<sN> ч.
-bg|yMMMdHmzzzz|<dn>.<MN>.<yn> г., <hN>:<mN> ч. <zt>
-bg|MMMEdh|<Et>, <dn>.<MN>, <hn> ч. <at>
-bg|MMMEdhm|<Et>, <dn>.<MN>, <hn>:<mN> ч. <at>
-bg|MMMEdHm|<Et>, <dn>.<MN>, <hN>:<mN> ч.
-bg|MMMEdhmz|<Et>, <dn>.<MN>, <hn>:<mN> ч. <at> <zt>
-bg|MMMEdHms|<Et>, <dn>.<MN>, <hN>:<mN>:<sN> ч.
-bg|MMMEdHmzzzz|<Et>, <dn>.<MN>, <hN>:<mN> ч. <zt>
-bg|yMdh|<dn>.<MN>.<yn> г., <hn> ч. <at>
-bg|yMdhm|<dn>.<MN>.<yn> г., <hn>:<mN> ч. <at>
-bg|yMdHm|<dn>.<MN>.<yn> г., <hN>:<mN> ч.
-bg|yMdhmz|<dn>.<MN>.<yn> г., <hn>:<mN> ч. <at> <zt>
-bg|yMdHms|<dn>.<MN>.<yn> г., <hN>:<mN>:<sN> ч.
-bg|yMdHmzzzz|<dn>.<MN>.<yn> г., <hN>:<mN> ч. <zt>
+bg|yMMMdh|<dn>.<MN>.<yn> г., <hn> ч. <at> ч.
+bg|yMMMdhm|<dn>.<MN>.<yn> г., <hn>:<mN> ч. <at> ч.
+bg|yMMMdHm|<dn>.<MN>.<yn> г., <hN>:<mN> ч. ч.
+bg|yMMMdhmz|<dn>.<MN>.<yn> г., <hn>:<mN> ч. <at> <zt> ч.
+bg|yMMMdHms|<dn>.<MN>.<yn> г., <hN>:<mN>:<sN> ч. ч.
+bg|yMMMdHmzzzz|<dn>.<MN>.<yn> г., <hN>:<mN> ч. <zt> ч.
+bg|MMMEdh|<Et>, <dn>.<MN>., <hn> ч. <at> ч.
+bg|MMMEdhm|<Et>, <dn>.<MN>., <hn>:<mN> ч. <at> ч.
+bg|MMMEdHm|<Et>, <dn>.<MN>., <hN>:<mN> ч. ч.
+bg|MMMEdhmz|<Et>, <dn>.<MN>., <hn>:<mN> ч. <at> <zt> ч.
+bg|MMMEdHms|<Et>, <dn>.<MN>., <hN>:<mN>:<sN> ч. ч.
+bg|MMMEdHmzzzz|<Et>, <dn>.<MN>., <hN>:<mN> ч. <zt> ч.
+bg|yMdh|<dn>.<MN>.<yn> г., <hn> ч. <at> ч.
+bg|yMdhm|<dn>.<MN>.<yn> г., <hn>:<mN> ч. <at> ч.
+bg|yMdHm|<dn>.<MN>.<yn> г., <hN>:<mN> ч. ч.
+bg|yMdhmz|<dn>.<MN>.<yn> г., <hn>:<mN> ч. <at> <zt> ч.
+bg|yMdHms|<dn>.<MN>.<yn> г., <hN>:<mN>:<sN> ч. ч.
+bg|yMdHmzzzz|<dn>.<MN>.<yn> г., <hN>:<mN> ч. <zt> ч.
 bg|Eh|<Et>, <hn> <at>
 bg|Ehm|<Et>, <hn>:<mN> ч. <at>
 bg|EHm|<Et>, <hN>:<mN> ч.
-bg|Ehmz|<Et>, <hn>:<mN> ч. <at> <zt>
+bg|Ehmz|<Et>, <hn>:<mN> ч. <at> <zt> ч.
 bg|EHms|<Et>, <hN>:<mN>:<sN> ч.
-bg|EHmzzzz|<Et>, <hN>:<mN> ч. <zt>
-bg|dh|<dn>, <hn> ч. <at>
-bg|dhm|<dn>, <hn>:<mN> ч. <at>
-bg|dHm|<dn>, <hN>:<mN> ч.
-bg|dhmz|<dn>, <hn>:<mN> ч. <at> <zt>
-bg|dHms|<dn>, <hN>:<mN>:<sN> ч.
-bg|dHmzzzz|<dn>, <hN>:<mN> ч. <zt>
+bg|EHmzzzz|<Et>, <hN>:<mN> ч. <zt> ч.
+bg|dh|<dn>, <hn> ч. <at> ч.
+bg|dhm|<dn>, <hn>:<mN> ч. <at> ч.
+bg|dHm|<dn>, <hN>:<mN> ч. ч.
+bg|dhmz|<dn>, <hn>:<mN> ч. <at> <zt> ч.
+bg|dHms|<dn>, <hN>:<mN>:<sN> ч. ч.
+bg|dHmzzzz|<dn>, <hN>:<mN> ч. <zt> ч.
 bg|MMMMdh|<dn> <Mt> в <hn> ч. <at>
 bg|MMMMdhm|<dn> <Mt> в <hn>:<mN> ч. <at>
 bg|MMMMdHm|<dn> <Mt> в <hN>:<mN> ч.
@@ -870,12 +870,12 @@ bg|yMMMMEEEEdHm|<Et>, <dn> <Mt> <yn> г. в <hN>:<mN> ч.
 bg|yMMMMEEEEdhmz|<Et>, <dn> <Mt> <yn> г. в <hn>:<mN> ч. <at> <zt>
 bg|yMMMMEEEEdHms|<Et>, <dn> <Mt> <yn> г. в <hN>:<mN>:<sN> ч.
 bg|yMMMMEEEEdHmzzzz|<Et>, <dn> <Mt> <yn> г. в <hN>:<mN> ч. <zt>
-bg|EEEEdh|<Et>, <dn>, <hn> ч. <at>
-bg|EEEEdhm|<Et>, <dn>, <hn>:<mN> ч. <at>
-bg|EEEEdHm|<Et>, <dn>, <hN>:<mN> ч.
-bg|EEEEdhmz|<Et>, <dn>, <hn>:<mN> ч. <at> <zt>
-bg|EEEEdHms|<Et>, <dn>, <hN>:<mN>:<sN> ч.
-bg|EEEEdHmzzzz|<Et>, <dn>, <hN>:<mN> ч. <zt>
+bg|EEEEdh|<Et>, <dn>, <hn> ч. <at> ч.
+bg|EEEEdhm|<Et>, <dn>, <hn>:<mN> ч. <at> ч.
+bg|EEEEdHm|<Et>, <dn>, <hN>:<mN> ч. ч.
+bg|EEEEdhmz|<Et>, <dn>, <hn>:<mN> ч. <at> <zt> ч.
+bg|EEEEdHms|<Et>, <dn>, <hN>:<mN>:<sN> ч. ч.
+bg|EEEEdHmzzzz|<Et>, <dn>, <hN>:<mN> ч. <zt> ч.
 ca|d|<dn>
 ca|E|<Et>
 ca|Ed|<Et> <dn>
@@ -883,57 +883,57 @@ ca|EEEE|<Et>
 ca|EEEEd|<Et> <dn>
 ca|M|<Mn>
 ca|Md|<dn>/<Mn>
-ca|ME|<Mn> <Et>
+ca|ME|<Et> <Mn>
 ca|MEd|<Et> <dn>/<Mn>
-ca|MEEEE|<Mn> <Et>
+ca|MEEEE|<Et> <Mn>
 ca|MEEEEd|<Et> <dn>/<Mn>
 ca|MM|<MN>
 ca|MMd|<dn>/<MN>
 ca|MME|<Et> (mes: <MN>)
 ca|MMEd|<Et> <dn>/<MN>
-ca|MMEEEE|<MN> <Et>
+ca|MMEEEE|<Et> <MN>
 ca|MMEEEEd|<Et> <dn>/<MN>
 ca|MMM|<Mt>
 ca|MMMd|<dn> <Mt>
-ca|MMME|<Mt> <Et>
+ca|MMME|<Et> <Mt>
 ca|MMMEd|<Et>, <dn> <Mt>
-ca|MMMEEEE|<Mt> <Et>
+ca|MMMEEEE|<Et> <Mt>
 ca|MMMEEEEd|<Et>, <dn> <Mt>
 ca|MMMM|<Mt>
 ca|MMMMd|<dn> <Mt>
 ca|MMMME|<Et> (mes: <Mt>)
 ca|MMMMEd|<Et>, <dn> <Mt>
-ca|MMMMEEEE|<Mt> <Et>
+ca|MMMMEEEE|<Et> <Mt>
 ca|MMMMEEEEd|<Et>, <dn> <Mt>
 ca|y|<yn>
 ca|yd|<yn> (dia: <dn>)
-ca|yE|<yn> <Et>
+ca|yE|<Et> <yn>
 ca|yEd|<yn> <Et> <dn>
-ca|yEEEE|<yn> <Et>
+ca|yEEEE|<Et> <yn>
 ca|yEEEEd|<yn> <Et> <dn>
 ca|yM|<Mn>/<yn>
 ca|yMd|<dn>/<Mn>/<yn>
-ca|yME|<Mn>/<yn> <Et>
+ca|yME|<Et> <Mn>/<yn>
 ca|yMEd|<Et>, <dn>/<Mn>/<yn>
-ca|yMEEEE|<Mn>/<yn> <Et>
+ca|yMEEEE|<Et> <Mn>/<yn>
 ca|yMEEEEd|<Et>, <dn>/<Mn>/<yn>
 ca|yMM|<MN>/<yn>
 ca|yMMd|<dn>/<MN>/<yn>
-ca|yMME|<MN>/<yn> <Et>
+ca|yMME|<Et> <MN>/<yn>
 ca|yMMEd|<Et>, <dn>/<MN>/<yn>
-ca|yMMEEEE|<MN>/<yn> <Et>
+ca|yMMEEEE|<Et> <MN>/<yn>
 ca|yMMEEEEd|<Et>, <dn>/<MN>/<yn>
 ca|yMMM|<Mt> del <yn>
 ca|yMMMd|<dn> <Mt> del <yn>
-ca|yMMME|<Mt> del <yn> <Et>
+ca|yMMME|<Et> <Mt> del <yn>
 ca|yMMMEd|<Et>, <dn> <Mt> <yn>
-ca|yMMMEEEE|<Mt> del <yn> <Et>
+ca|yMMMEEEE|<Et> <Mt> del <yn>
 ca|yMMMEEEEd|<Et>, <dn> <Mt> del <yn>
 ca|yMMMM|<Mt> del <yn>
 ca|yMMMMd|<dn> <Mt> del <yn>
-ca|yMMMME|<Mt> del <yn> <Et>
+ca|yMMMME|<Et> <Mt> del <yn>
 ca|yMMMMEd|<Et>, <dn> <Mt> del <yn>
-ca|yMMMMEEEE|<Mt> del <yn> <Et>
+ca|yMMMMEEEE|<Et> <Mt> del <yn>
 ca|yMMMMEEEEd|<Et>, <dn> <Mt> del <yn>
 ca|Gy|<yn> <Gt>
 ca|GyMMMd|<dn> <Mt> del <yn> <Gt>
@@ -961,11 +961,11 @@ ca|hms|<hn>:<mN>:<sN> <at>
 ca|hmsz|<hn>:<mN>:<sN> <at> <zt>
 ca|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 ca|H|<hn>
-ca|Hz|<hn> h <zt>
-ca|Hzzzz|<hn> h <zt>
+ca|Hz|<hn> <zt>
+ca|Hzzzz|<hn> <zt>
 ca|Hs|<hn> (segon: <sn>)
-ca|Hsz|<hn> h <zt> (segon: <sn>)
-ca|Hszzzz|<hn> h <zt> (segon: <sn>)
+ca|Hsz|<hn> <zt> (segon: <sn>)
+ca|Hszzzz|<hn> <zt> (segon: <sn>)
 ca|Hm|<hn>:<mN>
 ca|Hmz|<hn>:<mN> <zt>
 ca|Hmzzzz|<hn>:<mN> <zt>
@@ -1027,57 +1027,57 @@ cs|EEEE|<Et>
 cs|EEEEd|<Et> <dn>.
 cs|M|<Mn>
 cs|Md|<dn>. <Mn>.
-cs|ME|<Mn> <Et>
+cs|ME|<Et> <Mn>
 cs|MEd|<Et> <dn>. <Mn>.
-cs|MEEEE|<Mn> <Et>
+cs|MEEEE|<Et> <Mn>
 cs|MEEEEd|<Et> <dn>. <Mn>.
 cs|MM|<MN>
 cs|MMd|<dn>. <MN>.
 cs|MME|<Et> (měsíc: <MN>)
 cs|MMEd|<Et> <dn>. <MN>.
-cs|MMEEEE|<MN> <Et>
+cs|MMEEEE|<Et> <MN>
 cs|MMEEEEd|<Et> <dn>. <MN>.
 cs|MMM|<Mt>
 cs|MMMd|<dn>. <Mn>.
-cs|MMME|<Mt> <Et>
+cs|MMME|<Et> <Mt>
 cs|MMMEd|<Et> <dn>. <Mn>.
-cs|MMMEEEE|<Mt> <Et>
+cs|MMMEEEE|<Et> <Mt>
 cs|MMMEEEEd|<Et> <dn>. <Mn>.
 cs|MMMM|<Mt>
 cs|MMMMd|<dn>. <Mt>
 cs|MMMME|<Et> (měsíc: <Mt>)
 cs|MMMMEd|<Et> <dn>. <Mt>
-cs|MMMMEEEE|<Mt> <Et>
+cs|MMMMEEEE|<Et> <Mt>
 cs|MMMMEEEEd|<Et> <dn>. <Mt>
 cs|y|<yn>
 cs|yd|<yn> (den: <dn>.)
-cs|yE|<yn> <Et>
+cs|yE|<Et> <yn>
 cs|yEd|<yn> <Et> <dn>.
-cs|yEEEE|<yn> <Et>
+cs|yEEEE|<Et> <yn>
 cs|yEEEEd|<yn> <Et> <dn>.
 cs|yM|<Mn>/<yn>
 cs|yMd|<dn>. <Mn>. <yn>
-cs|yME|<Mn>/<yn> <Et>
+cs|yME|<Et> <Mn>/<yn>
 cs|yMEd|<Et> <dn>. <Mn>. <yn>
-cs|yMEEEE|<Mn>/<yn> <Et>
+cs|yMEEEE|<Et> <Mn>/<yn>
 cs|yMEEEEd|<Et> <dn>. <Mn>. <yn>
 cs|yMM|<MN>/<yn>
 cs|yMMd|<dn>. <MN>. <yn>
-cs|yMME|<MN>/<yn> <Et>
+cs|yMME|<Et> <MN>/<yn>
 cs|yMMEd|<Et> <dn>. <MN>. <yn>
-cs|yMMEEEE|<MN>/<yn> <Et>
+cs|yMMEEEE|<Et> <MN>/<yn>
 cs|yMMEEEEd|<Et> <dn>. <MN>. <yn>
 cs|yMMM|<Mt> <yn>
 cs|yMMMd|<dn>. <Mn>. <yn>
-cs|yMMME|<Mt> <yn> <Et>
+cs|yMMME|<Et> <Mt> <yn>
 cs|yMMMEd|<Et> <dn>. <Mn>. <yn>
-cs|yMMMEEEE|<Mt> <yn> <Et>
+cs|yMMMEEEE|<Et> <Mt> <yn>
 cs|yMMMEEEEd|<Et> <dn>. <Mt> <yn>
 cs|yMMMM|<Mt> <yn>
 cs|yMMMMd|<dn>. <Mt> <yn>
-cs|yMMMME|<Mt> <yn> <Et>
+cs|yMMMME|<Et> <Mt> <yn>
 cs|yMMMMEd|<Et> <dn>. <Mt> <yn>
-cs|yMMMMEEEE|<Mt> <yn> <Et>
+cs|yMMMMEEEE|<Et> <Mt> <yn>
 cs|yMMMMEEEEd|<Et> <dn>. <Mt> <yn>
 cs|Gy|<yn> <Gt>
 cs|GyMMMd|<dn>. <Mn>. <yn> <Gt>
@@ -1105,11 +1105,11 @@ cs|hms|<hn>:<mN>:<sN> <at>
 cs|hmsz|<hn>:<mN>:<sN> <at> <zt>
 cs|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 cs|H|<hn>
-cs|Hz|<hn> h <zt>
-cs|Hzzzz|<hn> h <zt>
+cs|Hz|<hn> <zt>
+cs|Hzzzz|<hn> <zt>
 cs|Hs|<hn> (sekunda: <sn>)
-cs|Hsz|<hn> h <zt> (sekunda: <sn>)
-cs|Hszzzz|<hn> h <zt> (sekunda: <sn>)
+cs|Hsz|<hn> <zt> (sekunda: <sn>)
+cs|Hszzzz|<hn> <zt> (sekunda: <sn>)
 cs|Hm|<hn>:<mN>
 cs|Hmz|<hn>:<mN> <zt>
 cs|Hmzzzz|<hn>:<mN> <zt>
@@ -1171,57 +1171,57 @@ da|EEEE|<Et>
 da|EEEEd|<Et> den <dn>.
 da|M|<Mn>
 da|Md|<dn>.<Mn>
-da|ME|<Mn> <Et>
+da|ME|<Et> <Mn>
 da|MEd|<Et> <dn>.<Mn>
-da|MEEEE|<Mn> <Et>
+da|MEEEE|<Et> <Mn>
 da|MEEEEd|<Et> <dn>.<Mn>
 da|MM|<MN>
 da|MMd|<dn>.<MN>
 da|MME|<Et> (måned: <MN>)
 da|MMEd|<Et> <dn>.<MN>
-da|MMEEEE|<MN> <Et>
+da|MMEEEE|<Et> <MN>
 da|MMEEEEd|<Et> <dn>.<MN>
 da|MMM|<Mt>
 da|MMMd|<dn>. <Mt>
-da|MMME|<Mt> <Et>
+da|MMME|<Et> <Mt>
 da|MMMEd|<Et> <dn>. <Mt>
-da|MMMEEEE|<Mt> <Et>
+da|MMMEEEE|<Et> <Mt>
 da|MMMEEEEd|<Et> <dn>. <Mt>
 da|MMMM|<Mt>
 da|MMMMd|<dn>. <Mt>
 da|MMMME|<Et> (måned: <Mt>)
 da|MMMMEd|<Et> <dn>. <Mt>
-da|MMMMEEEE|<Mt> <Et>
+da|MMMMEEEE|<Et> <Mt>
 da|MMMMEEEEd|<Et> <dn>. <Mt>
 da|y|<yn>
 da|yd|<yn> (dag: <dn>.)
-da|yE|<yn> <Et>
+da|yE|<Et> <yn>
 da|yEd|<yn> <Et> den <dn>.
-da|yEEEE|<yn> <Et>
+da|yEEEE|<Et> <yn>
 da|yEEEEd|<yn> <Et> den <dn>.
 da|yM|<Mn>.<yn>
 da|yMd|<dn>.<Mn>.<yn>
-da|yME|<Mn>.<yn> <Et>
+da|yME|<Et> <Mn>.<yn>
 da|yMEd|<Et> <dn>.<Mn>.<yn>
-da|yMEEEE|<Mn>.<yn> <Et>
+da|yMEEEE|<Et> <Mn>.<yn>
 da|yMEEEEd|<Et> <dn>.<Mn>.<yn>
 da|yMM|<MN>.<yn>
 da|yMMd|<dn>.<MN>.<yn>
-da|yMME|<MN>.<yn> <Et>
+da|yMME|<Et> <MN>.<yn>
 da|yMMEd|<Et> <dn>.<MN>.<yn>
-da|yMMEEEE|<MN>.<yn> <Et>
+da|yMMEEEE|<Et> <MN>.<yn>
 da|yMMEEEEd|<Et> <dn>.<MN>.<yn>
 da|yMMM|<Mt> <yn>
 da|yMMMd|<dn>. <Mt> <yn>
-da|yMMME|<Mt> <yn> <Et>
+da|yMMME|<Et> <Mt> <yn>
 da|yMMMEd|<Et> <dn>. <Mt> <yn>
-da|yMMMEEEE|<Mt> <yn> <Et>
+da|yMMMEEEE|<Et> <Mt> <yn>
 da|yMMMEEEEd|<Et> den <dn>. <Mt> <yn>
 da|yMMMM|<Mt> <yn>
 da|yMMMMd|<dn>. <Mt> <yn>
-da|yMMMME|<Mt> <yn> <Et>
-da|yMMMMEd|<Et> den <dn>. <Mt> <yn>
-da|yMMMMEEEE|<Mt> <yn> <Et>
+da|yMMMME|<Et> <Mt> <yn>
+da|yMMMMEd|<Et> <dn>. <Mt> <yn>
+da|yMMMMEEEE|<Et> <Mt> <yn>
 da|yMMMMEEEEd|<Et> den <dn>. <Mt> <yn>
 da|Gy|<yn> <Gt>
 da|GyMMMd|<dn>. <Mt> <yn> <Gt>
@@ -1249,11 +1249,11 @@ da|hms|<hn>.<mN>.<sN> <at>
 da|hmsz|<hn>.<mN>.<sN> <at> <zt>
 da|hmszzzz|<hn>.<mN>.<sN> <at> <zt>
 da|H|<hN>
-da|Hz|<hN>h <zt>
-da|Hzzzz|<hN>h <zt>
+da|Hz|<hN> <zt>
+da|Hzzzz|<hN> <zt>
 da|Hs|<hN> (sekund: <sn>)
-da|Hsz|<hN>h <zt> (sekund: <sn>)
-da|Hszzzz|<hN>h <zt> (sekund: <sn>)
+da|Hsz|<hN> <zt> (sekund: <sn>)
+da|Hszzzz|<hN> <zt> (sekund: <sn>)
 da|Hm|<hN>.<mN>
 da|Hmz|<hN>.<mN> <zt>
 da|Hmzzzz|<hN>.<mN> <zt>
@@ -1315,61 +1315,60 @@ de|EEEE|<Et>
 de|EEEEd|<Et>, <dn>.
 de|M|<Mn>
 de|Md|<dn>.<Mn>.
-de|ME|<Mn> <Et>
+de|ME|<Et>, <Mn>
 de|MEd|<Et>, <dn>.<Mn>.
-de|MEEEE|<Mn> <Et>
+de|MEEEE|<Et>, <Mn>
 de|MEEEEd|<Et>, <dn>.<Mn>.
 de|MM|<MN>
 de|MMd|<dN>.<MN>.
 de|MME|<Et> (Monat: <MN>)
 de|MMEd|<Et>, <dn>.<MN>.
-de|MMEEEE|<MN> <Et>
+de|MMEEEE|<Et>, <MN>
 de|MMEEEEd|<Et>, <dn>.<MN>.
 de|MMM|<Mt>
 de|MMMd|<dn>. <Mt>
-de|MMME|<Mt> <Et>
+de|MMME|<Et>, <Mt>
 de|MMMEd|<Et>, <dn>. <Mt>
-de|MMMEEEE|<Mt> <Et>
+de|MMMEEEE|<Et>, <Mt>
 de|MMMEEEEd|<Et>, <dn>. <Mt>
 de|MMMM|<Mt>
 de|MMMMd|<dn>. <Mt>
 de|MMMME|<Et> (Monat: <Mt>)
 de|MMMMEd|<Et>, <dn>. <Mt>
-de|MMMMEEEE|<Mt> <Et>
+de|MMMMEEEE|<Et>, <Mt>
 de|MMMMEEEEd|<Et>, <dn>. <Mt>
 de|y|<yn>
 de|yd|<yn> (Tag: <dn>)
-de|yE|<yn> <Et>
+de|yE|<Et>, <yn>
 de|yEd|<yn> <Et>, <dn>.
-de|yEEEE|<yn> <Et>
+de|yEEEE|<Et>, <yn>
 de|yEEEEd|<yn> <Et>, <dn>.
 de|yM|<Mn>/<yn>
 de|yMd|<dn>.<Mn>.<yn>
-de|yME|<Mn>/<yn> <Et>
+de|yME|<Et>, <Mn>/<yn>
 de|yMEd|<Et>, <dn>.<Mn>.<yn>
-de|yMEEEE|<Mn>/<yn> <Et>
+de|yMEEEE|<Et>, <Mn>/<yn>
 de|yMEEEEd|<Et>, <dn>.<Mn>.<yn>
 de|yMM|<MN>/<yn>
 de|yMMd|<dn>.<MN>.<yn>
-de|yMME|<MN>/<yn> <Et>
+de|yMME|<Et>, <MN>/<yn>
 de|yMMEd|<Et>, <dn>.<MN>.<yn>
-de|yMMEEEE|<MN>/<yn> <Et>
+de|yMMEEEE|<Et>, <MN>/<yn>
 de|yMMEEEEd|<Et>, <dn>.<MN>.<yn>
 de|yMMM|<Mt> <yn>
 de|yMMMd|<dn>. <Mt> <yn>
-de|yMMME|<Mt> <yn> <Et>
+de|yMMME|<Et>, <Mt> <yn>
 de|yMMMEd|<Et>, <dn>. <Mt> <yn>
-de|yMMMEEEE|<Mt> <yn> <Et>
+de|yMMMEEEE|<Et>, <Mt> <yn>
 de|yMMMEEEEd|<Et>, <dn>. <Mt> <yn>
 de|yMMMM|<Mt> <yn>
 de|yMMMMd|<dn>. <Mt> <yn>
-de|yMMMME|<Mt> <yn> <Et>
+de|yMMMME|<Et>, <Mt> <yn>
 de|yMMMMEd|<Et>, <dn>. <Mt> <yn>
-de|yMMMMEEEE|<Mt> <yn> <Et>
+de|yMMMMEEEE|<Et>, <Mt> <yn>
 de|yMMMMEEEEd|<Et>, <dn>. <Mt> <yn>
 de|Gy|<yn> <Gt>
 de|GyMMMd|<dn>. <Mt> <yn> <Gt>
-de|GyMMMMEEEEd|<Et>, <dn>. <Mt> <yn> <Gt>
 de|GyMd|<dN>.<MN>.<yn> <Gt>
 de|s|<sn>
 de|sz|<sn> <zt>
@@ -1459,57 +1458,57 @@ el|EEEE|<Et>
 el|EEEEd|<Et> <dn>
 el|M|<Mn>
 el|Md|<dn>/<Mn>
-el|ME|<Mn> <Et>
+el|ME|<Et>, <Mn>
 el|MEd|<Et> <dn>/<Mn>
-el|MEEEE|<Mn> <Et>
+el|MEEEE|<Et>, <Mn>
 el|MEEEEd|<Et> <dn>/<Mn>
 el|MM|<MN>
 el|MMd|<dn>/<MN>
 el|MME|<Et> (μήνας: <MN>)
 el|MMEd|<Et> <dn>/<MN>
-el|MMEEEE|<MN> <Et>
+el|MMEEEE|<Et>, <MN>
 el|MMEEEEd|<Et> <dn>/<MN>
 el|MMM|<Mt>
 el|MMMd|<dn> <Mt>
-el|MMME|<Mt> <Et>
+el|MMME|<Et>, <Mt>
 el|MMMEd|<Et> <dn> <Mt>
-el|MMMEEEE|<Mt> <Et>
+el|MMMEEEE|<Et>, <Mt>
 el|MMMEEEEd|<Et> <dn> <Mt>
 el|MMMM|<Mt>
 el|MMMMd|<dn> <Mt>
 el|MMMME|<Et> (μήνας: <Mt>)
 el|MMMMEd|<Et> <dn> <Mt>
-el|MMMMEEEE|<Mt> <Et>
+el|MMMMEEEE|<Et>, <Mt>
 el|MMMMEEEEd|<Et> <dn> <Mt>
 el|y|<yn>
 el|yd|<yn> (ημέρα: <dn>)
-el|yE|<yn> <Et>
+el|yE|<Et>, <yn>
 el|yEd|<yn> <Et> <dn>
-el|yEEEE|<yn> <Et>
+el|yEEEE|<Et>, <yn>
 el|yEEEEd|<yn> <Et> <dn>
 el|yM|<Mn>/<yn>
 el|yMd|<dn>/<Mn>/<yn>
-el|yME|<Mn>/<yn> <Et>
+el|yME|<Et>, <Mn>/<yn>
 el|yMEd|<Et> <dn>/<Mn>/<yn>
-el|yMEEEE|<Mn>/<yn> <Et>
+el|yMEEEE|<Et>, <Mn>/<yn>
 el|yMEEEEd|<Et> <dn>/<Mn>/<yn>
 el|yMM|<MN>/<yn>
 el|yMMd|<dn>/<MN>/<yn>
-el|yMME|<MN>/<yn> <Et>
+el|yMME|<Et>, <MN>/<yn>
 el|yMMEd|<Et> <dn>/<MN>/<yn>
-el|yMMEEEE|<MN>/<yn> <Et>
+el|yMMEEEE|<Et>, <MN>/<yn>
 el|yMMEEEEd|<Et> <dn>/<MN>/<yn>
 el|yMMM|<Mt> <yn>
 el|yMMMd|<dn> <Mt> <yn>
-el|yMMME|<Mt> <yn> <Et>
+el|yMMME|<Et>, <Mt> <yn>
 el|yMMMEd|<Et> <dn> <Mt> <yn>
-el|yMMMEEEE|<Mt> <yn> <Et>
+el|yMMMEEEE|<Et>, <Mt> <yn>
 el|yMMMEEEEd|<Et> <dn> <Mt> <yn>
 el|yMMMM|<Mt> <yn>
 el|yMMMMd|<dn> <Mt> <yn>
-el|yMMMME|<Mt> <yn> <Et>
+el|yMMMME|<Et>, <Mt> <yn>
 el|yMMMMEd|<Et> <dn> <Mt> <yn>
-el|yMMMMEEEE|<Mt> <yn> <Et>
+el|yMMMMEEEE|<Et>, <Mt> <yn>
 el|yMMMMEEEEd|<Et> <dn> <Mt> <yn>
 el|Gy|<yn> <Gt>
 el|GyMMMd|<dn> <Mt> <yn> <Gt>
@@ -1537,11 +1536,11 @@ el|hms|<hn>:<mN>:<sN> <at>
 el|hmsz|<hn>:<mN>:<sN> <at> <zt>
 el|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 el|H|<hN>
-el|Hz|<hN>h (<zt>)
-el|Hzzzz|<hN>h (<zt>)
+el|Hz|<hN> (<zt>)
+el|Hzzzz|<hN> (<zt>)
 el|Hs|<hN> (δευτερόλεπτο: <sn>)
-el|Hsz|<hN>h (<zt>) (δευτερόλεπτο: <sn>)
-el|Hszzzz|<hN>h (<zt>) (δευτερόλεπτο: <sn>)
+el|Hsz|<hN> (<zt>) (δευτερόλεπτο: <sn>)
+el|Hszzzz|<hN> (<zt>) (δευτερόλεπτο: <sn>)
 el|Hm|<hN>:<mN>
 el|Hmz|<hN>:<mN> (<zt>)
 el|Hmzzzz|<hN>:<mN> (<zt>)
@@ -1603,57 +1602,57 @@ en|EEEE|<Et>
 en|EEEEd|<dn> <Et>
 en|M|<Mn>
 en|Md|<Mn>/<dn>
-en|ME|<Mn> <Et>
+en|ME|<Et>, <Mn>
 en|MEd|<Et>, <Mn>/<dn>
-en|MEEEE|<Mn> <Et>
+en|MEEEE|<Et>, <Mn>
 en|MEEEEd|<Et>, <Mn>/<dn>
 en|MM|<MN>
 en|MMd|<MN>/<dn>
 en|MME|<Et> (month: <MN>)
 en|MMEd|<Et>, <MN>/<dn>
-en|MMEEEE|<MN> <Et>
+en|MMEEEE|<Et>, <MN>
 en|MMEEEEd|<Et>, <MN>/<dn>
 en|MMM|<Mt>
 en|MMMd|<Mt> <dn>
-en|MMME|<Mt> <Et>
+en|MMME|<Et>, <Mt>
 en|MMMEd|<Et>, <Mt> <dn>
-en|MMMEEEE|<Mt> <Et>
+en|MMMEEEE|<Et>, <Mt>
 en|MMMEEEEd|<Et>, <Mt> <dn>
 en|MMMM|<Mt>
 en|MMMMd|<Mt> <dn>
 en|MMMME|<Et> (month: <Mt>)
 en|MMMMEd|<Et>, <Mt> <dn>
-en|MMMMEEEE|<Mt> <Et>
+en|MMMMEEEE|<Et>, <Mt>
 en|MMMMEEEEd|<Et>, <Mt> <dn>
 en|y|<yn>
 en|yd|<yn> (day: <dn>)
-en|yE|<yn> <Et>
+en|yE|<Et>, <yn>
 en|yEd|<dn> <Et> <yn>
-en|yEEEE|<yn> <Et>
+en|yEEEE|<Et>, <yn>
 en|yEEEEd|<dn> <Et> <yn>
 en|yM|<Mn>/<yn>
 en|yMd|<Mn>/<dn>/<yn>
-en|yME|<Mn>/<yn> <Et>
+en|yME|<Et>, <Mn>/<yn>
 en|yMEd|<Et>, <Mn>/<dn>/<yn>
-en|yMEEEE|<Mn>/<yn> <Et>
+en|yMEEEE|<Et>, <Mn>/<yn>
 en|yMEEEEd|<Et>, <Mn>/<dn>/<yn>
 en|yMM|<MN>/<yn>
 en|yMMd|<MN>/<dn>/<yn>
-en|yMME|<MN>/<yn> <Et>
+en|yMME|<Et>, <MN>/<yn>
 en|yMMEd|<Et>, <MN>/<dn>/<yn>
-en|yMMEEEE|<MN>/<yn> <Et>
+en|yMMEEEE|<Et>, <MN>/<yn>
 en|yMMEEEEd|<Et>, <MN>/<dn>/<yn>
 en|yMMM|<Mt> <yn>
 en|yMMMd|<Mt> <dn>, <yn>
-en|yMMME|<Mt> <yn> <Et>
+en|yMMME|<Et>, <Mt> <yn>
 en|yMMMEd|<Et>, <Mt> <dn>, <yn>
-en|yMMMEEEE|<Mt> <yn> <Et>
+en|yMMMEEEE|<Et>, <Mt> <yn>
 en|yMMMEEEEd|<Et>, <Mt> <dn>, <yn>
 en|yMMMM|<Mt> <yn>
 en|yMMMMd|<Mt> <dn>, <yn>
-en|yMMMME|<Mt> <yn> <Et>
+en|yMMMME|<Et>, <Mt> <yn>
 en|yMMMMEd|<Et>, <Mt> <dn>, <yn>
-en|yMMMMEEEE|<Mt> <yn> <Et>
+en|yMMMMEEEE|<Et>, <Mt> <yn>
 en|yMMMMEEEEd|<Et>, <Mt> <dn>, <yn>
 en|Gy|<yn> <Gt>
 en|GyMMMd|<Mt> <dn>, <yn> <Gt>
@@ -1681,11 +1680,11 @@ en|hms|<hn>:<mN>:<sN> <at>
 en|hmsz|<hn>:<mN>:<sN> <at> <zt>
 en|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 en|H|<hN>
-en|Hz|<hN>h <zt>
-en|Hzzzz|<hN>h <zt>
+en|Hz|<hN> <zt>
+en|Hzzzz|<hN> <zt>
 en|Hs|<hN> (second: <sn>)
-en|Hsz|<hN>h <zt> (second: <sn>)
-en|Hszzzz|<hN>h <zt> (second: <sn>)
+en|Hsz|<hN> <zt> (second: <sn>)
+en|Hszzzz|<hN> <zt> (second: <sn>)
 en|Hm|<hN>:<mN>
 en|Hmz|<hN>:<mN> <zt>
 en|Hmzzzz|<hN>:<mN> <zt>
@@ -1747,57 +1746,57 @@ en-GB|EEEE|<Et>
 en-GB|EEEEd|<Et> <dn>
 en-GB|M|<Mn>
 en-GB|Md|<dN>/<MN>
-en-GB|ME|<Mn> <Et>
+en-GB|ME|<Et>, <Mn>
 en-GB|MEd|<Et> <dN>/<MN>
-en-GB|MEEEE|<Mn> <Et>
+en-GB|MEEEE|<Et>, <Mn>
 en-GB|MEEEEd|<Et> <dN>/<MN>
 en-GB|MM|<MN>
 en-GB|MMd|<dn>/<MN>
 en-GB|MME|<Et> (month: <MN>)
 en-GB|MMEd|<Et> <dN>/<MN>
-en-GB|MMEEEE|<MN> <Et>
+en-GB|MMEEEE|<Et>, <MN>
 en-GB|MMEEEEd|<Et> <dN>/<MN>
 en-GB|MMM|<Mt>
 en-GB|MMMd|<dn> <Mt>
-en-GB|MMME|<Mt> <Et>
+en-GB|MMME|<Et>, <Mt>
 en-GB|MMMEd|<Et> <dn> <Mt>
-en-GB|MMMEEEE|<Mt> <Et>
+en-GB|MMMEEEE|<Et>, <Mt>
 en-GB|MMMEEEEd|<Et> <dn> <Mt>
 en-GB|MMMM|<Mt>
 en-GB|MMMMd|<dn> <Mt>
 en-GB|MMMME|<Et> (month: <Mt>)
 en-GB|MMMMEd|<Et> <dn> <Mt>
-en-GB|MMMMEEEE|<Mt> <Et>
+en-GB|MMMMEEEE|<Et>, <Mt>
 en-GB|MMMMEEEEd|<Et> <dn> <Mt>
 en-GB|y|<yn>
 en-GB|yd|<yn> (day: <dn>)
-en-GB|yE|<yn> <Et>
+en-GB|yE|<Et>, <yn>
 en-GB|yEd|<Et> <dn> <yn>
-en-GB|yEEEE|<yn> <Et>
+en-GB|yEEEE|<Et>, <yn>
 en-GB|yEEEEd|<Et> <dn> <yn>
 en-GB|yM|<MN>/<yn>
 en-GB|yMd|<dN>/<MN>/<yn>
-en-GB|yME|<MN>/<yn> <Et>
+en-GB|yME|<Et>, <MN>/<yn>
 en-GB|yMEd|<Et>, <dN>/<MN>/<yn>
-en-GB|yMEEEE|<MN>/<yn> <Et>
+en-GB|yMEEEE|<Et>, <MN>/<yn>
 en-GB|yMEEEEd|<Et>, <dN>/<MN>/<yn>
 en-GB|yMM|<MN>/<yn>
 en-GB|yMMd|<dn>/<MN>/<yn>
-en-GB|yMME|<MN>/<yn> <Et>
+en-GB|yMME|<Et>, <MN>/<yn>
 en-GB|yMMEd|<Et>, <dN>/<MN>/<yn>
-en-GB|yMMEEEE|<MN>/<yn> <Et>
+en-GB|yMMEEEE|<Et>, <MN>/<yn>
 en-GB|yMMEEEEd|<Et>, <dN>/<MN>/<yn>
 en-GB|yMMM|<Mt> <yn>
 en-GB|yMMMd|<dn> <Mt> <yn>
-en-GB|yMMME|<Mt> <yn> <Et>
+en-GB|yMMME|<Et>, <Mt> <yn>
 en-GB|yMMMEd|<Et>, <dn> <Mt> <yn>
-en-GB|yMMMEEEE|<Mt> <yn> <Et>
+en-GB|yMMMEEEE|<Et>, <Mt> <yn>
 en-GB|yMMMEEEEd|<Et>, <dn> <Mt> <yn>
 en-GB|yMMMM|<Mt> <yn>
 en-GB|yMMMMd|<dn> <Mt> <yn>
-en-GB|yMMMME|<Mt> <yn> <Et>
+en-GB|yMMMME|<Et>, <Mt> <yn>
 en-GB|yMMMMEd|<Et>, <dn> <Mt> <yn>
-en-GB|yMMMMEEEE|<Mt> <yn> <Et>
+en-GB|yMMMMEEEE|<Et>, <Mt> <yn>
 en-GB|yMMMMEEEEd|<Et>, <dn> <Mt> <yn>
 en-GB|Gy|<yn> <Gt>
 en-GB|GyMMMd|<dn> <Mt> <yn> <Gt>
@@ -1825,11 +1824,11 @@ en-GB|hms|<hn>:<mN>:<sN> <at>
 en-GB|hmsz|<hn>:<mN>:<sN> <at> <zt>
 en-GB|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 en-GB|H|<hN>
-en-GB|Hz|<hN>h <zt>
-en-GB|Hzzzz|<hN>h <zt>
+en-GB|Hz|<hN> <zt>
+en-GB|Hzzzz|<hN> <zt>
 en-GB|Hs|<hN> (second: <sn>)
-en-GB|Hsz|<hN>h <zt> (second: <sn>)
-en-GB|Hszzzz|<hN>h <zt> (second: <sn>)
+en-GB|Hsz|<hN> <zt> (second: <sn>)
+en-GB|Hszzzz|<hN> <zt> (second: <sn>)
 en-GB|Hm|<hN>:<mN>
 en-GB|Hmz|<hN>:<mN> <zt>
 en-GB|Hmzzzz|<hN>:<mN> <zt>
@@ -1891,57 +1890,57 @@ en-AU|EEEE|<Et>
 en-AU|EEEEd|<Et> <dn>
 en-AU|M|<Mn>
 en-AU|Md|<dn>/<Mn>
-en-AU|ME|<Mn> <Et>
-en-AU|MEd|<Et>, <dn>/<Mn>
-en-AU|MEEEE|<Mn> <Et>
-en-AU|MEEEEd|<Et>, <dn>/<Mn>
+en-AU|ME|<Et>, <Mn>
+en-AU|MEd|<Et> <dN>/<MN>
+en-AU|MEEEE|<Et>, <Mn>
+en-AU|MEEEEd|<Et> <dN>/<MN>
 en-AU|MM|<MN>
 en-AU|MMd|<dn>/<MN>
 en-AU|MME|<Et> (month: <MN>)
-en-AU|MMEd|<Et>, <dn>/<MN>
-en-AU|MMEEEE|<MN> <Et>
-en-AU|MMEEEEd|<Et>, <dn>/<MN>
+en-AU|MMEd|<Et> <dN>/<MN>
+en-AU|MMEEEE|<Et>, <MN>
+en-AU|MMEEEEd|<Et> <dN>/<MN>
 en-AU|MMM|<Mt>
 en-AU|MMMd|<dn> <Mt>
-en-AU|MMME|<Mt> <Et>
-en-AU|MMMEd|<Et>, <dn> <Mt>
-en-AU|MMMEEEE|<Mt> <Et>
+en-AU|MMME|<Et>, <Mt>
+en-AU|MMMEd|<Et> <dn> <Mt>
+en-AU|MMMEEEE|<Et>, <Mt>
 en-AU|MMMEEEEd|<Et> <dn> <Mt>
 en-AU|MMMM|<Mt>
 en-AU|MMMMd|<dn> <Mt>
 en-AU|MMMME|<Et> (month: <Mt>)
 en-AU|MMMMEd|<Et> <dn> <Mt>
-en-AU|MMMMEEEE|<Mt> <Et>
+en-AU|MMMMEEEE|<Et>, <Mt>
 en-AU|MMMMEEEEd|<Et> <dn> <Mt>
 en-AU|y|<yn>
 en-AU|yd|<yn> (day: <dn>)
-en-AU|yE|<yn> <Et>
+en-AU|yE|<Et>, <yn>
 en-AU|yEd|<Et> <dn> <yn>
-en-AU|yEEEE|<yn> <Et>
+en-AU|yEEEE|<Et>, <yn>
 en-AU|yEEEEd|<Et> <dn> <yn>
 en-AU|yM|<MN>/<yn>
 en-AU|yMd|<dN>/<MN>/<yn>
-en-AU|yME|<MN>/<yn> <Et>
-en-AU|yMEd|<Et>, <dN>/<MN>/<yn>
-en-AU|yMEEEE|<MN>/<yn> <Et>
-en-AU|yMEEEEd|<Et>, <dN>/<MN>/<yn>
+en-AU|yME|<Et>, <MN>/<yn>
+en-AU|yMEd|<Et> <dN>/<MN>/<yn>
+en-AU|yMEEEE|<Et>, <MN>/<yn>
+en-AU|yMEEEEd|<Et> <dN>/<MN>/<yn>
 en-AU|yMM|<MN>/<yn>
 en-AU|yMMd|<dN>/<MN>/<yn>
-en-AU|yMME|<MN>/<yn> <Et>
-en-AU|yMMEd|<Et>, <dN>/<MN>/<yn>
-en-AU|yMMEEEE|<MN>/<yn> <Et>
-en-AU|yMMEEEEd|<Et>, <dN>/<MN>/<yn>
+en-AU|yMME|<Et>, <MN>/<yn>
+en-AU|yMMEd|<Et> <dN>/<MN>/<yn>
+en-AU|yMMEEEE|<Et>, <MN>/<yn>
+en-AU|yMMEEEEd|<Et> <dN>/<MN>/<yn>
 en-AU|yMMM|<Mt> <yn>
 en-AU|yMMMd|<dn> <Mt> <yn>
-en-AU|yMMME|<Mt> <yn> <Et>
-en-AU|yMMMEd|<Et>, <dn> <Mt> <yn>
-en-AU|yMMMEEEE|<Mt> <yn> <Et>
+en-AU|yMMME|<Et>, <Mt> <yn>
+en-AU|yMMMEd|<Et> <dn> <Mt> <yn>
+en-AU|yMMMEEEE|<Et>, <Mt> <yn>
 en-AU|yMMMEEEEd|<Et> <dn> <Mt> <yn>
 en-AU|yMMMM|<Mt> <yn>
 en-AU|yMMMMd|<dn> <Mt> <yn>
-en-AU|yMMMME|<Mt> <yn> <Et>
+en-AU|yMMMME|<Et>, <Mt> <yn>
 en-AU|yMMMMEd|<Et> <dn> <Mt> <yn>
-en-AU|yMMMMEEEE|<Mt> <yn> <Et>
+en-AU|yMMMMEEEE|<Et>, <Mt> <yn>
 en-AU|yMMMMEEEEd|<Et> <dn> <Mt> <yn>
 en-AU|Gy|<yn> <Gt>
 en-AU|GyMMMd|<dn> <Mt> <yn> <Gt>
@@ -1969,11 +1968,11 @@ en-AU|hms|<hn>:<mN>:<sN> <at>
 en-AU|hmsz|<hn>:<mN>:<sN> <at> <zt>
 en-AU|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 en-AU|H|<hN>
-en-AU|Hz|<hN>h <zt>
-en-AU|Hzzzz|<hN>h <zt>
+en-AU|Hz|<hN> <zt>
+en-AU|Hzzzz|<hN> <zt>
 en-AU|Hs|<hN> (second: <sn>)
-en-AU|Hsz|<hN>h <zt> (second: <sn>)
-en-AU|Hszzzz|<hN>h <zt> (second: <sn>)
+en-AU|Hsz|<hN> <zt> (second: <sn>)
+en-AU|Hszzzz|<hN> <zt> (second: <sn>)
 en-AU|Hm|<hN>:<mN>
 en-AU|Hmz|<hN>:<mN> <zt>
 en-AU|Hmzzzz|<hN>:<mN> <zt>
@@ -1986,12 +1985,12 @@ en-AU|yMMMdHm|<dn> <Mt> <yn>, <hN>:<mN>
 en-AU|yMMMdhmz|<dn> <Mt> <yn>, <hn>:<mN> <at> <zt>
 en-AU|yMMMdHms|<dn> <Mt> <yn>, <hN>:<mN>:<sN>
 en-AU|yMMMdHmzzzz|<dn> <Mt> <yn>, <hN>:<mN> <zt>
-en-AU|MMMEdh|<Et>, <dn> <Mt>, <hn> <at>
-en-AU|MMMEdhm|<Et>, <dn> <Mt>, <hn>:<mN> <at>
-en-AU|MMMEdHm|<Et>, <dn> <Mt>, <hN>:<mN>
-en-AU|MMMEdhmz|<Et>, <dn> <Mt>, <hn>:<mN> <at> <zt>
-en-AU|MMMEdHms|<Et>, <dn> <Mt>, <hN>:<mN>:<sN>
-en-AU|MMMEdHmzzzz|<Et>, <dn> <Mt>, <hN>:<mN> <zt>
+en-AU|MMMEdh|<Et> <dn> <Mt>, <hn> <at>
+en-AU|MMMEdhm|<Et> <dn> <Mt>, <hn>:<mN> <at>
+en-AU|MMMEdHm|<Et> <dn> <Mt>, <hN>:<mN>
+en-AU|MMMEdhmz|<Et> <dn> <Mt>, <hn>:<mN> <at> <zt>
+en-AU|MMMEdHms|<Et> <dn> <Mt>, <hN>:<mN>:<sN>
+en-AU|MMMEdHmzzzz|<Et> <dn> <Mt>, <hN>:<mN> <zt>
 en-AU|yMdh|<dN>/<MN>/<yn>, <hn> <at>
 en-AU|yMdhm|<dN>/<MN>/<yn>, <hn>:<mN> <at>
 en-AU|yMdHm|<dN>/<MN>/<yn>, <hN>:<mN>
@@ -2035,57 +2034,57 @@ en-NZ|EEEE|<Et>
 en-NZ|EEEEd|<Et> <dn>
 en-NZ|M|<Mn>
 en-NZ|Md|<dn>/<Mn>
-en-NZ|ME|<Mn> <Et>
+en-NZ|ME|<Et>, <Mn>
 en-NZ|MEd|<Et>, <dN>/<MN>
-en-NZ|MEEEE|<Mn> <Et>
+en-NZ|MEEEE|<Et>, <Mn>
 en-NZ|MEEEEd|<Et>, <dN>/<MN>
 en-NZ|MM|<MN>
 en-NZ|MMd|<dn>/<MN>
 en-NZ|MME|<Et> (month: <MN>)
 en-NZ|MMEd|<Et>, <dN>/<MN>
-en-NZ|MMEEEE|<MN> <Et>
+en-NZ|MMEEEE|<Et>, <MN>
 en-NZ|MMEEEEd|<Et>, <dN>/<MN>
 en-NZ|MMM|<Mt>
 en-NZ|MMMd|<dn> <Mt>
-en-NZ|MMME|<Mt> <Et>
+en-NZ|MMME|<Et>, <Mt>
 en-NZ|MMMEd|<Et>, <dn> <Mt>
-en-NZ|MMMEEEE|<Mt> <Et>
-en-NZ|MMMEEEEd|<Et>, <dn> <Mt>
+en-NZ|MMMEEEE|<Et>, <Mt>
+en-NZ|MMMEEEEd|<Et> <dn> <Mt>
 en-NZ|MMMM|<Mt>
 en-NZ|MMMMd|<dn> <Mt>
 en-NZ|MMMME|<Et> (month: <Mt>)
-en-NZ|MMMMEd|<Et>, <dn> <Mt>
-en-NZ|MMMMEEEE|<Mt> <Et>
-en-NZ|MMMMEEEEd|<Et>, <dn> <Mt>
+en-NZ|MMMMEd|<Et> <dn> <Mt>
+en-NZ|MMMMEEEE|<Et>, <Mt>
+en-NZ|MMMMEEEEd|<Et> <dn> <Mt>
 en-NZ|y|<yn>
 en-NZ|yd|<yn> (day: <dn>)
-en-NZ|yE|<yn> <Et>
+en-NZ|yE|<Et>, <yn>
 en-NZ|yEd|<Et> <dn> <yn>
-en-NZ|yEEEE|<yn> <Et>
+en-NZ|yEEEE|<Et>, <yn>
 en-NZ|yEEEEd|<Et> <dn> <yn>
 en-NZ|yM|<MN>/<yn>
 en-NZ|yMd|<dn>/<MN>/<yn>
-en-NZ|yME|<MN>/<yn> <Et>
+en-NZ|yME|<Et>, <MN>/<yn>
 en-NZ|yMEd|<Et>, <dN>/<MN>/<yn>
-en-NZ|yMEEEE|<MN>/<yn> <Et>
+en-NZ|yMEEEE|<Et>, <MN>/<yn>
 en-NZ|yMEEEEd|<Et>, <dN>/<MN>/<yn>
 en-NZ|yMM|<MN>/<yn>
 en-NZ|yMMd|<dn>/<MN>/<yn>
-en-NZ|yMME|<MN>/<yn> <Et>
+en-NZ|yMME|<Et>, <MN>/<yn>
 en-NZ|yMMEd|<Et>, <dN>/<MN>/<yn>
-en-NZ|yMMEEEE|<MN>/<yn> <Et>
+en-NZ|yMMEEEE|<Et>, <MN>/<yn>
 en-NZ|yMMEEEEd|<Et>, <dN>/<MN>/<yn>
 en-NZ|yMMM|<Mt> <yn>
 en-NZ|yMMMd|<dn> <Mt> <yn>
-en-NZ|yMMME|<Mt> <yn> <Et>
+en-NZ|yMMME|<Et>, <Mt> <yn>
 en-NZ|yMMMEd|<Et>, <dn> <Mt> <yn>
-en-NZ|yMMMEEEE|<Mt> <yn> <Et>
+en-NZ|yMMMEEEE|<Et>, <Mt> <yn>
 en-NZ|yMMMEEEEd|<Et>, <dn> <Mt> <yn>
 en-NZ|yMMMM|<Mt> <yn>
 en-NZ|yMMMMd|<dn> <Mt> <yn>
-en-NZ|yMMMME|<Mt> <yn> <Et>
+en-NZ|yMMMME|<Et>, <Mt> <yn>
 en-NZ|yMMMMEd|<Et>, <dn> <Mt> <yn>
-en-NZ|yMMMMEEEE|<Mt> <yn> <Et>
+en-NZ|yMMMMEEEE|<Et>, <Mt> <yn>
 en-NZ|yMMMMEEEEd|<Et>, <dn> <Mt> <yn>
 en-NZ|Gy|<yn> <Gt>
 en-NZ|GyMMMd|<dn> <Mt> <yn> <Gt>
@@ -2113,11 +2112,11 @@ en-NZ|hms|<hn>:<mN>:<sN> <at>
 en-NZ|hmsz|<hn>:<mN>:<sN> <at> <zt>
 en-NZ|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 en-NZ|H|<hN>
-en-NZ|Hz|<hN>h <zt>
-en-NZ|Hzzzz|<hN>h <zt>
+en-NZ|Hz|<hN> <zt>
+en-NZ|Hzzzz|<hN> <zt>
 en-NZ|Hs|<hN> (second: <sn>)
-en-NZ|Hsz|<hN>h <zt> (second: <sn>)
-en-NZ|Hszzzz|<hN>h <zt> (second: <sn>)
+en-NZ|Hsz|<hN> <zt> (second: <sn>)
+en-NZ|Hszzzz|<hN> <zt> (second: <sn>)
 en-NZ|Hm|<hN>:<mN>
 en-NZ|Hmz|<hN>:<mN> <zt>
 en-NZ|Hmzzzz|<hN>:<mN> <zt>
@@ -2179,58 +2178,58 @@ en-IE|EEEE|<Et>
 en-IE|EEEEd|<Et> <dn>
 en-IE|M|<Mn>
 en-IE|Md|<dn>/<Mn>
-en-IE|ME|<Mn> <Et>
+en-IE|ME|<Et>, <Mn>
 en-IE|MEd|<Et>, <dn>/<Mn>
-en-IE|MEEEE|<Mn> <Et>
+en-IE|MEEEE|<Et>, <Mn>
 en-IE|MEEEEd|<Et>, <dn>/<Mn>
 en-IE|MM|<MN>
 en-IE|MMd|<dn>/<MN>
 en-IE|MME|<Et> (month: <MN>)
 en-IE|MMEd|<Et>, <dn>/<MN>
-en-IE|MMEEEE|<MN> <Et>
+en-IE|MMEEEE|<Et>, <MN>
 en-IE|MMEEEEd|<Et>, <dn>/<MN>
 en-IE|MMM|<Mt>
 en-IE|MMMd|<dn> <Mt>
-en-IE|MMME|<Mt> <Et>
+en-IE|MMME|<Et>, <Mt>
 en-IE|MMMEd|<Et>, <dn> <Mt>
-en-IE|MMMEEEE|<Mt> <Et>
-en-IE|MMMEEEEd|<Et>, <dn> <Mt>
+en-IE|MMMEEEE|<Et>, <Mt>
+en-IE|MMMEEEEd|<Et> <dn> <Mt>
 en-IE|MMMM|<Mt>
 en-IE|MMMMd|<dn> <Mt>
 en-IE|MMMME|<Et> (month: <Mt>)
-en-IE|MMMMEd|<Et>, <dn> <Mt>
-en-IE|MMMMEEEE|<Mt> <Et>
-en-IE|MMMMEEEEd|<Et>, <dn> <Mt>
+en-IE|MMMMEd|<Et> <dn> <Mt>
+en-IE|MMMMEEEE|<Et>, <Mt>
+en-IE|MMMMEEEEd|<Et> <dn> <Mt>
 en-IE|y|<yn>
 en-IE|yd|<yn> (day: <dn>)
-en-IE|yE|<yn> <Et>
+en-IE|yE|<Et>, <yn>
 en-IE|yEd|<Et> <dn> <yn>
-en-IE|yEEEE|<yn> <Et>
+en-IE|yEEEE|<Et>, <yn>
 en-IE|yEEEEd|<Et> <dn> <yn>
 en-IE|yM|<MN>/<yn>
 en-IE|yMd|<dn>/<Mn>/<yn>
-en-IE|yME|<MN>/<yn> <Et>
+en-IE|yME|<Et>, <MN>/<yn>
 en-IE|yMEd|<Et>, <dn>/<Mn>/<yn>
-en-IE|yMEEEE|<MN>/<yn> <Et>
+en-IE|yMEEEE|<Et>, <MN>/<yn>
 en-IE|yMEEEEd|<Et>, <dn>/<Mn>/<yn>
 en-IE|yMM|<MN>/<yn>
 en-IE|yMMd|<dn>/<MN>/<yn>
-en-IE|yMME|<MN>/<yn> <Et>
+en-IE|yMME|<Et>, <MN>/<yn>
 en-IE|yMMEd|<Et>, <dn>/<MN>/<yn>
-en-IE|yMMEEEE|<MN>/<yn> <Et>
+en-IE|yMMEEEE|<Et>, <MN>/<yn>
 en-IE|yMMEEEEd|<Et>, <dn>/<MN>/<yn>
 en-IE|yMMM|<Mt> <yn>
 en-IE|yMMMd|<dn> <Mt> <yn>
-en-IE|yMMME|<Mt> <yn> <Et>
+en-IE|yMMME|<Et>, <Mt> <yn>
 en-IE|yMMMEd|<Et> <dn> <Mt> <yn>
-en-IE|yMMMEEEE|<Mt> <yn> <Et>
-en-IE|yMMMEEEEd|<Et> <dn> <Mt> <yn>
+en-IE|yMMMEEEE|<Et>, <Mt> <yn>
+en-IE|yMMMEEEEd|<Et>, <dn> <Mt> <yn>
 en-IE|yMMMM|<Mt> <yn>
 en-IE|yMMMMd|<dn> <Mt> <yn>
-en-IE|yMMMME|<Mt> <yn> <Et>
-en-IE|yMMMMEd|<Et> <dn> <Mt> <yn>
-en-IE|yMMMMEEEE|<Mt> <yn> <Et>
-en-IE|yMMMMEEEEd|<Et> <dn> <Mt> <yn>
+en-IE|yMMMME|<Et>, <Mt> <yn>
+en-IE|yMMMMEd|<Et>, <dn> <Mt> <yn>
+en-IE|yMMMMEEEE|<Et>, <Mt> <yn>
+en-IE|yMMMMEEEEd|<Et>, <dn> <Mt> <yn>
 en-IE|Gy|<yn> <Gt>
 en-IE|GyMMMd|<dn> <Mt> <yn> <Gt>
 en-IE|GyMMMMEEEEd|<Et>, <dn> <Mt> <yn> <Gt>
@@ -2257,11 +2256,11 @@ en-IE|hms|<hn>:<mN>:<sN> <at>
 en-IE|hmsz|<hn>:<mN>:<sN> <at> <zt>
 en-IE|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 en-IE|H|<hN>
-en-IE|Hz|<hN>h <zt>
-en-IE|Hzzzz|<hN>h <zt>
+en-IE|Hz|<hN> <zt>
+en-IE|Hzzzz|<hN> <zt>
 en-IE|Hs|<hN> (second: <sn>)
-en-IE|Hsz|<hN>h <zt> (second: <sn>)
-en-IE|Hszzzz|<hN>h <zt> (second: <sn>)
+en-IE|Hsz|<hN> <zt> (second: <sn>)
+en-IE|Hszzzz|<hN> <zt> (second: <sn>)
 en-IE|Hm|<hN>:<mN>
 en-IE|Hmz|<hN>:<mN> <zt>
 en-IE|Hmzzzz|<hN>:<mN> <zt>
@@ -2304,12 +2303,12 @@ en-IE|MMMMdHm|<dn> <Mt> at <hN>:<mN>
 en-IE|MMMMdhmz|<dn> <Mt> at <hn>:<mN> <at> <zt>
 en-IE|MMMMdHms|<dn> <Mt> at <hN>:<mN>:<sN>
 en-IE|MMMMdHmzzzz|<dn> <Mt> at <hN>:<mN> <zt>
-en-IE|yMMMMEEEEdh|<Et> <dn> <Mt> <yn> at <hn> <at>
-en-IE|yMMMMEEEEdhm|<Et> <dn> <Mt> <yn> at <hn>:<mN> <at>
-en-IE|yMMMMEEEEdHm|<Et> <dn> <Mt> <yn> at <hN>:<mN>
-en-IE|yMMMMEEEEdhmz|<Et> <dn> <Mt> <yn> at <hn>:<mN> <at> <zt>
-en-IE|yMMMMEEEEdHms|<Et> <dn> <Mt> <yn> at <hN>:<mN>:<sN>
-en-IE|yMMMMEEEEdHmzzzz|<Et> <dn> <Mt> <yn> at <hN>:<mN> <zt>
+en-IE|yMMMMEEEEdh|<Et>, <dn> <Mt> <yn> at <hn> <at>
+en-IE|yMMMMEEEEdhm|<Et>, <dn> <Mt> <yn> at <hn>:<mN> <at>
+en-IE|yMMMMEEEEdHm|<Et>, <dn> <Mt> <yn> at <hN>:<mN>
+en-IE|yMMMMEEEEdhmz|<Et>, <dn> <Mt> <yn> at <hn>:<mN> <at> <zt>
+en-IE|yMMMMEEEEdHms|<Et>, <dn> <Mt> <yn> at <hN>:<mN>:<sN>
+en-IE|yMMMMEEEEdHmzzzz|<Et>, <dn> <Mt> <yn> at <hN>:<mN> <zt>
 en-IE|EEEEdh|<Et> <dn>, <hn> <at>
 en-IE|EEEEdhm|<Et> <dn>, <hn>:<mN> <at>
 en-IE|EEEEdHm|<Et> <dn>, <hN>:<mN>
@@ -2322,58 +2321,58 @@ en-IN|Ed|<Et> <dn>
 en-IN|EEEE|<Et>
 en-IN|EEEEd|<Et> <dn>
 en-IN|M|<Mn>
-en-IN|Md|<dN>/<MN>
-en-IN|ME|<Mn> <Et>
-en-IN|MEd|<Et>, <dN>/<MN>
-en-IN|MEEEE|<Mn> <Et>
-en-IN|MEEEEd|<Et>, <dN>/<MN>
+en-IN|Md|<dn>/<Mn>
+en-IN|ME|<Et>, <Mn>
+en-IN|MEd|<Et>, <dn>/<Mn>
+en-IN|MEEEE|<Et>, <Mn>
+en-IN|MEEEEd|<Et>, <dn>/<Mn>
 en-IN|MM|<MN>
 en-IN|MMd|<dn>/<MN>
 en-IN|MME|<Et> (month: <MN>)
-en-IN|MMEd|<Et>, <dN>/<MN>
-en-IN|MMEEEE|<MN> <Et>
-en-IN|MMEEEEd|<Et>, <dN>/<MN>
+en-IN|MMEd|<Et>, <dn>/<MN>
+en-IN|MMEEEE|<Et>, <MN>
+en-IN|MMEEEEd|<Et>, <dn>/<MN>
 en-IN|MMM|<Mt>
 en-IN|MMMd|<dn> <Mt>
-en-IN|MMME|<Mt> <Et>
+en-IN|MMME|<Et>, <Mt>
 en-IN|MMMEd|<Et>, <dn> <Mt>
-en-IN|MMMEEEE|<Mt> <Et>
+en-IN|MMMEEEE|<Et>, <Mt>
 en-IN|MMMEEEEd|<Et>, <dn> <Mt>
 en-IN|MMMM|<Mt>
 en-IN|MMMMd|<dn> <Mt>
 en-IN|MMMME|<Et> (month: <Mt>)
 en-IN|MMMMEd|<Et>, <dn> <Mt>
-en-IN|MMMMEEEE|<Mt> <Et>
+en-IN|MMMMEEEE|<Et>, <Mt>
 en-IN|MMMMEEEEd|<Et>, <dn> <Mt>
 en-IN|y|<yn>
 en-IN|yd|<yn> (day: <dn>)
-en-IN|yE|<yn> <Et>
+en-IN|yE|<Et>, <yn>
 en-IN|yEd|<Et> <dn> <yn>
-en-IN|yEEEE|<yn> <Et>
+en-IN|yEEEE|<Et>, <yn>
 en-IN|yEEEEd|<Et> <dn> <yn>
 en-IN|yM|<MN>/<yn>
 en-IN|yMd|<dn>/<Mn>/<yn>
-en-IN|yME|<MN>/<yn> <Et>
+en-IN|yME|<Et>, <MN>/<yn>
 en-IN|yMEd|<Et>, <dn>/<Mn>/<yn>
-en-IN|yMEEEE|<MN>/<yn> <Et>
+en-IN|yMEEEE|<Et>, <MN>/<yn>
 en-IN|yMEEEEd|<Et>, <dn>/<Mn>/<yn>
 en-IN|yMM|<MN>/<yn>
 en-IN|yMMd|<dn>/<MN>/<yn>
-en-IN|yMME|<MN>/<yn> <Et>
+en-IN|yMME|<Et>, <MN>/<yn>
 en-IN|yMMEd|<Et>, <dn>/<MN>/<yn>
-en-IN|yMMEEEE|<MN>/<yn> <Et>
+en-IN|yMMEEEE|<Et>, <MN>/<yn>
 en-IN|yMMEEEEd|<Et>, <dn>/<MN>/<yn>
 en-IN|yMMM|<Mt> <yn>
 en-IN|yMMMd|<dn> <Mt> <yn>
-en-IN|yMMME|<Mt> <yn> <Et>
-en-IN|yMMMEd|<Et>, <dn> <Mt>, <yn>
-en-IN|yMMMEEEE|<Mt> <yn> <Et>
+en-IN|yMMME|<Et>, <Mt> <yn>
+en-IN|yMMMEd|<Et>, <dn> <Mt> <yn>
+en-IN|yMMMEEEE|<Et>, <Mt> <yn>
 en-IN|yMMMEEEEd|<Et>, <dn> <Mt> <yn>
 en-IN|yMMMM|<Mt> <yn>
 en-IN|yMMMMd|<dn> <Mt> <yn>
-en-IN|yMMMME|<Mt> <yn> <Et>
+en-IN|yMMMME|<Et>, <Mt> <yn>
 en-IN|yMMMMEd|<Et>, <dn> <Mt> <yn>
-en-IN|yMMMMEEEE|<Mt> <yn> <Et>
+en-IN|yMMMMEEEE|<Et>, <Mt> <yn>
 en-IN|yMMMMEEEEd|<Et>, <dn> <Mt> <yn>
 en-IN|Gy|<yn> <Gt>
 en-IN|GyMMMd|<dn> <Mt> <yn> <Gt>
@@ -2401,11 +2400,11 @@ en-IN|hms|<hn>:<mN>:<sN> <at>
 en-IN|hmsz|<hn>:<mN>:<sN> <at> <zt>
 en-IN|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 en-IN|H|<hN>
-en-IN|Hz|<hN>h <zt>
-en-IN|Hzzzz|<hN>h <zt>
+en-IN|Hz|<hN> <zt>
+en-IN|Hzzzz|<hN> <zt>
 en-IN|Hs|<hN> (second: <sn>)
-en-IN|Hsz|<hN>h <zt> (second: <sn>)
-en-IN|Hszzzz|<hN>h <zt> (second: <sn>)
+en-IN|Hsz|<hN> <zt> (second: <sn>)
+en-IN|Hszzzz|<hN> <zt> (second: <sn>)
 en-IN|Hm|<hN>:<mN>
 en-IN|Hmz|<hN>:<mN> <zt>
 en-IN|Hmzzzz|<hN>:<mN> <zt>
@@ -2467,57 +2466,57 @@ en-ZA|EEEE|<Et>
 en-ZA|EEEEd|<Et> <dn>
 en-ZA|M|<Mn>
 en-ZA|Md|<MN>/<dN>
-en-ZA|ME|<Mn> <Et>
+en-ZA|ME|<Et>, <Mn>
 en-ZA|MEd|<Et>, <MN>/<dN>
-en-ZA|MEEEE|<Mn> <Et>
+en-ZA|MEEEE|<Et>, <Mn>
 en-ZA|MEEEEd|<Et>, <MN>/<dN>
 en-ZA|MM|<MN>
 en-ZA|MMd|<MN>/<dN>
 en-ZA|MME|<Et> (month: <MN>)
 en-ZA|MMEd|<Et>, <MN>/<dN>
-en-ZA|MMEEEE|<MN> <Et>
+en-ZA|MMEEEE|<Et>, <MN>
 en-ZA|MMEEEEd|<Et>, <MN>/<dN>
 en-ZA|MMM|<Mt>
 en-ZA|MMMd|<dN> <Mt>
-en-ZA|MMME|<Mt> <Et>
+en-ZA|MMME|<Et>, <Mt>
 en-ZA|MMMEd|<Et>, <dN> <Mt>
-en-ZA|MMMEEEE|<Mt> <Et>
-en-ZA|MMMEEEEd|<Et>, <dN> <Mt>
+en-ZA|MMMEEEE|<Et>, <Mt>
+en-ZA|MMMEEEEd|<Et> <dn> <Mt>
 en-ZA|MMMM|<Mt>
 en-ZA|MMMMd|<dn> <Mt>
 en-ZA|MMMME|<Et> (month: <Mt>)
-en-ZA|MMMMEd|<Et>, <dN> <Mt>
-en-ZA|MMMMEEEE|<Mt> <Et>
-en-ZA|MMMMEEEEd|<Et>, <dN> <Mt>
+en-ZA|MMMMEd|<Et> <dn> <Mt>
+en-ZA|MMMMEEEE|<Et>, <Mt>
+en-ZA|MMMMEEEEd|<Et> <dn> <Mt>
 en-ZA|y|<yn>
 en-ZA|yd|<yn> (day: <dn>)
-en-ZA|yE|<yn> <Et>
+en-ZA|yE|<Et>, <yn>
 en-ZA|yEd|<Et> <dn> <yn>
-en-ZA|yEEEE|<yn> <Et>
+en-ZA|yEEEE|<Et>, <yn>
 en-ZA|yEEEEd|<Et> <dn> <yn>
 en-ZA|yM|<MN>/<yn>
 en-ZA|yMd|<yn>/<MN>/<dN>
-en-ZA|yME|<MN>/<yn> <Et>
+en-ZA|yME|<Et>, <MN>/<yn>
 en-ZA|yMEd|<Et>, <yn>/<MN>/<dN>
-en-ZA|yMEEEE|<MN>/<yn> <Et>
+en-ZA|yMEEEE|<Et>, <MN>/<yn>
 en-ZA|yMEEEEd|<Et>, <yn>/<MN>/<dN>
 en-ZA|yMM|<MN>/<yn>
 en-ZA|yMMd|<yn>/<MN>/<dn>
-en-ZA|yMME|<MN>/<yn> <Et>
+en-ZA|yMME|<Et>, <MN>/<yn>
 en-ZA|yMMEd|<Et>, <yn>/<MN>/<dN>
-en-ZA|yMMEEEE|<MN>/<yn> <Et>
+en-ZA|yMMEEEE|<Et>, <MN>/<yn>
 en-ZA|yMMEEEEd|<Et>, <yn>/<MN>/<dN>
 en-ZA|yMMM|<Mt> <yn>
 en-ZA|yMMMd|<dN> <Mt> <yn>
-en-ZA|yMMME|<Mt> <yn> <Et>
+en-ZA|yMMME|<Et>, <Mt> <yn>
 en-ZA|yMMMEd|<Et>, <dN> <Mt> <yn>
-en-ZA|yMMMEEEE|<Mt> <yn> <Et>
-en-ZA|yMMMEEEEd|<Et>, <dN> <Mt> <yn>
+en-ZA|yMMMEEEE|<Et>, <Mt> <yn>
+en-ZA|yMMMEEEEd|<Et>, <dn> <Mt> <yn>
 en-ZA|yMMMM|<Mt> <yn>
 en-ZA|yMMMMd|<dn> <Mt> <yn>
-en-ZA|yMMMME|<Mt> <yn> <Et>
-en-ZA|yMMMMEd|<Et>, <dN> <Mt> <yn>
-en-ZA|yMMMMEEEE|<Mt> <yn> <Et>
+en-ZA|yMMMME|<Et>, <Mt> <yn>
+en-ZA|yMMMMEd|<Et>, <dn> <Mt> <yn>
+en-ZA|yMMMMEEEE|<Et>, <Mt> <yn>
 en-ZA|yMMMMEEEEd|<Et>, <dn> <Mt> <yn>
 en-ZA|Gy|<yn> <Gt>
 en-ZA|GyMMMd|<dn> <Mt> <yn> <Gt>
@@ -2545,11 +2544,11 @@ en-ZA|hms|<hn>:<mN>:<sN> <at>
 en-ZA|hmsz|<hn>:<mN>:<sN> <at> <zt>
 en-ZA|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 en-ZA|H|<hN>
-en-ZA|Hz|<hN>h <zt>
-en-ZA|Hzzzz|<hN>h <zt>
+en-ZA|Hz|<hN> <zt>
+en-ZA|Hzzzz|<hN> <zt>
 en-ZA|Hs|<hN> (second: <sn>)
-en-ZA|Hsz|<hN>h <zt> (second: <sn>)
-en-ZA|Hszzzz|<hN>h <zt> (second: <sn>)
+en-ZA|Hsz|<hN> <zt> (second: <sn>)
+en-ZA|Hszzzz|<hN> <zt> (second: <sn>)
 en-ZA|Hm|<hN>:<mN>
 en-ZA|Hmz|<hN>:<mN> <zt>
 en-ZA|Hmzzzz|<hN>:<mN> <zt>
@@ -2611,57 +2610,57 @@ US|EEEE|<Et>
 US|EEEEd|<dn> <Et>
 US|M|<Mn>
 US|Md|<Mn>/<dn>
-US|ME|<Mn> <Et>
+US|ME|<Et>, <Mn>
 US|MEd|<Et>, <Mn>/<dn>
-US|MEEEE|<Mn> <Et>
+US|MEEEE|<Et>, <Mn>
 US|MEEEEd|<Et>, <Mn>/<dn>
 US|MM|<MN>
 US|MMd|<MN>/<dn>
 US|MME|<Et> (month: <MN>)
 US|MMEd|<Et>, <MN>/<dn>
-US|MMEEEE|<MN> <Et>
+US|MMEEEE|<Et>, <MN>
 US|MMEEEEd|<Et>, <MN>/<dn>
 US|MMM|<Mt>
 US|MMMd|<Mt> <dn>
-US|MMME|<Mt> <Et>
+US|MMME|<Et>, <Mt>
 US|MMMEd|<Et>, <Mt> <dn>
-US|MMMEEEE|<Mt> <Et>
+US|MMMEEEE|<Et>, <Mt>
 US|MMMEEEEd|<Et>, <Mt> <dn>
 US|MMMM|<Mt>
 US|MMMMd|<Mt> <dn>
 US|MMMME|<Et> (month: <Mt>)
 US|MMMMEd|<Et>, <Mt> <dn>
-US|MMMMEEEE|<Mt> <Et>
+US|MMMMEEEE|<Et>, <Mt>
 US|MMMMEEEEd|<Et>, <Mt> <dn>
 US|y|<yn>
 US|yd|<yn> (day: <dn>)
-US|yE|<yn> <Et>
+US|yE|<Et>, <yn>
 US|yEd|<dn> <Et> <yn>
-US|yEEEE|<yn> <Et>
+US|yEEEE|<Et>, <yn>
 US|yEEEEd|<dn> <Et> <yn>
 US|yM|<Mn>/<yn>
 US|yMd|<Mn>/<dn>/<yn>
-US|yME|<Mn>/<yn> <Et>
+US|yME|<Et>, <Mn>/<yn>
 US|yMEd|<Et>, <Mn>/<dn>/<yn>
-US|yMEEEE|<Mn>/<yn> <Et>
+US|yMEEEE|<Et>, <Mn>/<yn>
 US|yMEEEEd|<Et>, <Mn>/<dn>/<yn>
 US|yMM|<MN>/<yn>
 US|yMMd|<MN>/<dn>/<yn>
-US|yMME|<MN>/<yn> <Et>
+US|yMME|<Et>, <MN>/<yn>
 US|yMMEd|<Et>, <MN>/<dn>/<yn>
-US|yMMEEEE|<MN>/<yn> <Et>
+US|yMMEEEE|<Et>, <MN>/<yn>
 US|yMMEEEEd|<Et>, <MN>/<dn>/<yn>
 US|yMMM|<Mt> <yn>
 US|yMMMd|<Mt> <dn>, <yn>
-US|yMMME|<Mt> <yn> <Et>
+US|yMMME|<Et>, <Mt> <yn>
 US|yMMMEd|<Et>, <Mt> <dn>, <yn>
-US|yMMMEEEE|<Mt> <yn> <Et>
+US|yMMMEEEE|<Et>, <Mt> <yn>
 US|yMMMEEEEd|<Et>, <Mt> <dn>, <yn>
 US|yMMMM|<Mt> <yn>
 US|yMMMMd|<Mt> <dn>, <yn>
-US|yMMMME|<Mt> <yn> <Et>
+US|yMMMME|<Et>, <Mt> <yn>
 US|yMMMMEd|<Et>, <Mt> <dn>, <yn>
-US|yMMMMEEEE|<Mt> <yn> <Et>
+US|yMMMMEEEE|<Et>, <Mt> <yn>
 US|yMMMMEEEEd|<Et>, <Mt> <dn>, <yn>
 US|Gy|<yn> <Gt>
 US|GyMMMd|<Mt> <dn>, <yn> <Gt>
@@ -2689,11 +2688,11 @@ US|hms|<hn>:<mN>:<sN> <at>
 US|hmsz|<hn>:<mN>:<sN> <at> <zt>
 US|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 US|H|<hN>
-US|Hz|<hN>h <zt>
-US|Hzzzz|<hN>h <zt>
+US|Hz|<hN> <zt>
+US|Hzzzz|<hN> <zt>
 US|Hs|<hN> (second: <sn>)
-US|Hsz|<hN>h <zt> (second: <sn>)
-US|Hszzzz|<hN>h <zt> (second: <sn>)
+US|Hsz|<hN> <zt> (second: <sn>)
+US|Hszzzz|<hN> <zt> (second: <sn>)
 US|Hm|<hN>:<mN>
 US|Hmz|<hN>:<mN> <zt>
 US|Hmzzzz|<hN>:<mN> <zt>
@@ -2755,57 +2754,57 @@ es|EEEE|<Et>
 es|EEEEd|<Et> <dn>
 es|M|<Mn>
 es|Md|<dn>/<Mn>
-es|ME|<Mn> <Et>
+es|ME|<Et>, <Mn>
 es|MEd|<Et>, <dn>/<Mn>
-es|MEEEE|<Mn> <Et>
+es|MEEEE|<Et>, <Mn>
 es|MEEEEd|<Et>, <dn>/<Mn>
 es|MM|<MN>
 es|MMd|<dn>/<Mn>
 es|MME|<Et> (mes: <MN>)
 es|MMEd|<Et>, <dn>/<MN>
-es|MMEEEE|<MN> <Et>
+es|MMEEEE|<Et>, <MN>
 es|MMEEEEd|<Et>, <dn>/<MN>
 es|MMM|<Mt>
 es|MMMd|<dn> <Mt>
-es|MMME|<Mt> <Et>
+es|MMME|<Et>, <Mt>
 es|MMMEd|<Et>, <dn> <Mt>
-es|MMMEEEE|<Mt> <Et>
+es|MMMEEEE|<Et>, <Mt>
 es|MMMEEEEd|<Et>, <dn> <Mt>
 es|MMMM|<Mt>
 es|MMMMd|<dn> de <Mt>
 es|MMMME|<Et> (mes: <Mt>)
 es|MMMMEd|<Et>, <dn> de <Mt>
-es|MMMMEEEE|<Mt> <Et>
+es|MMMMEEEE|<Et>, <Mt>
 es|MMMMEEEEd|<Et>, <dn> de <Mt>
 es|y|<yn>
 es|yd|<yn> (día: <dn>)
-es|yE|<yn> <Et>
+es|yE|<Et>, <yn>
 es|yEd|<yn> <Et> <dn>
-es|yEEEE|<yn> <Et>
+es|yEEEE|<Et>, <yn>
 es|yEEEEd|<yn> <Et> <dn>
 es|yM|<Mn>/<yn>
 es|yMd|<dn>/<Mn>/<yn>
-es|yME|<Mn>/<yn> <Et>
+es|yME|<Et>, <Mn>/<yn>
 es|yMEd|<Et>, <dn>/<Mn>/<yn>
-es|yMEEEE|<Mn>/<yn> <Et>
+es|yMEEEE|<Et>, <Mn>/<yn>
 es|yMEEEEd|<Et>, <dn>/<Mn>/<yn>
 es|yMM|<Mn>/<yn>
 es|yMMd|<dn>/<MN>/<yn>
-es|yMME|<Mn>/<yn> <Et>
+es|yMME|<Et>, <Mn>/<yn>
 es|yMMEd|<Et>, <dn>/<MN>/<yn>
-es|yMMEEEE|<Mn>/<yn> <Et>
+es|yMMEEEE|<Et>, <Mn>/<yn>
 es|yMMEEEEd|<Et>, <dn>/<MN>/<yn>
 es|yMMM|<Mt> <yn>
 es|yMMMd|<dn> <Mt> <yn>
-es|yMMME|<Mt> <yn> <Et>
+es|yMMME|<Et>, <Mt> <yn>
 es|yMMMEd|<Et>, <dn> <Mt> <yn>
-es|yMMMEEEE|<Mt> <yn> <Et>
+es|yMMMEEEE|<Et>, <Mt> <yn>
 es|yMMMEEEEd|<Et>, <dn> de <Mt> de <yn>
 es|yMMMM|<Mt> de <yn>
 es|yMMMMd|<dn> de <Mt> de <yn>
-es|yMMMME|<Mt> de <yn> <Et>
+es|yMMMME|<Et>, <Mt> de <yn>
 es|yMMMMEd|<Et>, <dn> de <Mt> de <yn>
-es|yMMMMEEEE|<Mt> de <yn> <Et>
+es|yMMMMEEEE|<Et>, <Mt> de <yn>
 es|yMMMMEEEEd|<Et>, <dn> de <Mt> de <yn>
 es|Gy|<yn> <Gt>
 es|GyMMMd|<dn> <Mt> <yn> <Gt>
@@ -2833,11 +2832,11 @@ es|hms|<hn>:<mN>:<sN> <at>
 es|hmsz|<hn>:<mN>:<sN> <at> <zt>
 es|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 es|H|<hn>
-es|Hz|<hn> h <zt>
-es|Hzzzz|<hn> h <zt>
+es|Hz|<hn> <zt>
+es|Hzzzz|<hn> <zt>
 es|Hs|<hn> (segundo: <sn>)
-es|Hsz|<hn> h <zt> (segundo: <sn>)
-es|Hszzzz|<hn> h <zt> (segundo: <sn>)
+es|Hsz|<hn> <zt> (segundo: <sn>)
+es|Hszzzz|<hn> <zt> (segundo: <sn>)
 es|Hm|<hn>:<mN>
 es|Hmz|<hn>:<mN> <zt>
 es|Hmzzzz|<hn>:<mN> <zt>
@@ -2899,57 +2898,57 @@ et|EEEE|<Et>
 et|EEEEd|<Et>, <dn>
 et|M|<Mn>
 et|Md|<dn>.<Mn>
-et|ME|<Mn> <Et>
+et|ME|<Et>, <Mn>
 et|MEd|<Et>, <dn>.<Mn>
-et|MEEEE|<Mn> <Et>
+et|MEEEE|<Et>, <Mn>
 et|MEEEEd|<Et>, <dn>.<Mn>
 et|MM|<MN>
 et|MMd|<dn>.<MN>
 et|MME|<Et> (kuu: <MN>)
 et|MMEd|<Et>, <dn>.<MN>
-et|MMEEEE|<MN> <Et>
+et|MMEEEE|<Et>, <MN>
 et|MMEEEEd|<Et>, <dn>.<MN>
 et|MMM|<Mt>
 et|MMMd|<dn>. <Mt>
-et|MMME|<Mt> <Et>
+et|MMME|<Et>, <Mt>
 et|MMMEd|<Et>, <dn>. <Mt>
-et|MMMEEEE|<Mt> <Et>
+et|MMMEEEE|<Et>, <Mt>
 et|MMMEEEEd|<Et>, <dn>. <Mt>
 et|MMMM|<Mt>
 et|MMMMd|<dn>. <Mt>
 et|MMMME|<Et> (kuu: <Mt>)
 et|MMMMEd|<Et>, <dn>. <Mt>
-et|MMMMEEEE|<Mt> <Et>
+et|MMMMEEEE|<Et>, <Mt>
 et|MMMMEEEEd|<Et>, <dn>. <Mt>
 et|y|<yn>
 et|yd|<yn> (päev: <dn>)
-et|yE|<yn> <Et>
+et|yE|<Et>, <yn>
 et|yEd|<yn> <Et>, <dn>
-et|yEEEE|<yn> <Et>
+et|yEEEE|<Et>, <yn>
 et|yEEEEd|<yn> <Et>, <dn>
 et|yM|<Mn>.<yn>
 et|yMd|<dn>.<Mn>.<yn>
-et|yME|<Mn>.<yn> <Et>
+et|yME|<Et>, <Mn>.<yn>
 et|yMEd|<Et>, <dn>.<Mn>.<yn>
-et|yMEEEE|<Mn>.<yn> <Et>
+et|yMEEEE|<Et>, <Mn>.<yn>
 et|yMEEEEd|<Et>, <dn>.<Mn>.<yn>
 et|yMM|<MN>.<yn>
 et|yMMd|<dn>.<MN>.<yn>
-et|yMME|<MN>.<yn> <Et>
+et|yMME|<Et>, <MN>.<yn>
 et|yMMEd|<Et>, <dn>.<MN>.<yn>
-et|yMMEEEE|<MN>.<yn> <Et>
+et|yMMEEEE|<Et>, <MN>.<yn>
 et|yMMEEEEd|<Et>, <dn>.<MN>.<yn>
 et|yMMM|<Mt> <yn>
 et|yMMMd|<dn>. <Mt> <yn>
-et|yMMME|<Mt> <yn> <Et>
+et|yMMME|<Et>, <Mt> <yn>
 et|yMMMEd|<Et>, <dn>. <Mt> <yn>
-et|yMMMEEEE|<Mt> <yn> <Et>
+et|yMMMEEEE|<Et>, <Mt> <yn>
 et|yMMMEEEEd|<Et>, <dn>. <Mt> <yn>
 et|yMMMM|<Mt> <yn>
-et|yMMMMd|<dn>. <Mt> <yn>
-et|yMMMME|<Mt> <yn> <Et>
+et|yMMMMd|<dn> <Mt> <yn>
+et|yMMMME|<Et>, <Mt> <yn>
 et|yMMMMEd|<Et>, <dn>. <Mt> <yn>
-et|yMMMMEEEE|<Mt> <yn> <Et>
+et|yMMMMEEEE|<Et>, <Mt> <yn>
 et|yMMMMEEEEd|<Et>, <dn>. <Mt> <yn>
 et|Gy|<yn> <Gt>
 et|GyMMMd|<dn>. <Mt> <yn> <Gt>
@@ -2977,11 +2976,11 @@ et|hms|<hn>:<mN>:<sN> <at>
 et|hmsz|<hn>:<mN>:<sN> <at> <zt>
 et|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 et|H|<hN>
-et|Hz|<hN>h <zt>
-et|Hzzzz|<hN>h <zt>
+et|Hz|<hN> <zt>
+et|Hzzzz|<hN> <zt>
 et|Hs|<hN> (sekund: <sn>)
-et|Hsz|<hN>h <zt> (sekund: <sn>)
-et|Hszzzz|<hN>h <zt> (sekund: <sn>)
+et|Hsz|<hN> <zt> (sekund: <sn>)
+et|Hszzzz|<hN> <zt> (sekund: <sn>)
 et|Hm|<hN>:<mN>
 et|Hmz|<hN>:<mN> <zt>
 et|Hmzzzz|<hN>:<mN> <zt>
@@ -3043,62 +3042,62 @@ eu|EEEE|<Et>
 eu|EEEEd|<dn>, <Et>
 eu|M|<Mn>
 eu|Md|<Mn>/<dn>
-eu|ME|<Mn> <Et>
+eu|ME|<Et>, <Mn>
 eu|MEd|<Mn>/<dn>, <Et>
-eu|MEEEE|<Mn> <Et>
+eu|MEEEE|<Et>, <Mn>
 eu|MEEEEd|<Mn>/<dn>, <Et>
 eu|MM|<MN>
 eu|MMd|<MN>/<dn>
 eu|MME|<Et> (hilabetea: <MN>)
 eu|MMEd|<MN>/<dn>, <Et>
-eu|MMEEEE|<MN> <Et>
+eu|MMEEEE|<Et>, <MN>
 eu|MMEEEEd|<MN>/<dn>, <Et>
 eu|MMM|<Mt>
 eu|MMMd|<Mt> <dn>(a)
-eu|MMME|<Mt> <Et>
+eu|MMME|<Et>, <Mt>
 eu|MMMEd|<Mt> <dn>(a), <Et>
-eu|MMMEEEE|<Mt> <Et>
+eu|MMMEEEE|<Et>, <Mt>
 eu|MMMEEEEd|<Mt> <dn>(a), <Et>
 eu|MMMM|<Mt>
 eu|MMMMd|<Mt>ren <dn>(a)
 eu|MMMME|<Et> (hilabetea: <Mt>)
-eu|MMMMEd|<Mt> <dn>(a), <Et>
-eu|MMMMEEEE|<Mt> <Et>
-eu|MMMMEEEEd|<Mt> <dn>(a), <Et>
+eu|MMMMEd|<Mt>ren <dn>(a), <Et>
+eu|MMMMEEEE|<Et>, <Mt>
+eu|MMMMEEEEd|<Mt>ren <dn>(a), <Et>
 eu|y|<yn>
 eu|yd|<yn> (eguna: <dn>)
-eu|yE|<yn> <Et>
+eu|yE|<Et>, <yn>
 eu|yEd|<yn> <dn>, <Et>
-eu|yEEEE|<yn> <Et>
+eu|yEEEE|<Et>, <yn>
 eu|yEEEEd|<yn> <dn>, <Et>
 eu|yM|<yn>/<Mn>
 eu|yMd|<yn>/<Mn>/<dn>
-eu|yME|<yn>/<Mn> <Et>
+eu|yME|<Et>, <yn>/<Mn>
 eu|yMEd|<yn>/<Mn>/<dn>, <Et>
-eu|yMEEEE|<yn>/<Mn> <Et>
+eu|yMEEEE|<Et>, <yn>/<Mn>
 eu|yMEEEEd|<yn>/<Mn>/<dn>, <Et>
 eu|yMM|<yn>/<MN>
 eu|yMMd|<yn>/<MN>/<dn>
-eu|yMME|<yn>/<MN> <Et>
+eu|yMME|<Et>, <yn>/<MN>
 eu|yMMEd|<yn>/<MN>/<dn>, <Et>
-eu|yMMEEEE|<yn>/<MN> <Et>
+eu|yMMEEEE|<Et>, <yn>/<MN>
 eu|yMMEEEEd|<yn>/<MN>/<dn>, <Et>
 eu|yMMM|<yn> <Mt>
 eu|yMMMd|<yn> <Mt> <dn>(a)
-eu|yMMME|<yn> <Mt> <Et>
+eu|yMMME|<Et>, <yn> <Mt>
 eu|yMMMEd|<yn> <Mt> <dn>(a), <Et>
-eu|yMMMEEEE|<yn> <Mt> <Et>
+eu|yMMMEEEE|<Et>, <yn> <Mt>
 eu|yMMMEEEEd|<yn>(e)ko <Mt>ren <dn>(a), <Et>
 eu|yMMMM|<yn>(e)ko <Mt>
 eu|yMMMMd|<yn>(e)ko <Mt>ren <dn>(a)
-eu|yMMMME|<yn>(e)ko <Mt> <Et>
+eu|yMMMME|<Et>, <yn>(e)ko <Mt>
 eu|yMMMMEd|<yn>(e)ko <Mt>ren <dn>(a), <Et>
-eu|yMMMMEEEE|<yn>(e)ko <Mt> <Et>
+eu|yMMMMEEEE|<Et>, <yn>(e)ko <Mt>
 eu|yMMMMEEEEd|<yn>(e)ko <Mt>ren <dn>(a), <Et>
 eu|Gy|<Gt> <yn>
 eu|GyMMMd|<Gt> <yn>. urteko <Mt> <dn>(a)
-eu|GyMMMMEEEEd|<Gt> <yn>. urteko <Mt> <dn>(a), <Et>
-eu|GyMd|<Gt> <yn>-<MN>-<dN>
+eu|GyMMMMEEEEd|<Gt> <yn>(e)ko <Mt>ren <dn>(a), <Et>
+eu|GyMd|<Gt> <yn>/<MN>/<dN>
 eu|s|<sn>
 eu|sz|<sn> (<zt>)
 eu|szzzz|<sn> (<zt>)
@@ -3121,11 +3120,11 @@ eu|hms|<hn>:<mN>:<sN> <at>
 eu|hmsz|<hn>:<mN>:<sN> <at> <zt>
 eu|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 eu|H|<hN>
-eu|Hz|<hN>h <zt>
-eu|Hzzzz|<hN>h <zt>
+eu|Hz|<hN> (<zt>)
+eu|Hzzzz|<hN> (<zt>)
 eu|Hs|<hN> (segundoa: <sn>)
-eu|Hsz|<hN>h <zt> (segundoa: <sn>)
-eu|Hszzzz|<hN>h <zt> (segundoa: <sn>)
+eu|Hsz|<hN> (<zt>) (segundoa: <sn>)
+eu|Hszzzz|<hN> (<zt>) (segundoa: <sn>)
 eu|Hm|<hN>:<mN>
 eu|Hmz|<hN>:<mN> <zt>
 eu|Hmzzzz|<hN>:<mN> <zt>
@@ -3236,12 +3235,12 @@ fa|yMMMEEEEd|<Et> <dn> <Mt> <yn>
 fa|yMMMM|<Mt> <yn>
 fa|yMMMMd|<dn> <Mt> <yn>
 fa|yMMMME|<Et> <Mt> <yn>
-fa|yMMMMEd|<Et> <dn> <Mt> <yn>
+fa|yMMMMEd|<Et>، <dn> <Mt> <yn>
 fa|yMMMMEEEE|<Et> <Mt> <yn>
 fa|yMMMMEEEEd|<Et> <dn> <Mt> <yn>
 fa|Gy|<yn> <Gt>
 fa|GyMMMd|<dn> <Mt> <yn> <Gt>
-fa|GyMMMMEEEEd|<Et> <dn> <Mt> <yn> <Gt>
+fa|GyMMMMEEEEd|<Et>، <dn> <Mt>، <yn> <Gt>
 fa|GyMd|<yn>/<Mn>/<dn> <Gt>
 fa|s|<sn>
 fa|sz|<sn> (<zt>)
@@ -3265,14 +3264,14 @@ fa|hms|<hn>:<mN>:<sN> <at>
 fa|hmsz|<hn>:<mN>:<sN> <at> <zt>
 fa|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 fa|H|<hn>
-fa|Hz|س<hN> <zt>
-fa|Hzzzz|س<hN> <zt>
+fa|Hz|<hn> (<zt>)
+fa|Hzzzz|<hn> (<zt>)
 fa|Hs|<hn> (ثانیه: <sn>)
-fa|Hsz|س<hN> <zt> (ثانیه: <sn>)
-fa|Hszzzz|س<hN> <zt> (ثانیه: <sn>)
+fa|Hsz|<hn> (<zt>) (ثانیه: <sn>)
+fa|Hszzzz|<hn> (<zt>) (ثانیه: <sn>)
 fa|Hm|<hn>:<mN>
-fa|Hmz|<hn>:<mN> (<zt>)
-fa|Hmzzzz|<hn>:<mN> (<zt>)
+fa|Hmz|<hn>:<mN> <zt>
+fa|Hmzzzz|<hn>:<mN> <zt>
 fa|Hms|<hn>:<mN>:<sN>
 fa|Hmsz|<hn>:<mN>:<sN> (<zt>)
 fa|Hmszzzz|<hn>:<mN>:<sN> (<zt>)
@@ -3281,49 +3280,49 @@ fa|yMMMdhm|<dn> <Mt> <yn>، <hn>:<mN> <at>
 fa|yMMMdHm|<dn> <Mt> <yn>، <hn>:<mN>
 fa|yMMMdhmz|<dn> <Mt> <yn>، <hn>:<mN> <at> <zt>
 fa|yMMMdHms|<dn> <Mt> <yn>، <hn>:<mN>:<sN>
-fa|yMMMdHmzzzz|<dn> <Mt> <yn>، <hn>:<mN> (<zt>)
+fa|yMMMdHmzzzz|<dn> <Mt> <yn>، <hn>:<mN> <zt>
 fa|MMMEdh|<Et> <dn> <Mt>، <hn> <at>
 fa|MMMEdhm|<Et> <dn> <Mt>، <hn>:<mN> <at>
 fa|MMMEdHm|<Et> <dn> <Mt>، <hn>:<mN>
 fa|MMMEdhmz|<Et> <dn> <Mt>، <hn>:<mN> <at> <zt>
 fa|MMMEdHms|<Et> <dn> <Mt>، <hn>:<mN>:<sN>
-fa|MMMEdHmzzzz|<Et> <dn> <Mt>، <hn>:<mN> (<zt>)
+fa|MMMEdHmzzzz|<Et> <dn> <Mt>، <hn>:<mN> <zt>
 fa|yMdh|<yn>/<Mn>/<dn>, <hn> <at>
 fa|yMdhm|<yn>/<Mn>/<dn>, <hn>:<mN> <at>
 fa|yMdHm|<yn>/<Mn>/<dn>, <hn>:<mN>
 fa|yMdhmz|<yn>/<Mn>/<dn>, <hn>:<mN> <at> <zt>
 fa|yMdHms|<yn>/<Mn>/<dn>, <hn>:<mN>:<sN>
-fa|yMdHmzzzz|<yn>/<Mn>/<dn>, <hn>:<mN> (<zt>)
+fa|yMdHmzzzz|<yn>/<Mn>/<dn>, <hn>:<mN> <zt>
 fa|Eh|<Et> <hn> <at>
 fa|Ehm|<Et> <hn>:<mN> <at>
 fa|EHm|<Et> <hn>:<mN>
 fa|Ehmz|<Et>, <hn>:<mN> <at> <zt>
 fa|EHms|<Et> <hn>:<mN>:<sN>
-fa|EHmzzzz|<Et>, <hn>:<mN> (<zt>)
+fa|EHmzzzz|<Et>, <hn>:<mN> <zt>
 fa|dh|<dn>, <hn> <at>
 fa|dhm|<dn>, <hn>:<mN> <at>
 fa|dHm|<dn>, <hn>:<mN>
 fa|dhmz|<dn>, <hn>:<mN> <at> <zt>
 fa|dHms|<dn>, <hn>:<mN>:<sN>
-fa|dHmzzzz|<dn>, <hn>:<mN> (<zt>)
+fa|dHmzzzz|<dn>, <hn>:<mN> <zt>
 fa|MMMMdh|<dn> <Mt> ساعت <hn> <at>
 fa|MMMMdhm|<dn> <Mt> ساعت <hn>:<mN> <at>
 fa|MMMMdHm|<dn> <Mt> ساعت <hn>:<mN>
 fa|MMMMdhmz|<dn> <Mt> ساعت <hn>:<mN> <at> <zt>
 fa|MMMMdHms|<dn> <Mt> ساعت <hn>:<mN>:<sN>
-fa|MMMMdHmzzzz|<dn> <Mt> ساعت <hn>:<mN> (<zt>)
+fa|MMMMdHmzzzz|<dn> <Mt> ساعت <hn>:<mN> <zt>
 fa|yMMMMEEEEdh|<Et> <dn> <Mt> <yn> ساعت <hn> <at>
 fa|yMMMMEEEEdhm|<Et> <dn> <Mt> <yn> ساعت <hn>:<mN> <at>
 fa|yMMMMEEEEdHm|<Et> <dn> <Mt> <yn> ساعت <hn>:<mN>
 fa|yMMMMEEEEdhmz|<Et> <dn> <Mt> <yn> ساعت <hn>:<mN> <at> <zt>
 fa|yMMMMEEEEdHms|<Et> <dn> <Mt> <yn> ساعت <hn>:<mN>:<sN>
-fa|yMMMMEEEEdHmzzzz|<Et> <dn> <Mt> <yn> ساعت <hn>:<mN> (<zt>)
+fa|yMMMMEEEEdHmzzzz|<Et> <dn> <Mt> <yn> ساعت <hn>:<mN> <zt>
 fa|EEEEdh|<Et> <dn>, <hn> <at>
 fa|EEEEdhm|<Et> <dn>, <hn>:<mN> <at>
 fa|EEEEdHm|<Et> <dn>, <hn>:<mN>
 fa|EEEEdhmz|<Et> <dn>, <hn>:<mN> <at> <zt>
 fa|EEEEdHms|<Et> <dn>, <hn>:<mN>:<sN>
-fa|EEEEdHmzzzz|<Et> <dn>, <hn>:<mN> (<zt>)
+fa|EEEEdHmzzzz|<Et> <dn>, <hn>:<mN> <zt>
 fi|d|<dn>
 fi|E|<Et>
 fi|Ed|<Et> <dn>.
@@ -3331,62 +3330,62 @@ fi|EEEE|<Et>
 fi|EEEEd|<Et> <dn>.
 fi|M|<Mn>
 fi|Md|<dn>.<Mn>.
-fi|ME|<Mn> <Et>
+fi|ME|<Et> <Mn>
 fi|MEd|<Et> <dn>.<Mn>.
-fi|MEEEE|<Mn> <Et>
+fi|MEEEE|<Et> <Mn>
 fi|MEEEEd|<Et> <dn>.<Mn>.
 fi|MM|<MN>
 fi|MMd|<dn>.<MN>.
 fi|MME|<Et> (kuukausi: <MN>)
 fi|MMEd|<Et> <dn>.<MN>.
-fi|MMEEEE|<MN> <Et>
+fi|MMEEEE|<Et> <MN>
 fi|MMEEEEd|<Et> <dn>.<MN>.
 fi|MMM|<Mt>
 fi|MMMd|<dn>.<Mn>.
-fi|MMME|<Mt> <Et>
+fi|MMME|<Et> <Mt>
 fi|MMMEd|<Et> <dn>.<Mn>.
-fi|MMMEEEE|<Mt> <Et>
+fi|MMMEEEE|<Et> <Mt>
 fi|MMMEEEEd|<Et> <dn>.<Mn>.
 fi|MMMM|<Mt>
 fi|MMMMd|<dn>. <Mt>
 fi|MMMME|<Et> (kuukausi: <Mt>)
 fi|MMMMEd|<Et> <dn>. <Mt>
-fi|MMMMEEEE|<Mt> <Et>
+fi|MMMMEEEE|<Et> <Mt>
 fi|MMMMEEEEd|<Et> <dn>. <Mt>
 fi|y|<yn>
 fi|yd|<yn> (päivä: <dn>)
-fi|yE|<yn> <Et>
+fi|yE|<Et> <yn>
 fi|yEd|<yn> <Et> <dn>.
-fi|yEEEE|<yn> <Et>
+fi|yEEEE|<Et> <yn>
 fi|yEEEEd|<yn> <Et> <dn>.
 fi|yM|<Mn>.<yn>
 fi|yMd|<dn>.<Mn>.<yn>
-fi|yME|<Mn>.<yn> <Et>
+fi|yME|<Et> <Mn>.<yn>
 fi|yMEd|<Et> <dn>.<Mn>.<yn>
-fi|yMEEEE|<Mn>.<yn> <Et>
+fi|yMEEEE|<Et> <Mn>.<yn>
 fi|yMEEEEd|<Et> <dn>.<Mn>.<yn>
 fi|yMM|<Mn>.<yn>
 fi|yMMd|<dn>.<MN>.<yn>
-fi|yMME|<Mn>.<yn> <Et>
+fi|yMME|<Et> <Mn>.<yn>
 fi|yMMEd|<Et> <dn>.<MN>.<yn>
-fi|yMMEEEE|<Mn>.<yn> <Et>
+fi|yMMEEEE|<Et> <Mn>.<yn>
 fi|yMMEEEEd|<Et> <dn>.<MN>.<yn>
 fi|yMMM|<Mt> <yn>
 fi|yMMMd|<dn>.<Mn>.<yn>
-fi|yMMME|<Mt> <yn> <Et>
+fi|yMMME|<Et> <Mt> <yn>
 fi|yMMMEd|<Et> <dn>.<Mn>.<yn>
-fi|yMMMEEEE|<Mt> <yn> <Et>
+fi|yMMMEEEE|<Et> <Mt> <yn>
 fi|yMMMEEEEd|<Et> <dn>.<Mn>.<yn>
 fi|yMMMM|<Mt> <yn>
 fi|yMMMMd|<dn>. <Mt> <yn>
-fi|yMMMME|<Mt> <yn> <Et>
+fi|yMMMME|<Et> <Mt> <yn>
 fi|yMMMMEd|<Et> <dn>. <Mt> <yn>
-fi|yMMMMEEEE|<Mt> <yn> <Et>
+fi|yMMMMEEEE|<Et> <Mt> <yn>
 fi|yMMMMEEEEd|<Et> <dn>. <Mt> <yn>
 fi|Gy|<yn> <Gt>
 fi|GyMMMd|<dn>.<Mn>.<yn> <Gt>
 fi|GyMMMMEEEEd|<Et> <dn>. <Mt> <yn> <Gt>
-fi|GyMd|<Mn>.<dn>.<yn> <Gt>
+fi|GyMd|<dn>.<Mn>.<yn> <Gt>
 fi|s|<sn>
 fi|sz|<sn> <zt>
 fi|szzzz|<sn> <zt>
@@ -3409,11 +3408,11 @@ fi|hms|<hn>.<mN>.<sN> <at>
 fi|hmsz|<hn>.<mN>.<sN> <at> <zt>
 fi|hmszzzz|<hn>.<mN>.<sN> <at> <zt>
 fi|H|<hn>
-fi|Hz|<hn> h <zt>
-fi|Hzzzz|<hn> h <zt>
+fi|Hz|<hn> <zt>
+fi|Hzzzz|<hn> <zt>
 fi|Hs|<hn> (sekunti: <sn>)
-fi|Hsz|<hn> h <zt> (sekunti: <sn>)
-fi|Hszzzz|<hn> h <zt> (sekunti: <sn>)
+fi|Hsz|<hn> <zt> (sekunti: <sn>)
+fi|Hszzzz|<hn> <zt> (sekunti: <sn>)
 fi|Hm|<hn>.<mN>
 fi|Hmz|<hn>.<mN> <zt>
 fi|Hmzzzz|<hn>.<mN> <zt>
@@ -3475,57 +3474,57 @@ fr-CA|EEEE|<Et>
 fr-CA|EEEEd|<Et> <dn>
 fr-CA|M|<Mn>
 fr-CA|Md|<MN>-<dN>
-fr-CA|ME|<Mn> <Et>
+fr-CA|ME|<Et> <Mn>
 fr-CA|MEd|<Et> <MN>-<dN>
-fr-CA|MEEEE|<Mn> <Et>
+fr-CA|MEEEE|<Et> <Mn>
 fr-CA|MEEEEd|<Et> <MN>-<dN>
 fr-CA|MM|<MN>
 fr-CA|MMd|<MN>-<dN>
 fr-CA|MME|<Et> (mois: <MN>)
 fr-CA|MMEd|<Et> <MN>-<dN>
-fr-CA|MMEEEE|<MN> <Et>
+fr-CA|MMEEEE|<Et> <MN>
 fr-CA|MMEEEEd|<Et> <MN>-<dN>
 fr-CA|MMM|<Mt>
 fr-CA|MMMd|<dn> <Mt>
-fr-CA|MMME|<Mt> <Et>
+fr-CA|MMME|<Et> <Mt>
 fr-CA|MMMEd|<Et> <dn> <Mt>
-fr-CA|MMMEEEE|<Mt> <Et>
+fr-CA|MMMEEEE|<Et> <Mt>
 fr-CA|MMMEEEEd|<Et> <dn> <Mt>
 fr-CA|MMMM|<Mt>
 fr-CA|MMMMd|<dn> <Mt>
 fr-CA|MMMME|<Et> (mois: <Mt>)
 fr-CA|MMMMEd|<Et> <dn> <Mt>
-fr-CA|MMMMEEEE|<Mt> <Et>
+fr-CA|MMMMEEEE|<Et> <Mt>
 fr-CA|MMMMEEEEd|<Et> <dn> <Mt>
 fr-CA|y|<yn>
 fr-CA|yd|<yn> (jour: <dn>)
-fr-CA|yE|<yn> <Et>
+fr-CA|yE|<Et> <yn>
 fr-CA|yEd|<yn> <Et> <dn>
-fr-CA|yEEEE|<yn> <Et>
+fr-CA|yEEEE|<Et> <yn>
 fr-CA|yEEEEd|<yn> <Et> <dn>
 fr-CA|yM|<yn>-<MN>
 fr-CA|yMd|<yn>-<MN>-<dN>
-fr-CA|yME|<yn>-<MN> <Et>
+fr-CA|yME|<Et> <yn>-<MN>
 fr-CA|yMEd|<Et> <yn>-<MN>-<dN>
-fr-CA|yMEEEE|<yn>-<MN> <Et>
+fr-CA|yMEEEE|<Et> <yn>-<MN>
 fr-CA|yMEEEEd|<Et> <yn>-<MN>-<dN>
 fr-CA|yMM|<yn>-<MN>
 fr-CA|yMMd|<yn>-<MN>-<dn>
-fr-CA|yMME|<yn>-<MN> <Et>
+fr-CA|yMME|<Et> <yn>-<MN>
 fr-CA|yMMEd|<Et> <yn>-<MN>-<dN>
-fr-CA|yMMEEEE|<yn>-<MN> <Et>
+fr-CA|yMMEEEE|<Et> <yn>-<MN>
 fr-CA|yMMEEEEd|<Et> <yn>-<MN>-<dN>
 fr-CA|yMMM|<Mt> <yn>
 fr-CA|yMMMd|<dn> <Mt> <yn>
-fr-CA|yMMME|<Mt> <yn> <Et>
+fr-CA|yMMME|<Et> <Mt> <yn>
 fr-CA|yMMMEd|<Et> <dn> <Mt> <yn>
-fr-CA|yMMMEEEE|<Mt> <yn> <Et>
+fr-CA|yMMMEEEE|<Et> <Mt> <yn>
 fr-CA|yMMMEEEEd|<Et> <dn> <Mt> <yn>
 fr-CA|yMMMM|<Mt> <yn>
 fr-CA|yMMMMd|<dn> <Mt> <yn>
-fr-CA|yMMMME|<Mt> <yn> <Et>
+fr-CA|yMMMME|<Et> <Mt> <yn>
 fr-CA|yMMMMEd|<Et> <dn> <Mt> <yn>
-fr-CA|yMMMMEEEE|<Mt> <yn> <Et>
+fr-CA|yMMMMEEEE|<Et> <Mt> <yn>
 fr-CA|yMMMMEEEEd|<Et> <dn> <Mt> <yn>
 fr-CA|Gy|<yn> <Gt>
 fr-CA|GyMMMd|<dn> <Mt> <yn> <Gt>
@@ -3552,12 +3551,12 @@ fr-CA|hmzzzz|<hn> h <mN> <at> <zt>
 fr-CA|hms|<hn> h <mN> min <sN> s <at>
 fr-CA|hmsz|<hn> h <mN> min <sN> s <at> <zt>
 fr-CA|hmszzzz|<hn> h <mN> min <sN> s <at> <zt>
-fr-CA|H|<hN> h
-fr-CA|Hz|<hn> h <zt>
-fr-CA|Hzzzz|<hn> h <zt>
-fr-CA|Hs|<hN> h (seconde: <sn>)
-fr-CA|Hsz|<hn> h <zt> (seconde: <sn>)
-fr-CA|Hszzzz|<hn> h <zt> (seconde: <sn>)
+fr-CA|H|<hN>
+fr-CA|Hz|<hN> h <zt>
+fr-CA|Hzzzz|<hN> h <zt>
+fr-CA|Hs|<hN> (seconde: <sn>)
+fr-CA|Hsz|<hN> h <zt> (seconde: <sn>)
+fr-CA|Hszzzz|<hN> h <zt> (seconde: <sn>)
 fr-CA|Hm|<hN> h <mN>
 fr-CA|Hmz|<hN> h <mN> <zt>
 fr-CA|Hmzzzz|<hN> h <mN> <zt>
@@ -3619,57 +3618,57 @@ fr|EEEE|<Et>
 fr|EEEEd|<Et> <dn>
 fr|M|<Mn>
 fr|Md|<dN>/<MN>
-fr|ME|<Mn> <Et>
+fr|ME|<Et> <Mn>
 fr|MEd|<Et> <dN>/<MN>
-fr|MEEEE|<Mn> <Et>
+fr|MEEEE|<Et> <Mn>
 fr|MEEEEd|<Et> <dN>/<MN>
 fr|MM|<MN>
 fr|MMd|<dN>/<MN>
 fr|MME|<Et> (mois: <MN>)
 fr|MMEd|<Et> <dN>/<MN>
-fr|MMEEEE|<MN> <Et>
+fr|MMEEEE|<Et> <MN>
 fr|MMEEEEd|<Et> <dN>/<MN>
 fr|MMM|<Mt>
 fr|MMMd|<dn> <Mt>
-fr|MMME|<Mt> <Et>
+fr|MMME|<Et> <Mt>
 fr|MMMEd|<Et> <dn> <Mt>
-fr|MMMEEEE|<Mt> <Et>
+fr|MMMEEEE|<Et> <Mt>
 fr|MMMEEEEd|<Et> <dn> <Mt>
 fr|MMMM|<Mt>
 fr|MMMMd|<dn> <Mt>
 fr|MMMME|<Et> (mois: <Mt>)
 fr|MMMMEd|<Et> <dn> <Mt>
-fr|MMMMEEEE|<Mt> <Et>
+fr|MMMMEEEE|<Et> <Mt>
 fr|MMMMEEEEd|<Et> <dn> <Mt>
 fr|y|<yn>
 fr|yd|<yn> (jour: <dn>)
-fr|yE|<yn> <Et>
+fr|yE|<Et> <yn>
 fr|yEd|<yn> <Et> <dn>
-fr|yEEEE|<yn> <Et>
+fr|yEEEE|<Et> <yn>
 fr|yEEEEd|<yn> <Et> <dn>
 fr|yM|<MN>/<yn>
 fr|yMd|<dN>/<MN>/<yn>
-fr|yME|<MN>/<yn> <Et>
+fr|yME|<Et> <MN>/<yn>
 fr|yMEd|<Et> <dN>/<MN>/<yn>
-fr|yMEEEE|<MN>/<yn> <Et>
+fr|yMEEEE|<Et> <MN>/<yn>
 fr|yMEEEEd|<Et> <dN>/<MN>/<yn>
 fr|yMM|<MN>/<yn>
 fr|yMMd|<dn>/<MN>/<yn>
-fr|yMME|<MN>/<yn> <Et>
+fr|yMME|<Et> <MN>/<yn>
 fr|yMMEd|<Et> <dN>/<MN>/<yn>
-fr|yMMEEEE|<MN>/<yn> <Et>
+fr|yMMEEEE|<Et> <MN>/<yn>
 fr|yMMEEEEd|<Et> <dN>/<MN>/<yn>
 fr|yMMM|<Mt> <yn>
 fr|yMMMd|<dn> <Mt> <yn>
-fr|yMMME|<Mt> <yn> <Et>
+fr|yMMME|<Et> <Mt> <yn>
 fr|yMMMEd|<Et> <dn> <Mt> <yn>
-fr|yMMMEEEE|<Mt> <yn> <Et>
+fr|yMMMEEEE|<Et> <Mt> <yn>
 fr|yMMMEEEEd|<Et> <dn> <Mt> <yn>
 fr|yMMMM|<Mt> <yn>
 fr|yMMMMd|<dn> <Mt> <yn>
-fr|yMMMME|<Mt> <yn> <Et>
+fr|yMMMME|<Et> <Mt> <yn>
 fr|yMMMMEd|<Et> <dn> <Mt> <yn>
-fr|yMMMMEEEE|<Mt> <yn> <Et>
+fr|yMMMMEEEE|<Et> <Mt> <yn>
 fr|yMMMMEEEEd|<Et> <dn> <Mt> <yn>
 fr|Gy|<yn> <Gt>
 fr|GyMMMd|<dn> <Mt> <yn> <Gt>
@@ -3696,12 +3695,12 @@ fr|hmzzzz|<hn>:<mN> <at> <zt>
 fr|hms|<hn>:<mN>:<sN> <at>
 fr|hmsz|<hn>:<mN>:<sN> <at> <zt>
 fr|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
-fr|H|<hN> h
-fr|Hz|<hN> h <zt>
-fr|Hzzzz|<hN> h <zt>
-fr|Hs|<hN> h (seconde: <sn>)
-fr|Hsz|<hN> h <zt> (seconde: <sn>)
-fr|Hszzzz|<hN> h <zt> (seconde: <sn>)
+fr|H|<hN>
+fr|Hz|<hN> <zt>
+fr|Hzzzz|<hN> <zt>
+fr|Hs|<hN> (seconde: <sn>)
+fr|Hsz|<hN> <zt> (seconde: <sn>)
+fr|Hszzzz|<hN> <zt> (seconde: <sn>)
 fr|Hm|<hN>:<mN>
 fr|Hmz|<hN>:<mN> <zt>
 fr|Hmzzzz|<hN>:<mN> <zt>
@@ -3763,57 +3762,57 @@ gl|EEEE|<Et>
 gl|EEEEd|<Et> <dn>
 gl|M|<Mn>
 gl|Md|<dn>/<Mn>
-gl|ME|<Mn> <Et>
+gl|ME|<Et> <Mn>
 gl|MEd|<Et>, <dn>/<Mn>
-gl|MEEEE|<Mn> <Et>
+gl|MEEEE|<Et> <Mn>
 gl|MEEEEd|<Et>, <dn>/<Mn>
 gl|MM|<MN>
 gl|MMd|<dn>/<MN>
 gl|MME|<Et> (mes: <MN>)
 gl|MMEd|<Et>, <dn>/<MN>
-gl|MMEEEE|<MN> <Et>
+gl|MMEEEE|<Et> <MN>
 gl|MMEEEEd|<Et>, <dn>/<MN>
 gl|MMM|<Mt>
 gl|MMMd|<dn> de <Mt>
-gl|MMME|<Mt> <Et>
+gl|MMME|<Et> <Mt>
 gl|MMMEd|<Et>, <dn> de <Mt>
-gl|MMMEEEE|<Mt> <Et>
+gl|MMMEEEE|<Et> <Mt>
 gl|MMMEEEEd|<Et>, <dn> de <Mt>
 gl|MMMM|<Mt>
 gl|MMMMd|<dn> de <Mt>
 gl|MMMME|<Et> (mes: <Mt>)
 gl|MMMMEd|<Et>, <dn> de <Mt>
-gl|MMMMEEEE|<Mt> <Et>
+gl|MMMMEEEE|<Et> <Mt>
 gl|MMMMEEEEd|<Et>, <dn> de <Mt>
 gl|y|<yn>
 gl|yd|<yn> (día: <dn>)
-gl|yE|<yn> <Et>
+gl|yE|<Et> <yn>
 gl|yEd|<yn> <Et> <dn>
-gl|yEEEE|<yn> <Et>
+gl|yEEEE|<Et> <yn>
 gl|yEEEEd|<yn> <Et> <dn>
 gl|yM|<Mn>/<yn>
 gl|yMd|<dn>/<Mn>/<yn>
-gl|yME|<Mn>/<yn> <Et>
+gl|yME|<Et> <Mn>/<yn>
 gl|yMEd|<Et>, <dn>/<Mn>/<yn>
-gl|yMEEEE|<Mn>/<yn> <Et>
+gl|yMEEEE|<Et> <Mn>/<yn>
 gl|yMEEEEd|<Et>, <dn>/<Mn>/<yn>
 gl|yMM|<MN>/<yn>
 gl|yMMd|<dn>/<MN>/<yn>
-gl|yMME|<MN>/<yn> <Et>
+gl|yMME|<Et> <MN>/<yn>
 gl|yMMEd|<Et>, <dn>/<MN>/<yn>
-gl|yMMEEEE|<MN>/<yn> <Et>
+gl|yMMEEEE|<Et> <MN>/<yn>
 gl|yMMEEEEd|<Et>, <dn>/<MN>/<yn>
 gl|yMMM|<Mt> de <yn>
 gl|yMMMd|<dn> de <Mt> de <yn>
-gl|yMMME|<Mt> de <yn> <Et>
+gl|yMMME|<Et> <Mt> de <yn>
 gl|yMMMEd|<Et>, <dn> de <Mt> de <yn>
-gl|yMMMEEEE|<Mt> de <yn> <Et>
+gl|yMMMEEEE|<Et> <Mt> de <yn>
 gl|yMMMEEEEd|<Et>, <dn> de <Mt> de <yn>
 gl|yMMMM|<Mt> de <yn>
 gl|yMMMMd|<dn> de <Mt> de <yn>
-gl|yMMMME|<Mt> de <yn> <Et>
+gl|yMMMME|<Et> <Mt> de <yn>
 gl|yMMMMEd|<Et>, <dn> de <Mt> de <yn>
-gl|yMMMMEEEE|<Mt> de <yn> <Et>
+gl|yMMMMEEEE|<Et> <Mt> de <yn>
 gl|yMMMMEEEEd|<Et>, <dn> de <Mt> de <yn>
 gl|Gy|<yn> <Gt>
 gl|GyMMMd|<dn> de <Mt> de <yn> <Gt>
@@ -3841,14 +3840,14 @@ gl|hms|<hn>:<mN>:<sN> <at>
 gl|hmsz|<hn>:<mN>:<sN> <at> <zt>
 gl|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 gl|H|<hN>
-gl|Hz|<hN> h <zt>
-gl|Hzzzz|<hN> h <zt>
+gl|Hz|<hN>, <zt>
+gl|Hzzzz|<hN>, <zt>
 gl|Hs|<hN> (segundo: <sn>)
-gl|Hsz|<hN> h <zt> (segundo: <sn>)
-gl|Hszzzz|<hN> h <zt> (segundo: <sn>)
+gl|Hsz|<hN>, <zt> (segundo: <sn>)
+gl|Hszzzz|<hN>, <zt> (segundo: <sn>)
 gl|Hm|<hN>:<mN>
-gl|Hmz|<hN>:<mN> <zt>
-gl|Hmzzzz|<hN>:<mN> <zt>
+gl|Hmz|<hN>:<mN>, <zt>
+gl|Hmzzzz|<hN>:<mN>, <zt>
 gl|Hms|<hN>:<mN>:<sN>
 gl|Hmsz|<hn>:<mN>:<sN> <zt>
 gl|Hmszzzz|<hn>:<mN>:<sN> <zt>
@@ -3857,49 +3856,49 @@ gl|yMMMdhm|<dn> de <Mt> de <yn>, <hn>:<mN> <at>
 gl|yMMMdHm|<dn> de <Mt> de <yn>, <hN>:<mN>
 gl|yMMMdhmz|<dn> de <Mt> de <yn>, <hn>:<mN> <at> <zt>
 gl|yMMMdHms|<dn> de <Mt> de <yn>, <hN>:<mN>:<sN>
-gl|yMMMdHmzzzz|<dn> de <Mt> de <yn>, <hN>:<mN> <zt>
+gl|yMMMdHmzzzz|<dn> de <Mt> de <yn>, <hN>:<mN>, <zt>
 gl|MMMEdh|<Et>, <dn> de <Mt>, <hn> <at>
 gl|MMMEdhm|<Et>, <dn> de <Mt>, <hn>:<mN> <at>
 gl|MMMEdHm|<Et>, <dn> de <Mt>, <hN>:<mN>
 gl|MMMEdhmz|<Et>, <dn> de <Mt>, <hn>:<mN> <at> <zt>
 gl|MMMEdHms|<Et>, <dn> de <Mt>, <hN>:<mN>:<sN>
-gl|MMMEdHmzzzz|<Et>, <dn> de <Mt>, <hN>:<mN> <zt>
+gl|MMMEdHmzzzz|<Et>, <dn> de <Mt>, <hN>:<mN>, <zt>
 gl|yMdh|<dn>/<Mn>/<yn>, <hn> <at>
 gl|yMdhm|<dn>/<Mn>/<yn>, <hn>:<mN> <at>
 gl|yMdHm|<dn>/<Mn>/<yn>, <hN>:<mN>
 gl|yMdhmz|<dn>/<Mn>/<yn>, <hn>:<mN> <at> <zt>
 gl|yMdHms|<dn>/<Mn>/<yn>, <hN>:<mN>:<sN>
-gl|yMdHmzzzz|<dn>/<Mn>/<yn>, <hN>:<mN> <zt>
+gl|yMdHmzzzz|<dn>/<Mn>/<yn>, <hN>:<mN>, <zt>
 gl|Eh|<Et>, <hn> <at>
 gl|Ehm|<Et>, <hn>:<mN> <at>
 gl|EHm|<Et>, <hN>:<mN>
 gl|Ehmz|<Et>, <hn>:<mN> <at> <zt>
 gl|EHms|<Et>, <hN>:<mN>:<sN>
-gl|EHmzzzz|<Et>, <hN>:<mN> <zt>
+gl|EHmzzzz|<Et>, <hN>:<mN>, <zt>
 gl|dh|<dn>, <hn> <at>
 gl|dhm|<dn>, <hn>:<mN> <at>
 gl|dHm|<dn>, <hN>:<mN>
 gl|dhmz|<dn>, <hn>:<mN> <at> <zt>
 gl|dHms|<dn>, <hN>:<mN>:<sN>
-gl|dHmzzzz|<dn>, <hN>:<mN> <zt>
+gl|dHmzzzz|<dn>, <hN>:<mN>, <zt>
 gl|MMMMdh|<dn> de <Mt>, <hn> <at>
 gl|MMMMdhm|<dn> de <Mt>, <hn>:<mN> <at>
 gl|MMMMdHm|<dn> de <Mt>, <hN>:<mN>
 gl|MMMMdhmz|<dn> de <Mt>, <hn>:<mN> <at> <zt>
 gl|MMMMdHms|<dn> de <Mt>, <hN>:<mN>:<sN>
-gl|MMMMdHmzzzz|<dn> de <Mt>, <hN>:<mN> <zt>
+gl|MMMMdHmzzzz|<dn> de <Mt>, <hN>:<mN>, <zt>
 gl|yMMMMEEEEdh|<Et>, <dn> de <Mt> de <yn>, <hn> <at>
 gl|yMMMMEEEEdhm|<Et>, <dn> de <Mt> de <yn>, <hn>:<mN> <at>
 gl|yMMMMEEEEdHm|<Et>, <dn> de <Mt> de <yn>, <hN>:<mN>
 gl|yMMMMEEEEdhmz|<Et>, <dn> de <Mt> de <yn>, <hn>:<mN> <at> <zt>
 gl|yMMMMEEEEdHms|<Et>, <dn> de <Mt> de <yn>, <hN>:<mN>:<sN>
-gl|yMMMMEEEEdHmzzzz|<Et>, <dn> de <Mt> de <yn>, <hN>:<mN> <zt>
+gl|yMMMMEEEEdHmzzzz|<Et>, <dn> de <Mt> de <yn>, <hN>:<mN>, <zt>
 gl|EEEEdh|<Et> <dn>, <hn> <at>
 gl|EEEEdhm|<Et> <dn>, <hn>:<mN> <at>
 gl|EEEEdHm|<Et> <dn>, <hN>:<mN>
 gl|EEEEdhmz|<Et> <dn>, <hn>:<mN> <at> <zt>
 gl|EEEEdHms|<Et> <dn>, <hN>:<mN>:<sN>
-gl|EEEEdHmzzzz|<Et> <dn>, <hN>:<mN> <zt>
+gl|EEEEdHmzzzz|<Et> <dn>, <hN>:<mN>, <zt>
 he|d|<dn>
 he|E|<Et>
 he|Ed|<Et> ה-<dn>
@@ -3907,57 +3906,57 @@ he|EEEE|<Et>
 he|EEEEd|<Et> ה-<dn>
 he|M|<Mn>
 he|Md|<dn>.<Mn>
-he|ME|<Mn> <Et>
+he|ME|<Et> <Mn>
 he|MEd|<Et>, <dn>.<Mn>
-he|MEEEE|<Mn> <Et>
+he|MEEEE|<Et> <Mn>
 he|MEEEEd|<Et>, <dn>.<Mn>
 he|MM|<MN>
 he|MMd|<dn>.<MN>
 he|MME|<Et> (חודש: <MN>)
 he|MMEd|<Et>, <dn>.<MN>
-he|MMEEEE|<MN> <Et>
+he|MMEEEE|<Et> <MN>
 he|MMEEEEd|<Et>, <dn>.<MN>
 he|MMM|<Mt>
 he|MMMd|<dn> ב<Mt>
-he|MMME|<Mt> <Et>
+he|MMME|<Et> <Mt>
 he|MMMEd|<Et>, <dn> ב<Mt>
-he|MMMEEEE|<Mt> <Et>
+he|MMMEEEE|<Et> <Mt>
 he|MMMEEEEd|<Et>, <dn> ב<Mt>
 he|MMMM|<Mt>
 he|MMMMd|<dn> ב<Mt>
 he|MMMME|<Et> (חודש: <Mt>)
 he|MMMMEd|<Et>, <dn> ב<Mt>
-he|MMMMEEEE|<Mt> <Et>
+he|MMMMEEEE|<Et> <Mt>
 he|MMMMEEEEd|<Et>, <dn> ב<Mt>
 he|y|<yn>
 he|yd|<yn> (יום: <dn>)
-he|yE|<yn> <Et>
+he|yE|<Et> <yn>
 he|yEd|<yn> <Et> ה-<dn>
-he|yEEEE|<yn> <Et>
+he|yEEEE|<Et> <yn>
 he|yEEEEd|<yn> <Et> ה-<dn>
 he|yM|<Mn>.<yn>
 he|yMd|<dn>.<Mn>.<yn>
-he|yME|<Mn>.<yn> <Et>
+he|yME|<Et> <Mn>.<yn>
 he|yMEd|<Et>, <dn>.<Mn>.<yn>
-he|yMEEEE|<Mn>.<yn> <Et>
+he|yMEEEE|<Et> <Mn>.<yn>
 he|yMEEEEd|<Et>, <dn>.<Mn>.<yn>
 he|yMM|<Mn>.<yn>
 he|yMMd|<dn>.<MN>.<yn>
-he|yMME|<Mn>.<yn> <Et>
+he|yMME|<Et> <Mn>.<yn>
 he|yMMEd|<Et>, <dn>.<MN>.<yn>
-he|yMMEEEE|<Mn>.<yn> <Et>
+he|yMMEEEE|<Et> <Mn>.<yn>
 he|yMMEEEEd|<Et>, <dn>.<MN>.<yn>
 he|yMMM|<Mt> <yn>
 he|yMMMd|<dn> ב<Mt> <yn>
-he|yMMME|<Mt> <yn> <Et>
+he|yMMME|<Et> <Mt> <yn>
 he|yMMMEd|<Et>, <dn> ב<Mt> <yn>
-he|yMMMEEEE|<Mt> <yn> <Et>
+he|yMMMEEEE|<Et> <Mt> <yn>
 he|yMMMEEEEd|<Et>, <dn> ב<Mt> <yn>
 he|yMMMM|<Mt> <yn>
 he|yMMMMd|<dn> ב<Mt> <yn>
-he|yMMMME|<Mt> <yn> <Et>
+he|yMMMME|<Et> <Mt> <yn>
 he|yMMMMEd|<Et>, <dn> ב<Mt> <yn>
-he|yMMMMEEEE|<Mt> <yn> <Et>
+he|yMMMMEEEE|<Et> <Mt> <yn>
 he|yMMMMEEEEd|<Et>, <dn> ב<Mt> <yn>
 he|Gy|<yn> <Gt>
 he|GyMMMd|<dn> ב<Mt> <yn> <Gt>
@@ -3985,11 +3984,11 @@ he|hms|<hn>:<mN>:<sN> <at>
 he|hmsz|<hn>:<mN>:<sN> <at> <zt>
 he|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 he|H|<hn>
-he|Hz|<hN>h <zt>
-he|Hzzzz|<hN>h <zt>
+he|Hz|<hn> <zt>
+he|Hzzzz|<hn> <zt>
 he|Hs|<hn> (שנייה: <sn>)
-he|Hsz|<hN>h <zt> (שנייה: <sn>)
-he|Hszzzz|<hN>h <zt> (שנייה: <sn>)
+he|Hsz|<hn> <zt> (שנייה: <sn>)
+he|Hszzzz|<hn> <zt> (שנייה: <sn>)
 he|Hm|<hn>:<mN>
 he|Hmz|<hN>:<mN> <zt>
 he|Hmzzzz|<hN>:<mN> <zt>
@@ -4051,61 +4050,61 @@ hi|EEEE|<Et>
 hi|EEEEd|<Et> <dn>
 hi|M|<Mn>
 hi|Md|<dn>/<Mn>
-hi|ME|<Mn> <Et>
+hi|ME|<Et>, <Mn>
 hi|MEd|<Et>, <dn>/<Mn>
-hi|MEEEE|<Mn> <Et>
+hi|MEEEE|<Et>, <Mn>
 hi|MEEEEd|<Et>, <dn>/<Mn>
 hi|MM|<MN>
 hi|MMd|<dn>/<MN>
 hi|MME|<Et> (माह: <MN>)
 hi|MMEd|<Et>, <dn>/<MN>
-hi|MMEEEE|<MN> <Et>
+hi|MMEEEE|<Et>, <MN>
 hi|MMEEEEd|<Et>, <dn>/<MN>
 hi|MMM|<Mt>
 hi|MMMd|<dn> <Mt>
-hi|MMME|<Mt> <Et>
+hi|MMME|<Et>, <Mt>
 hi|MMMEd|<Et>, <dn> <Mt>
-hi|MMMEEEE|<Mt> <Et>
+hi|MMMEEEE|<Et>, <Mt>
 hi|MMMEEEEd|<Et>, <dn> <Mt>
 hi|MMMM|<Mt>
 hi|MMMMd|<dn> <Mt>
 hi|MMMME|<Et> (माह: <Mt>)
 hi|MMMMEd|<Et>, <dn> <Mt>
-hi|MMMMEEEE|<Mt> <Et>
+hi|MMMMEEEE|<Et>, <Mt>
 hi|MMMMEEEEd|<Et>, <dn> <Mt>
 hi|y|<yn>
 hi|yd|<yn> (दिन: <dn>)
-hi|yE|<yn> <Et>
+hi|yE|<Et>, <yn>
 hi|yEd|<yn> <Et> <dn>
-hi|yEEEE|<yn> <Et>
+hi|yEEEE|<Et>, <yn>
 hi|yEEEEd|<yn> <Et> <dn>
 hi|yM|<Mn>/<yn>
 hi|yMd|<dn>/<Mn>/<yn>
-hi|yME|<Mn>/<yn> <Et>
+hi|yME|<Et>, <Mn>/<yn>
 hi|yMEd|<Et>, <dn>/<Mn>/<yn>
-hi|yMEEEE|<Mn>/<yn> <Et>
+hi|yMEEEE|<Et>, <Mn>/<yn>
 hi|yMEEEEd|<Et>, <dn>/<Mn>/<yn>
 hi|yMM|<MN>/<yn>
 hi|yMMd|<dn>/<MN>/<yn>
-hi|yMME|<MN>/<yn> <Et>
+hi|yMME|<Et>, <MN>/<yn>
 hi|yMMEd|<Et>, <dn>/<MN>/<yn>
-hi|yMMEEEE|<MN>/<yn> <Et>
+hi|yMMEEEE|<Et>, <MN>/<yn>
 hi|yMMEEEEd|<Et>, <dn>/<MN>/<yn>
 hi|yMMM|<Mt> <yn>
 hi|yMMMd|<dn> <Mt> <yn>
-hi|yMMME|<Mt> <yn> <Et>
+hi|yMMME|<Et>, <Mt> <yn>
 hi|yMMMEd|<Et>, <dn> <Mt> <yn>
-hi|yMMMEEEE|<Mt> <yn> <Et>
+hi|yMMMEEEE|<Et>, <Mt> <yn>
 hi|yMMMEEEEd|<Et>, <dn> <Mt> <yn>
 hi|yMMMM|<Mt> <yn>
-hi|yMMMMd|<dn> <Mt> <yn>
-hi|yMMMME|<Mt> <yn> <Et>
-hi|yMMMMEd|<Et>, <dn> <Mt> <yn>
-hi|yMMMMEEEE|<Mt> <yn> <Et>
+hi|yMMMMd|<dn> <Mt>, <yn>
+hi|yMMMME|<Et>, <Mt> <yn>
+hi|yMMMMEd|<Et>, <dn> <Mt>, <yn>
+hi|yMMMMEEEE|<Et>, <Mt> <yn>
 hi|yMMMMEEEEd|<Et>, <dn> <Mt> <yn>
 hi|Gy|<yn> <Gt>
 hi|GyMMMd|<dn> <Mt> <yn> <Gt>
-hi|GyMMMMEEEEd|<Et>, <dn> <Mt> <yn> <Gt>
+hi|GyMMMMEEEEd|<Et>, <dn> <Mt>, <yn> <Gt>
 hi|GyMd|<Gt> <dn>/<Mn>/<yn>
 hi|s|<sn>
 hi|sz|<sn> <zt>
@@ -4129,11 +4128,11 @@ hi|hms|<hn>:<mN>:<sN> <at>
 hi|hmsz|<hn>:<mN>:<sN> <at> <zt>
 hi|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 hi|H|<hN>
-hi|Hz|<hN>h <zt>
-hi|Hzzzz|<hN>h <zt>
+hi|Hz|<hN> <zt>
+hi|Hzzzz|<hN> <zt>
 hi|Hs|<hN> (सेकंड: <sn>)
-hi|Hsz|<hN>h <zt> (सेकंड: <sn>)
-hi|Hszzzz|<hN>h <zt> (सेकंड: <sn>)
+hi|Hsz|<hN> <zt> (सेकंड: <sn>)
+hi|Hszzzz|<hN> <zt> (सेकंड: <sn>)
 hi|Hm|<hN>:<mN>
 hi|Hmz|<hN>:<mN> <zt>
 hi|Hmzzzz|<hN>:<mN> <zt>
@@ -4195,57 +4194,57 @@ hr|EEEE|<Et>
 hr|EEEEd|<Et>, <dn>.
 hr|M|<Mn>.
 hr|Md|<dN>. <MN>.
-hr|ME|<Mn>. <Et>
+hr|ME|<Et> <Mn>.
 hr|MEd|<Et>, <dN>. <MN>.
-hr|MEEEE|<Mn>. <Et>
+hr|MEEEE|<Et> <Mn>.
 hr|MEEEEd|<Et>, <dN>. <MN>.
 hr|MM|<MN>.
 hr|MMd|<dn>. <MN>.
 hr|MME|<Et> (mjesec: <MN>.)
 hr|MMEd|<Et>, <dN>. <MN>.
-hr|MMEEEE|<MN>. <Et>
+hr|MMEEEE|<Et> <MN>.
 hr|MMEEEEd|<Et>, <dN>. <MN>.
 hr|MMM|<Mt>
 hr|MMMd|<dn>. <Mt>
-hr|MMME|<Mt> <Et>
+hr|MMME|<Et> <Mt>
 hr|MMMEd|<Et>, <dn>. <Mt>
-hr|MMMEEEE|<Mt> <Et>
+hr|MMMEEEE|<Et> <Mt>
 hr|MMMEEEEd|<Et>, <dn>. <Mt>
 hr|MMMM|<Mt>
 hr|MMMMd|<dn>. <Mt>
 hr|MMMME|<Et> (mjesec: <Mt>)
 hr|MMMMEd|<Et>, <dn>. <Mt>
-hr|MMMMEEEE|<Mt> <Et>
+hr|MMMMEEEE|<Et> <Mt>
 hr|MMMMEEEEd|<Et>, <dn>. <Mt>
 hr|y|<yn>.
 hr|yd|<yn>. (dan: <dn>.)
-hr|yE|<yn>. <Et>
+hr|yE|<Et> <yn>.
 hr|yEd|<yn>. <Et>, <dn>.
-hr|yEEEE|<yn>. <Et>
+hr|yEEEE|<Et> <yn>.
 hr|yEEEEd|<yn>. <Et>, <dn>.
 hr|yM|<MN>. <yn>.
 hr|yMd|<dN>. <MN>. <yn>.
-hr|yME|<MN>. <yn>. <Et>
+hr|yME|<Et> <MN>. <yn>.
 hr|yMEd|<Et>, <dN>. <MN>. <yn>.
-hr|yMEEEE|<MN>. <yn>. <Et>
+hr|yMEEEE|<Et> <MN>. <yn>.
 hr|yMEEEEd|<Et>, <dN>. <MN>. <yn>.
 hr|yMM|<MN>. <yn>.
 hr|yMMd|<dn>. <MN>. <yn>.
-hr|yMME|<MN>. <yn>. <Et>
+hr|yMME|<Et> <MN>. <yn>.
 hr|yMMEd|<Et>, <dN>. <MN>. <yn>.
-hr|yMMEEEE|<MN>. <yn>. <Et>
+hr|yMMEEEE|<Et> <MN>. <yn>.
 hr|yMMEEEEd|<Et>, <dN>. <MN>. <yn>.
 hr|yMMM|<Mt> <yn>.
 hr|yMMMd|<dn>. <Mt> <yn>.
-hr|yMMME|<Mt> <yn>. <Et>
+hr|yMMME|<Et> <Mt> <yn>.
 hr|yMMMEd|<Et>, <dn>. <Mt> <yn>.
-hr|yMMMEEEE|<Mt> <yn>. <Et>
+hr|yMMMEEEE|<Et> <Mt> <yn>.
 hr|yMMMEEEEd|<Et>, <dn>. <Mt> <yn>.
 hr|yMMMM|<Mt> <yn>.
 hr|yMMMMd|<dn>. <Mt> <yn>.
-hr|yMMMME|<Mt> <yn>. <Et>
+hr|yMMMME|<Et> <Mt> <yn>.
 hr|yMMMMEd|<Et>, <dn>. <Mt> <yn>.
-hr|yMMMMEEEE|<Mt> <yn>. <Et>
+hr|yMMMMEEEE|<Et> <Mt> <yn>.
 hr|yMMMMEEEEd|<Et>, <dn>. <Mt> <yn>.
 hr|Gy|<yn>. <Gt>
 hr|GyMMMd|<dn>. <Mt> <yn>. <Gt>
@@ -4273,11 +4272,11 @@ hr|hms|<hN>:<mN>:<sN> <at>
 hr|hmsz|<hn>:<mN>:<sN> <at> <zt>
 hr|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 hr|H|<hN>
-hr|Hz|<hN> h <zt>
-hr|Hzzzz|<hN> h <zt>
+hr|Hz|<hN> (<zt>)
+hr|Hzzzz|<hN> (<zt>)
 hr|Hs|<hN> (sekunda: <sn>)
-hr|Hsz|<hN> h <zt> (sekunda: <sn>)
-hr|Hszzzz|<hN> h <zt> (sekunda: <sn>)
+hr|Hsz|<hN> (<zt>) (sekunda: <sn>)
+hr|Hszzzz|<hN> (<zt>) (sekunda: <sn>)
 hr|Hm|<hN>:<mN>
 hr|Hmz|<hN>:<mN> <zt>
 hr|Hmzzzz|<hN>:<mN> <zt>
@@ -4339,57 +4338,57 @@ hu|EEEE|<Et>
 hu|EEEEd|<dn>., <Et>
 hu|M|<Mn>
 hu|Md|<Mn>. <dn>.
-hu|ME|<Mn> <Et>
+hu|ME|<Mn>, <Et>
 hu|MEd|<Mn>. <dn>., <Et>
-hu|MEEEE|<Mn> <Et>
+hu|MEEEE|<Mn>, <Et>
 hu|MEEEEd|<Mn>. <dn>., <Et>
 hu|MM|<MN>
 hu|MMd|<MN>. <dn>.
 hu|MME|<Et> (hónap: <MN>)
 hu|MMEd|<MN>. <dn>., <Et>
-hu|MMEEEE|<MN> <Et>
+hu|MMEEEE|<MN>, <Et>
 hu|MMEEEEd|<MN>. <dn>., <Et>
 hu|MMM|<Mt>
 hu|MMMd|<Mt> <dn>.
-hu|MMME|<Mt> <Et>
+hu|MMME|<Mt>, <Et>
 hu|MMMEd|<Mt> <dn>., <Et>
-hu|MMMEEEE|<Mt> <Et>
+hu|MMMEEEE|<Mt>, <Et>
 hu|MMMEEEEd|<Mt> <dn>., <Et>
 hu|MMMM|<Mt>
 hu|MMMMd|<Mt> <dn>.
 hu|MMMME|<Et> (hónap: <Mt>)
 hu|MMMMEd|<Mt> <dn>., <Et>
-hu|MMMMEEEE|<Mt> <Et>
+hu|MMMMEEEE|<Mt>, <Et>
 hu|MMMMEEEEd|<Mt> <dn>., <Et>
 hu|y|<yn>.
 hu|yd|<yn>. (nap: <dn>)
-hu|yE|<yn>. <Et>
+hu|yE|<yn>., <Et>
 hu|yEd|<yn>. <dn>., <Et>
-hu|yEEEE|<yn>. <Et>
+hu|yEEEE|<yn>., <Et>
 hu|yEEEEd|<yn>. <dn>., <Et>
 hu|yM|<yn>. <Mn>.
 hu|yMd|<yn>. <MN>. <dN>.
-hu|yME|<yn>. <Mn>. <Et>
+hu|yME|<yn>. <Mn>., <Et>
 hu|yMEd|<yn>. <MN>. <dN>., <Et>
-hu|yMEEEE|<yn>. <Mn>. <Et>
+hu|yMEEEE|<yn>. <Mn>., <Et>
 hu|yMEEEEd|<yn>. <MN>. <dN>., <Et>
 hu|yMM|<yn>. <MN>.
 hu|yMMd|<yn>. <MN>. <dn>.
-hu|yMME|<yn>. <MN>. <Et>
+hu|yMME|<yn>. <MN>., <Et>
 hu|yMMEd|<yn>. <MN>. <dN>., <Et>
-hu|yMMEEEE|<yn>. <MN>. <Et>
+hu|yMMEEEE|<yn>. <MN>., <Et>
 hu|yMMEEEEd|<yn>. <MN>. <dN>., <Et>
 hu|yMMM|<yn>. <Mt>
 hu|yMMMd|<yn>. <Mt> <dn>.
-hu|yMMME|<yn>. <Mt> <Et>
+hu|yMMME|<yn>. <Mt>, <Et>
 hu|yMMMEd|<yn>. <Mt> <dn>., <Et>
-hu|yMMMEEEE|<yn>. <Mt> <Et>
+hu|yMMMEEEE|<yn>. <Mt>, <Et>
 hu|yMMMEEEEd|<yn>. <Mt> <dn>., <Et>
 hu|yMMMM|<yn>. <Mt>
 hu|yMMMMd|<yn>. <Mt> <dn>.
-hu|yMMMME|<yn>. <Mt> <Et>
+hu|yMMMME|<yn>. <Mt>, <Et>
 hu|yMMMMEd|<yn>. <Mt> <dn>., <Et>
-hu|yMMMMEEEE|<yn>. <Mt> <Et>
+hu|yMMMMEEEE|<yn>. <Mt>, <Et>
 hu|yMMMMEEEEd|<yn>. <Mt> <dn>., <Et>
 hu|Gy|<Gt> <yn>.
 hu|GyMMMd|<Gt> <yn>. <Mt> <dn>.
@@ -4417,11 +4416,11 @@ hu|hms|<at> <hn>:<mN>:<sN>
 hu|hmsz|<at> <hn>:<mN>:<sN> <zt>
 hu|hmszzzz|<at> <hn>:<mN>:<sN> <zt>
 hu|H|<hn>
-hu|Hz|<hN>h <zt>
-hu|Hzzzz|<hN>h <zt>
+hu|Hz|<hn> <zt>
+hu|Hzzzz|<hn> <zt>
 hu|Hs|<hn> (másodperc: <sn>)
-hu|Hsz|<hN>h <zt> (másodperc: <sn>)
-hu|Hszzzz|<hN>h <zt> (másodperc: <sn>)
+hu|Hsz|<hn> <zt> (másodperc: <sn>)
+hu|Hszzzz|<hn> <zt> (másodperc: <sn>)
 hu|Hm|<hn>:<mN>
 hu|Hmz|<hN>:<mN> <zt>
 hu|Hmzzzz|<hN>:<mN> <zt>
@@ -4483,61 +4482,61 @@ hy|EEEE|<Et>
 hy|EEEEd|<dn>, <Et>
 hy|M|<Mn>
 hy|Md|<dN>.<MN>
-hy|ME|<Mn> <Et>
+hy|ME|<Et>, <Mn>
 hy|MEd|<dN>.<MN>, <Et>
-hy|MEEEE|<Mn> <Et>
+hy|MEEEE|<Et>, <Mn>
 hy|MEEEEd|<dN>.<MN>, <Et>
 hy|MM|<MN>
 hy|MMd|<dN>.<MN>
 hy|MME|<Et> (ամիս: <MN>)
 hy|MMEd|<dN>.<MN>, <Et>
-hy|MMEEEE|<MN> <Et>
+hy|MMEEEE|<Et>, <MN>
 hy|MMEEEEd|<dN>.<MN>, <Et>
 hy|MMM|<Mt>
 hy|MMMd|<dn> <Mt>
-hy|MMME|<Mt> <Et>
+hy|MMME|<Et>, <Mt>
 hy|MMMEd|<Mt> <dn>, <Et>
-hy|MMMEEEE|<Mt> <Et>
+hy|MMMEEEE|<Et>, <Mt>
 hy|MMMEEEEd|<Mt> <dn>, <Et>
 hy|MMMM|<Mt>
 hy|MMMMd|<Mt> <dn>
 hy|MMMME|<Et> (ամիս: <Mt>)
 hy|MMMMEd|<Mt> <dn>, <Et>
-hy|MMMMEEEE|<Mt> <Et>
+hy|MMMMEEEE|<Et>, <Mt>
 hy|MMMMEEEEd|<Mt> <dn>, <Et>
-hy|y|<yn>
-hy|yd|<yn> (օր: <dn>)
-hy|yE|<yn> <Et>
-hy|yEd|<yn> <dn>, <Et>
-hy|yEEEE|<yn> <Et>
-hy|yEEEEd|<yn> <dn>, <Et>
+hy|y|<yn> թ․
+hy|yd|<yn> թ․ (օր: <dn>)
+hy|yE|<Et>, <yn> թ․
+hy|yEd|<yn> թ․ <dn>, <Et>
+hy|yEEEE|<Et>, <yn> թ․
+hy|yEEEEd|<yn> թ․ <dn>, <Et>
 hy|yM|<MN>.<yn>
 hy|yMd|<dN>.<MN>.<yn>
-hy|yME|<MN>.<yn> <Et>
+hy|yME|<Et>, <MN>.<yn>
 hy|yMEd|<dn>.<MN>.<yn>, <Et>
-hy|yMEEEE|<MN>.<yn> <Et>
+hy|yMEEEE|<Et>, <MN>.<yn>
 hy|yMEEEEd|<dn>.<MN>.<yn>, <Et>
 hy|yMM|<MN>.<yn>
 hy|yMMd|<dN>.<MN>.<yn>
-hy|yMME|<MN>.<yn> <Et>
+hy|yMME|<Et>, <MN>.<yn>
 hy|yMMEd|<dn>.<MN>.<yn>, <Et>
-hy|yMMEEEE|<MN>.<yn> <Et>
+hy|yMMEEEE|<Et>, <MN>.<yn>
 hy|yMMEEEEd|<dn>.<MN>.<yn>, <Et>
 hy|yMMM|<yn> թ. <Mt>
-hy|yMMMd|<dn> <Mt>, <yn> թ.
-hy|yMMME|<yn> թ. <Mt> <Et>
+hy|yMMMd|<yn> թ. <Mt> <dn>
+hy|yMMME|<Et>, <yn> թ. <Mt>
 hy|yMMMEd|<yn> թ. <Mt> <dn>, <Et>
-hy|yMMMEEEE|<yn> թ. <Mt> <Et>
+hy|yMMMEEEE|<Et>, <yn> թ. <Mt>
 hy|yMMMEEEEd|<yn> թ. <Mt> <dn>, <Et>
 hy|yMMMM|<yn> թ․ <Mt>
-hy|yMMMMd|<dn> <Mt>, <yn> թ.
-hy|yMMMME|<yn> թ․ <Mt> <Et>
-hy|yMMMMEd|<yn> թ. <Mt> <dn>, <Et>
-hy|yMMMMEEEE|<yn> թ․ <Mt> <Et>
+hy|yMMMMd|<yn> թ․ <Mt> <dn>
+hy|yMMMME|<Et>, <yn> թ․ <Mt>
+hy|yMMMMEd|<yn> թ․ <Mt> <dn>, <Et>
+hy|yMMMMEEEE|<Et>, <yn> թ․ <Mt>
 hy|yMMMMEEEEd|<yn> թ. <Mt> <dn>, <Et>
 hy|Gy|<Gt> <yn> թ.
 hy|GyMMMd|<Gt> <yn> թ․ <Mt> <dn>
-hy|GyMMMMEEEEd|<Gt> <yn> թ. <Mt> <dn>, <Et>
+hy|GyMMMMEEEEd|<Gt> <yn> թ․ <Mt> <dn>, <Et>
 hy|GyMd|<Gt> <dN>.<MN>.<yn>
 hy|s|<sn>
 hy|sz|<sn> <zt>
@@ -4561,23 +4560,23 @@ hy|hms|<hn>:<mN>:<sN> <at>
 hy|hmsz|<hn>:<mN>:<sN> <at> <zt>
 hy|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 hy|H|<hn>
-hy|Hz|ժ․ <hN> <zt>
-hy|Hzzzz|ժ․ <hN> <zt>
+hy|Hz|<hn> <zt>
+hy|Hzzzz|<hn> <zt>
 hy|Hs|<hn> (վայրկյան: <sn>)
-hy|Hsz|ժ․ <hN> <zt> (վայրկյան: <sn>)
-hy|Hszzzz|ժ․ <hN> <zt> (վայրկյան: <sn>)
+hy|Hsz|<hn> <zt> (վայրկյան: <sn>)
+hy|Hszzzz|<hn> <zt> (վայրկյան: <sn>)
 hy|Hm|<hn>:<mN>
 hy|Hmz|<hN>:<mN> <zt>
 hy|Hmzzzz|<hN>:<mN> <zt>
 hy|Hms|<hn>:<mN>:<sN>
 hy|Hmsz|<hn>:<mN>:<sN> <zt>
 hy|Hmszzzz|<hn>:<mN>:<sN> <zt>
-hy|yMMMdh|<dn> <Mt>, <yn> թ., <hn> <at>
-hy|yMMMdhm|<dn> <Mt>, <yn> թ., <hn>:<mN> <at>
-hy|yMMMdHm|<dn> <Mt>, <yn> թ., <hn>:<mN>
-hy|yMMMdhmz|<dn> <Mt>, <yn> թ., <hn>:<mN> <at> <zt>
-hy|yMMMdHms|<dn> <Mt>, <yn> թ., <hn>:<mN>:<sN>
-hy|yMMMdHmzzzz|<dn> <Mt>, <yn> թ., <hN>:<mN> <zt>
+hy|yMMMdh|<yn> թ. <Mt> <dn>, <hn> <at>
+hy|yMMMdhm|<yn> թ. <Mt> <dn>, <hn>:<mN> <at>
+hy|yMMMdHm|<yn> թ. <Mt> <dn>, <hn>:<mN>
+hy|yMMMdhmz|<yn> թ. <Mt> <dn>, <hn>:<mN> <at> <zt>
+hy|yMMMdHms|<yn> թ. <Mt> <dn>, <hn>:<mN>:<sN>
+hy|yMMMdHmzzzz|<yn> թ. <Mt> <dn>, <hN>:<mN> <zt>
 hy|MMMEdh|<Mt> <dn>, <Et>, <hn> <at>
 hy|MMMEdhm|<Mt> <dn>, <Et>, <hn>:<mN> <at>
 hy|MMMEdHm|<Mt> <dn>, <Et>, <hn>:<mN>
@@ -4627,57 +4626,57 @@ id|EEEE|<Et>
 id|EEEEd|<Et>, <dn>
 id|M|<Mn>
 id|Md|<dn>/<Mn>
-id|ME|<Mn> <Et>
+id|ME|<Et> <Mn>
 id|MEd|<Et>, <dn>/<Mn>
-id|MEEEE|<Mn> <Et>
+id|MEEEE|<Et> <Mn>
 id|MEEEEd|<Et>, <dn>/<Mn>
 id|MM|<MN>
 id|MMd|<dn>/<MN>
 id|MME|<Et> (bulan: <MN>)
 id|MMEd|<Et>, <dn>/<MN>
-id|MMEEEE|<MN> <Et>
+id|MMEEEE|<Et> <MN>
 id|MMEEEEd|<Et>, <dn>/<MN>
 id|MMM|<Mt>
 id|MMMd|<dn> <Mt>
-id|MMME|<Mt> <Et>
+id|MMME|<Et> <Mt>
 id|MMMEd|<Et>, <dn> <Mt>
-id|MMMEEEE|<Mt> <Et>
+id|MMMEEEE|<Et> <Mt>
 id|MMMEEEEd|<Et>, <dn> <Mt>
 id|MMMM|<Mt>
 id|MMMMd|<dn> <Mt>
 id|MMMME|<Et> (bulan: <Mt>)
 id|MMMMEd|<Et>, <dn> <Mt>
-id|MMMMEEEE|<Mt> <Et>
+id|MMMMEEEE|<Et> <Mt>
 id|MMMMEEEEd|<Et>, <dn> <Mt>
 id|y|<yn>
 id|yd|<yn> (hari: <dn>)
-id|yE|<yn> <Et>
+id|yE|<Et> <yn>
 id|yEd|<yn> <Et>, <dn>
-id|yEEEE|<yn> <Et>
+id|yEEEE|<Et> <yn>
 id|yEEEEd|<yn> <Et>, <dn>
 id|yM|<Mn>/<yn>
 id|yMd|<dn>/<Mn>/<yn>
-id|yME|<Mn>/<yn> <Et>
+id|yME|<Et> <Mn>/<yn>
 id|yMEd|<Et>, <dn>/<Mn>/<yn>
-id|yMEEEE|<Mn>/<yn> <Et>
+id|yMEEEE|<Et> <Mn>/<yn>
 id|yMEEEEd|<Et>, <dn>/<Mn>/<yn>
 id|yMM|<MN>/<yn>
 id|yMMd|<dn>/<MN>/<yn>
-id|yMME|<MN>/<yn> <Et>
+id|yMME|<Et> <MN>/<yn>
 id|yMMEd|<Et>, <dn>/<MN>/<yn>
-id|yMMEEEE|<MN>/<yn> <Et>
+id|yMMEEEE|<Et> <MN>/<yn>
 id|yMMEEEEd|<Et>, <dn>/<MN>/<yn>
 id|yMMM|<Mt> <yn>
 id|yMMMd|<dn> <Mt> <yn>
-id|yMMME|<Mt> <yn> <Et>
+id|yMMME|<Et> <Mt> <yn>
 id|yMMMEd|<Et>, <dn> <Mt> <yn>
-id|yMMMEEEE|<Mt> <yn> <Et>
+id|yMMMEEEE|<Et> <Mt> <yn>
 id|yMMMEEEEd|<Et>, <dn> <Mt> <yn>
 id|yMMMM|<Mt> <yn>
 id|yMMMMd|<dn> <Mt> <yn>
-id|yMMMME|<Mt> <yn> <Et>
+id|yMMMME|<Et> <Mt> <yn>
 id|yMMMMEd|<Et>, <dn> <Mt> <yn>
-id|yMMMMEEEE|<Mt> <yn> <Et>
+id|yMMMMEEEE|<Et> <Mt> <yn>
 id|yMMMMEEEEd|<Et>, <dn> <Mt> <yn>
 id|Gy|<yn> <Gt>
 id|GyMMMd|<dn> <Mt> <yn> <Gt>
@@ -4705,11 +4704,11 @@ id|hms|<hn>.<mN>.<sN> <at>
 id|hmsz|<hn>.<mN>.<sN>. <at> <zt>
 id|hmszzzz|<hn>.<mN>.<sN>. <at> <zt>
 id|H|<hN>
-id|Hz|<hN>h <zt>
-id|Hzzzz|<hN>h <zt>
+id|Hz|<hN> <zt>
+id|Hzzzz|<hN> <zt>
 id|Hs|<hN> (detik: <sn>)
-id|Hsz|<hN>h <zt> (detik: <sn>)
-id|Hszzzz|<hN>h <zt> (detik: <sn>)
+id|Hsz|<hN> <zt> (detik: <sn>)
+id|Hszzzz|<hN> <zt> (detik: <sn>)
 id|Hm|<hN>.<mN>
 id|Hmz|<hN>.<mN> <zt>
 id|Hmzzzz|<hN>.<mN> <zt>
@@ -4771,62 +4770,62 @@ is|EEEE|<Et>
 is|EEEEd|<Et> <dn>.
 is|M|<Mn>
 is|Md|<dn>.<Mn>.
-is|ME|<Mn> <Et>
+is|ME|<Et> <Mn>
 is|MEd|<Et>, <dn>.<Mn>.
-is|MEEEE|<Mn> <Et>
+is|MEEEE|<Et> <Mn>
 is|MEEEEd|<Et>, <dn>.<Mn>.
 is|MM|<MN>
 is|MMd|<dn>.<MN>.
 is|MME|<Et> (mánuður: <MN>)
 is|MMEd|<Et>, <dn>.<MN>.
-is|MMEEEE|<MN> <Et>
+is|MMEEEE|<Et> <MN>
 is|MMEEEEd|<Et>, <dn>.<MN>.
 is|MMM|<Mt>
 is|MMMd|<dn>. <Mt>
-is|MMME|<Mt> <Et>
+is|MMME|<Et> <Mt>
 is|MMMEd|<Et>, <dn>. <Mt>
-is|MMMEEEE|<Mt> <Et>
+is|MMMEEEE|<Et> <Mt>
 is|MMMEEEEd|<Et>, <dn>. <Mt>
 is|MMMM|<Mt>
 is|MMMMd|<dn>. <Mt>
 is|MMMME|<Et> (mánuður: <Mt>)
 is|MMMMEd|<Et>, <dn>. <Mt>
-is|MMMMEEEE|<Mt> <Et>
+is|MMMMEEEE|<Et> <Mt>
 is|MMMMEEEEd|<Et>, <dn>. <Mt>
 is|y|<yn>
 is|yd|<yn> (dagur: <dn>)
-is|yE|<yn> <Et>
+is|yE|<Et> <yn>
 is|yEd|<yn> <Et> <dn>.
-is|yEEEE|<yn> <Et>
+is|yEEEE|<Et> <yn>
 is|yEEEEd|<yn> <Et> <dn>.
-is|yM|<Mn>. <yn>
+is|yM|<Mn>.<yn>
 is|yMd|<dn>.<Mn>.<yn>
-is|yME|<Mn>. <yn> <Et>
+is|yME|<Et> <Mn>.<yn>
 is|yMEd|<Et>, <dn>.<Mn>.<yn>
-is|yMEEEE|<Mn>. <yn> <Et>
+is|yMEEEE|<Et> <Mn>.<yn>
 is|yMEEEEd|<Et>, <dn>.<Mn>.<yn>
-is|yMM|<MN>. <yn>
+is|yMM|<MN>.<yn>
 is|yMMd|<dn>.<MN>.<yn>
-is|yMME|<MN>. <yn> <Et>
+is|yMME|<Et> <MN>.<yn>
 is|yMMEd|<Et>, <dn>.<MN>.<yn>
-is|yMMEEEE|<MN>. <yn> <Et>
+is|yMMEEEE|<Et> <MN>.<yn>
 is|yMMEEEEd|<Et>, <dn>.<MN>.<yn>
 is|yMMM|<Mt> <yn>
 is|yMMMd|<dn>. <Mt> <yn>
-is|yMMME|<Mt> <yn> <Et>
+is|yMMME|<Et> <Mt> <yn>
 is|yMMMEd|<Et>, <dn>. <Mt> <yn>
-is|yMMMEEEE|<Mt> <yn> <Et>
+is|yMMMEEEE|<Et> <Mt> <yn>
 is|yMMMEEEEd|<Et>, <dn>. <Mt> <yn>
 is|yMMMM|<Mt> <yn>
 is|yMMMMd|<dn>. <Mt> <yn>
-is|yMMMME|<Mt> <yn> <Et>
+is|yMMMME|<Et> <Mt> <yn>
 is|yMMMMEd|<Et>, <dn>. <Mt> <yn>
-is|yMMMMEEEE|<Mt> <yn> <Et>
+is|yMMMMEEEE|<Et> <Mt> <yn>
 is|yMMMMEEEEd|<Et>, <dn>. <Mt> <yn>
 is|Gy|<yn> <Gt>
 is|GyMMMd|<dn>. <Mt> <yn> <Gt>
 is|GyMMMMEEEEd|<Et>, <dn>. <Mt> <yn> <Gt>
-is|GyMd|<dn>/<Mn>/<yn> <Gt>
+is|GyMd|<dn>.<Mn>.<yn> <Gt>
 is|s|<sn>
 is|sz|<sn> <zt>
 is|szzzz|<sn> <zt>
@@ -4849,11 +4848,11 @@ is|hms|<hn>:<mN>:<sN> <at>
 is|hmsz|<hn>:<mN>:<sN> <at> <zt>
 is|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 is|H|<hN>
-is|Hz|<hN>klst. <zt>
-is|Hzzzz|<hN>klst. <zt>
+is|Hz|<zt> <hN>
+is|Hzzzz|<zt> <hN>
 is|Hs|<hN> (sekúnda: <sn>)
-is|Hsz|<hN>klst. <zt> (sekúnda: <sn>)
-is|Hszzzz|<hN>klst. <zt> (sekúnda: <sn>)
+is|Hsz|<zt> <hN> (sekúnda: <sn>)
+is|Hszzzz|<zt> <hN> (sekúnda: <sn>)
 is|Hm|<hN>:<mN>
 is|Hmz|<zt> – <hN>:<mN>
 is|Hmzzzz|<zt> – <hN>:<mN>
@@ -4915,57 +4914,57 @@ it|EEEE|<Et>
 it|EEEEd|<Et> <dn>
 it|M|<Mn>
 it|Md|<dN>/<MN>
-it|ME|<Mn> <Et>
+it|ME|<Et> <Mn>
 it|MEd|<Et> <dN>/<MN>
-it|MEEEE|<Mn> <Et>
+it|MEEEE|<Et> <Mn>
 it|MEEEEd|<Et> <dN>/<MN>
 it|MM|<MN>
 it|MMd|<dN>/<MN>
 it|MME|<Et> (mese: <MN>)
 it|MMEd|<Et> <dN>/<MN>
-it|MMEEEE|<MN> <Et>
+it|MMEEEE|<Et> <MN>
 it|MMEEEEd|<Et> <dN>/<MN>
 it|MMM|<Mt>
 it|MMMd|<dn> <Mt>
-it|MMME|<Mt> <Et>
+it|MMME|<Et> <Mt>
 it|MMMEd|<Et> <dn> <Mt>
-it|MMMEEEE|<Mt> <Et>
+it|MMMEEEE|<Et> <Mt>
 it|MMMEEEEd|<Et> <dn> <Mt>
 it|MMMM|<Mt>
 it|MMMMd|<dn> <Mt>
 it|MMMME|<Et> (mese: <Mt>)
 it|MMMMEd|<Et> <dn> <Mt>
-it|MMMMEEEE|<Mt> <Et>
+it|MMMMEEEE|<Et> <Mt>
 it|MMMMEEEEd|<Et> <dn> <Mt>
 it|y|<yn>
 it|yd|<yn> (giorno: <dn>)
-it|yE|<yn> <Et>
+it|yE|<Et> <yn>
 it|yEd|<yn> <Et> <dn>
-it|yEEEE|<yn> <Et>
+it|yEEEE|<Et> <yn>
 it|yEEEEd|<yn> <Et> <dn>
 it|yM|<MN>/<yn>
 it|yMd|<dN>/<MN>/<yn>
-it|yME|<MN>/<yn> <Et>
+it|yME|<Et> <MN>/<yn>
 it|yMEd|<Et> <dN>/<MN>/<yn>
-it|yMEEEE|<MN>/<yn> <Et>
+it|yMEEEE|<Et> <MN>/<yn>
 it|yMEEEEd|<Et> <dN>/<MN>/<yn>
 it|yMM|<MN>/<yn>
 it|yMMd|<dN>/<MN>/<yn>
-it|yMME|<MN>/<yn> <Et>
+it|yMME|<Et> <MN>/<yn>
 it|yMMEd|<Et> <dN>/<MN>/<yn>
-it|yMMEEEE|<MN>/<yn> <Et>
+it|yMMEEEE|<Et> <MN>/<yn>
 it|yMMEEEEd|<Et> <dN>/<MN>/<yn>
 it|yMMM|<Mt> <yn>
 it|yMMMd|<dn> <Mt> <yn>
-it|yMMME|<Mt> <yn> <Et>
+it|yMMME|<Et> <Mt> <yn>
 it|yMMMEd|<Et> <dn> <Mt> <yn>
-it|yMMMEEEE|<Mt> <yn> <Et>
+it|yMMMEEEE|<Et> <Mt> <yn>
 it|yMMMEEEEd|<Et> <dn> <Mt> <yn>
 it|yMMMM|<Mt> <yn>
 it|yMMMMd|<dn> <Mt> <yn>
-it|yMMMME|<Mt> <yn> <Et>
+it|yMMMME|<Et> <Mt> <yn>
 it|yMMMMEd|<Et> <dn> <Mt> <yn>
-it|yMMMMEEEE|<Mt> <yn> <Et>
+it|yMMMMEEEE|<Et> <Mt> <yn>
 it|yMMMMEEEEd|<Et> <dn> <Mt> <yn>
 it|Gy|<yn> <Gt>
 it|GyMMMd|<dn> <Mt> <yn> <Gt>
@@ -4992,12 +4991,12 @@ it|hmzzzz|<hn>:<mN> <at> <zt>
 it|hms|<hn>:<mN>:<sN> <at>
 it|hmsz|<hn>:<mN>:<sN> <at> <zt>
 it|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
-it|H|<hn>
-it|Hz|h<hN> <zt>
-it|Hzzzz|h<hN> <zt>
-it|Hs|<hn> (secondo: <sn>)
-it|Hsz|h<hN> <zt> (secondo: <sn>)
-it|Hszzzz|h<hN> <zt> (secondo: <sn>)
+it|H|<hN>
+it|Hz|<hN> <zt>
+it|Hzzzz|<hN> <zt>
+it|Hs|<hN> (secondo: <sn>)
+it|Hsz|<hN> <zt> (secondo: <sn>)
+it|Hszzzz|<hN> <zt> (secondo: <sn>)
 it|Hm|<hN>:<mN>
 it|Hmz|<hN>:<mN> <zt>
 it|Hmzzzz|<hN>:<mN> <zt>
@@ -5059,57 +5058,57 @@ ja|EEEE|<Et>
 ja|EEEEd|<dn>日<Et>
 ja|M|<Mn>月
 ja|Md|<Mn>/<dn>
-ja|ME|<Mn>月 <Et>
+ja|ME|<Mn>月(<Et>)
 ja|MEd|<Mn>/<dn>(<Et>)
-ja|MEEEE|<Mn>月 <Et>
+ja|MEEEE|<Mn>月(<Et>)
 ja|MEEEEd|<Mn>/<dn><Et>
 ja|MM|<MN>月
 ja|MMd|<MN>/<dn>
 ja|MME|<Et> (月: <MN>月)
 ja|MMEd|<MN>/<dn>(<Et>)
-ja|MMEEEE|<MN>月 <Et>
+ja|MMEEEE|<MN>月(<Et>)
 ja|MMEEEEd|<MN>/<dn><Et>
 ja|MMM|<Mn>月
 ja|MMMd|<Mn>月<dn>日
-ja|MMME|<Mn>月 <Et>
+ja|MMME|<Mn>月(<Et>)
 ja|MMMEd|<Mn>月<dn>日(<Et>)
-ja|MMMEEEE|<Mn>月 <Et>
+ja|MMMEEEE|<Mn>月(<Et>)
 ja|MMMEEEEd|<Mn>月<dn>日<Et>
 ja|MMMM|<Mn>月
 ja|MMMMd|<Mn>月<dn>日
 ja|MMMME|<Et> (月: <Mn>月)
 ja|MMMMEd|<Mn>月<dn>日(<Et>)
-ja|MMMMEEEE|<Mn>月 <Et>
+ja|MMMMEEEE|<Mn>月(<Et>)
 ja|MMMMEEEEd|<Mn>月<dn>日<Et>
 ja|y|<yn>年
 ja|yd|<yn>年 (日: <dn>日)
-ja|yE|<yn>年 <Et>
+ja|yE|<yn>年(<Et>)
 ja|yEd|<yn>年 <dn>日(<Et>)
-ja|yEEEE|<yn>年 <Et>
+ja|yEEEE|<yn>年(<Et>)
 ja|yEEEEd|<yn>年 <dn>日<Et>
 ja|yM|<yn>/<Mn>
 ja|yMd|<yn>/<Mn>/<dn>
-ja|yME|<yn>/<Mn> <Et>
+ja|yME|<yn>/<Mn>(<Et>)
 ja|yMEd|<yn>/<Mn>/<dn>(<Et>)
-ja|yMEEEE|<yn>/<Mn> <Et>
+ja|yMEEEE|<yn>/<Mn>(<Et>)
 ja|yMEEEEd|<yn>/<Mn>/<dn><Et>
 ja|yMM|<yn>/<MN>
 ja|yMMd|<yn>/<MN>/<dn>
-ja|yMME|<yn>/<MN> <Et>
+ja|yMME|<yn>/<MN>(<Et>)
 ja|yMMEd|<yn>/<MN>/<dn>(<Et>)
-ja|yMMEEEE|<yn>/<MN> <Et>
+ja|yMMEEEE|<yn>/<MN>(<Et>)
 ja|yMMEEEEd|<yn>/<MN>/<dn><Et>
 ja|yMMM|<yn>年<Mn>月
 ja|yMMMd|<yn>年<Mn>月<dn>日
-ja|yMMME|<yn>年<Mn>月 <Et>
+ja|yMMME|<yn>年<Mn>月(<Et>)
 ja|yMMMEd|<yn>年<Mn>月<dn>日(<Et>)
-ja|yMMMEEEE|<yn>年<Mn>月 <Et>
+ja|yMMMEEEE|<yn>年<Mn>月(<Et>)
 ja|yMMMEEEEd|<yn>年<Mn>月<dn>日<Et>
 ja|yMMMM|<yn>年<Mn>月
 ja|yMMMMd|<yn>年<Mn>月<dn>日
-ja|yMMMME|<yn>年<Mn>月 <Et>
+ja|yMMMME|<yn>年<Mn>月(<Et>)
 ja|yMMMMEd|<yn>年<Mn>月<dn>日(<Et>)
-ja|yMMMMEEEE|<yn>年<Mn>月 <Et>
+ja|yMMMMEEEE|<yn>年<Mn>月(<Et>)
 ja|yMMMMEEEEd|<yn>年<Mn>月<dn>日<Et>
 ja|Gy|<Gt><yn>年
 ja|GyMMMd|<Gt><yn>年<Mn>月<dn>日
@@ -5203,61 +5202,61 @@ ka|EEEE|<Et>
 ka|EEEEd|<dn> <Et>
 ka|M|<Mn>
 ka|Md|<dn>.<Mn>
-ka|ME|<Mn> <Et>
+ka|ME|<Et> <Mn>
 ka|MEd|<Et>, <dn>.<Mn>
-ka|MEEEE|<Mn> <Et>
+ka|MEEEE|<Et> <Mn>
 ka|MEEEEd|<Et>, <dn>.<Mn>
 ka|MM|<MN>
 ka|MMd|<dn>.<MN>
 ka|MME|<Et> (თვე: <MN>)
 ka|MMEd|<Et>, <dn>.<MN>
-ka|MMEEEE|<MN> <Et>
+ka|MMEEEE|<Et> <MN>
 ka|MMEEEEd|<Et>, <dn>.<MN>
 ka|MMM|<Mt>
 ka|MMMd|<dn> <Mt>
-ka|MMME|<Mt> <Et>
+ka|MMME|<Et> <Mt>
 ka|MMMEd|<Et>, <dn> <Mt>
-ka|MMMEEEE|<Mt> <Et>
+ka|MMMEEEE|<Et> <Mt>
 ka|MMMEEEEd|<Et>, <dn> <Mt>
 ka|MMMM|<Mt>
 ka|MMMMd|<dn> <Mt>
 ka|MMMME|<Et> (თვე: <Mt>)
 ka|MMMMEd|<Et>, <dn> <Mt>
-ka|MMMMEEEE|<Mt> <Et>
+ka|MMMMEEEE|<Et> <Mt>
 ka|MMMMEEEEd|<Et>, <dn> <Mt>
 ka|y|<yn>
 ka|yd|<yn> (დღე: <dn>)
-ka|yE|<yn> <Et>
+ka|yE|<Et> <yn>
 ka|yEd|<yn> <dn> <Et>
-ka|yEEEE|<yn> <Et>
+ka|yEEEE|<Et> <yn>
 ka|yEEEEd|<yn> <dn> <Et>
 ka|yM|<Mn>.<yn>
 ka|yMd|<dn>.<Mn>.<yn>
-ka|yME|<Mn>.<yn> <Et>
+ka|yME|<Et> <Mn>.<yn>
 ka|yMEd|<Et>, <dn>.<Mn>.<yn>
-ka|yMEEEE|<Mn>.<yn> <Et>
+ka|yMEEEE|<Et> <Mn>.<yn>
 ka|yMEEEEd|<Et>, <dn>.<Mn>.<yn>
 ka|yMM|<MN>.<yn>
 ka|yMMd|<dn>.<MN>.<yn>
-ka|yMME|<MN>.<yn> <Et>
+ka|yMME|<Et> <MN>.<yn>
 ka|yMMEd|<Et>, <dn>.<MN>.<yn>
-ka|yMMEEEE|<MN>.<yn> <Et>
+ka|yMMEEEE|<Et> <MN>.<yn>
 ka|yMMEEEEd|<Et>, <dn>.<MN>.<yn>
 ka|yMMM|<Mt>. <yn>
 ka|yMMMd|<dn> <Mt>. <yn>
-ka|yMMME|<Mt>. <yn> <Et>
+ka|yMMME|<Et> <Mt>. <yn>
 ka|yMMMEd|<Et>, <dn> <Mt>. <yn>
-ka|yMMMEEEE|<Mt>. <yn> <Et>
+ka|yMMMEEEE|<Et> <Mt>. <yn>
 ka|yMMMEEEEd|<Et>, <dn> <Mt>. <yn>
 ka|yMMMM|<Mt>, <yn>
 ka|yMMMMd|<dn> <Mt>, <yn>
-ka|yMMMME|<Mt>, <yn> <Et>
-ka|yMMMMEd|<Et>, <dn> <Mt>. <yn>
-ka|yMMMMEEEE|<Mt>, <yn> <Et>
+ka|yMMMME|<Et> <Mt>, <yn>
+ka|yMMMMEd|<Et>, <Mt> <dn>, <yn>
+ka|yMMMMEEEE|<Et> <Mt>, <yn>
 ka|yMMMMEEEEd|<Et>, <dn> <Mt>, <yn>
 ka|Gy|<yn> <Gt>
-ka|GyMMMd|<dn> <Mt>. <yn> <Gt>
-ka|GyMMMMEEEEd|<Et>, <dn> <Mt>. <yn> <Gt>
+ka|GyMMMd|<Gt> <dn> <Mt>. <yn>
+ka|GyMMMMEEEEd|<Gt> <Et>, <dn> <Mt>, <yn>
 ka|GyMd|<dn>.<Mn>.<yn> <Gt>
 ka|s|<sn>
 ka|sz|<sn> <zt>
@@ -5281,11 +5280,11 @@ ka|hms|<hn>:<mN>:<sN> <at>
 ka|hmsz|<hn>:<mN>:<sN> <at> <zt>
 ka|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 ka|H|<hN>
-ka|Hz|<hN>h <zt>
-ka|Hzzzz|<hN>h <zt>
+ka|Hz|<hN> <zt>
+ka|Hzzzz|<hN> <zt>
 ka|Hs|<hN> (წამი: <sn>)
-ka|Hsz|<hN>h <zt> (წამი: <sn>)
-ka|Hszzzz|<hN>h <zt> (წამი: <sn>)
+ka|Hsz|<hN> <zt> (წამი: <sn>)
+ka|Hszzzz|<hN> <zt> (წამი: <sn>)
 ka|Hm|<hN>:<mN>
 ka|Hmz|<hN>:<mN> <zt>
 ka|Hmzzzz|<hN>:<mN> <zt>
@@ -5347,57 +5346,57 @@ kk|EEEE|<Et>
 kk|EEEEd|<dn>, <Et>
 kk|M|<Mn>
 kk|Md|<dN>.<MN>
-kk|ME|<Mn> <Et>
+kk|ME|<Et> <Mn>
 kk|MEd|<dN>.<MN>, <Et>
-kk|MEEEE|<Mn> <Et>
+kk|MEEEE|<Et> <Mn>
 kk|MEEEEd|<dN>.<MN>, <Et>
 kk|MM|<MN>
 kk|MMd|<dN>.<MN>
 kk|MME|<Et> (ай: <MN>)
 kk|MMEd|<dN>.<MN>, <Et>
-kk|MMEEEE|<MN> <Et>
+kk|MMEEEE|<Et> <MN>
 kk|MMEEEEd|<dN>.<MN>, <Et>
 kk|MMM|<Mt>
 kk|MMMd|<dn> <Mt>
-kk|MMME|<Mt> <Et>
+kk|MMME|<Et> <Mt>
 kk|MMMEd|<dn> <Mt>, <Et>
-kk|MMMEEEE|<Mt> <Et>
+kk|MMMEEEE|<Et> <Mt>
 kk|MMMEEEEd|<dn> <Mt>, <Et>
 kk|MMMM|<Mt>
 kk|MMMMd|<dn> <Mt>
 kk|MMMME|<Et> (ай: <Mt>)
 kk|MMMMEd|<dn> <Mt>, <Et>
-kk|MMMMEEEE|<Mt> <Et>
+kk|MMMMEEEE|<Et> <Mt>
 kk|MMMMEEEEd|<dn> <Mt>, <Et>
 kk|y|<yn>
 kk|yd|<yn> (күн: <dn>)
-kk|yE|<yn> <Et>
+kk|yE|<Et> <yn>
 kk|yEd|<yn> <dn>, <Et>
-kk|yEEEE|<yn> <Et>
+kk|yEEEE|<Et> <yn>
 kk|yEEEEd|<yn> <dn>, <Et>
 kk|yM|<MN>.<yn>
 kk|yMd|<dN>.<MN>.<yn>
-kk|yME|<MN>.<yn> <Et>
+kk|yME|<Et> <MN>.<yn>
 kk|yMEd|<dN>.<MN>.<yn>, <Et>
-kk|yMEEEE|<MN>.<yn> <Et>
+kk|yMEEEE|<Et> <MN>.<yn>
 kk|yMEEEEd|<dN>.<MN>.<yn>, <Et>
 kk|yMM|<MN>.<yn>
 kk|yMMd|<dN>.<MN>.<yn>
-kk|yMME|<MN>.<yn> <Et>
+kk|yMME|<Et> <MN>.<yn>
 kk|yMMEd|<dN>.<MN>.<yn>, <Et>
-kk|yMMEEEE|<MN>.<yn> <Et>
+kk|yMMEEEE|<Et> <MN>.<yn>
 kk|yMMEEEEd|<dN>.<MN>.<yn>, <Et>
 kk|yMMM|<yn> ж. <Mt>
 kk|yMMMd|<yn> ж. <dn> <Mt>
-kk|yMMME|<yn> ж. <Mt> <Et>
+kk|yMMME|<Et> <yn> ж. <Mt>
 kk|yMMMEd|<yn> ж. <dn> <Mt>, <Et>
-kk|yMMMEEEE|<yn> ж. <Mt> <Et>
+kk|yMMMEEEE|<Et> <yn> ж. <Mt>
 kk|yMMMEEEEd|<yn> ж. <dn> <Mt>, <Et>
 kk|yMMMM|<yn> ж. <Mt>
 kk|yMMMMd|<yn> ж. <dn> <Mt>
-kk|yMMMME|<yn> ж. <Mt> <Et>
+kk|yMMMME|<Et> <yn> ж. <Mt>
 kk|yMMMMEd|<yn> ж. <dn> <Mt>, <Et>
-kk|yMMMMEEEE|<yn> ж. <Mt> <Et>
+kk|yMMMMEEEE|<Et> <yn> ж. <Mt>
 kk|yMMMMEEEEd|<yn> ж. <dn> <Mt>, <Et>
 kk|Gy|<Gt> <yn> ж.
 kk|GyMMMd|<Gt> <yn> ж. <dn> <Mt>
@@ -5425,11 +5424,11 @@ kk|hms|<hn>:<mN>:<sN> <at>
 kk|hmsz|<hn>:<mN>:<sN> <at> <zt>
 kk|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 kk|H|<hN>
-kk|Hz|<hN>h <zt>
-kk|Hzzzz|<hN>h <zt>
+kk|Hz|<hN> <zt>
+kk|Hzzzz|<hN> <zt>
 kk|Hs|<hN> (секунд: <sn>)
-kk|Hsz|<hN>h <zt> (секунд: <sn>)
-kk|Hszzzz|<hN>h <zt> (секунд: <sn>)
+kk|Hsz|<hN> <zt> (секунд: <sn>)
+kk|Hszzzz|<hN> <zt> (секунд: <sn>)
 kk|Hm|<hN>:<mN>
 kk|Hmz|<hN>:<mN> <zt>
 kk|Hmzzzz|<hN>:<mN> <zt>
@@ -5491,57 +5490,57 @@ ko|EEEE|<Et>
 ko|EEEEd|<dn>일 <Et>
 ko|M|<Mn>월
 ko|Md|<Mn>. <dn>.
-ko|ME|<Mn>월 <Et>
+ko|ME|<Mn>월 (<Et>)
 ko|MEd|<Mn>. <dn>. (<Et>)
-ko|MEEEE|<Mn>월 <Et>
+ko|MEEEE|<Mn>월 (<Et>)
 ko|MEEEEd|<Mn>. <dn>. <Et>
 ko|MM|<MN>월
 ko|MMd|<MN>. <dn>.
 ko|MME|<Et> (월: <MN>월)
 ko|MMEd|<MN>. <dn>. (<Et>)
-ko|MMEEEE|<MN>월 <Et>
+ko|MMEEEE|<MN>월 (<Et>)
 ko|MMEEEEd|<MN>. <dn>. <Et>
 ko|MMM|<Mt>
 ko|MMMd|<Mt> <dn>일
-ko|MMME|<Mt> <Et>
+ko|MMME|<Mt> (<Et>)
 ko|MMMEd|<Mt> <dn>일 (<Et>)
-ko|MMMEEEE|<Mt> <Et>
+ko|MMMEEEE|<Mt> (<Et>)
 ko|MMMEEEEd|<Mt> <dn>일 <Et>
 ko|MMMM|<Mt>
 ko|MMMMd|<Mt> <dn>일
 ko|MMMME|<Et> (월: <Mt>)
 ko|MMMMEd|<Mt> <dn>일 (<Et>)
-ko|MMMMEEEE|<Mt> <Et>
+ko|MMMMEEEE|<Mt> (<Et>)
 ko|MMMMEEEEd|<Mt> <dn>일 <Et>
 ko|y|<yn>년
 ko|yd|<yn>년 (일: <dn>일)
-ko|yE|<yn>년 <Et>
+ko|yE|<yn>년 (<Et>)
 ko|yEd|<yn>년 <dn>일 (<Et>)
-ko|yEEEE|<yn>년 <Et>
+ko|yEEEE|<yn>년 (<Et>)
 ko|yEEEEd|<yn>년 <dn>일 <Et>
-ko|yM|<yn>. <Mn>.
-ko|yMd|<yn>. <Mn>. <dn>.
-ko|yME|<yn>. <Mn>. <Et>
-ko|yMEd|<yn>. <Mn>. <dn>. (<Et>)
-ko|yMEEEE|<yn>. <Mn>. <Et>
-ko|yMEEEEd|<yn>. <Mn>. <dn>. <Et>
-ko|yMM|<yn>. <Mn>.
-ko|yMMd|<yn>. <MN>. <dn>.
-ko|yMME|<yn>. <Mn>. <Et>
-ko|yMMEd|<yn>. <MN>. <dn>. (<Et>)
-ko|yMMEEEE|<yn>. <Mn>. <Et>
-ko|yMMEEEEd|<yn>. <MN>. <dn>. <Et>
+ko|yM|<yn>/<Mn>
+ko|yMd|<yn>/<Mn>/<dn>
+ko|yME|<yn>/<Mn> (<Et>)
+ko|yMEd|<yn>/<Mn>/<dn> <Et>
+ko|yMEEEE|<yn>/<Mn> (<Et>)
+ko|yMEEEEd|<yn>/<Mn>/<dn> <Et>
+ko|yMM|<yn>/<Mn>
+ko|yMMd|<yn>/<MN>/<dn>
+ko|yMME|<yn>/<Mn> (<Et>)
+ko|yMMEd|<yn>/<MN>/<dn> <Et>
+ko|yMMEEEE|<yn>/<Mn> (<Et>)
+ko|yMMEEEEd|<yn>/<MN>/<dn> <Et>
 ko|yMMM|<yn>년 <Mt>
 ko|yMMMd|<yn>년 <Mt> <dn>일
-ko|yMMME|<yn>년 <Mt> <Et>
+ko|yMMME|<yn>년 <Mt> (<Et>)
 ko|yMMMEd|<yn>년 <Mt> <dn>일 (<Et>)
-ko|yMMMEEEE|<yn>년 <Mt> <Et>
+ko|yMMMEEEE|<yn>년 <Mt> (<Et>)
 ko|yMMMEEEEd|<yn>년 <Mt> <dn>일 <Et>
 ko|yMMMM|<yn>년 <Mt>
 ko|yMMMMd|<yn>년 <Mt> <dn>일
-ko|yMMMME|<yn>년 <Mt> <Et>
-ko|yMMMMEd|<yn>년 <Mt> <dn>일 <Et>
-ko|yMMMMEEEE|<yn>년 <Mt> <Et>
+ko|yMMMME|<yn>년 <Mt> (<Et>)
+ko|yMMMMEd|<yn>년 <Mt> <dn>일 (<Et>)
+ko|yMMMMEEEE|<yn>년 <Mt> (<Et>)
 ko|yMMMMEEEEd|<yn>년 <Mt> <dn>일 <Et>
 ko|Gy|<Gt> <yn>년
 ko|GyMMMd|<Gt> <yn>년 <Mt> <dn>일
@@ -5577,28 +5576,28 @@ ko|Hszzzz|<hn>시 <zt> (초: <sn>)
 ko|Hm|<hN>:<mN>
 ko|Hmz|<hN>:<mN> <zt>
 ko|Hmzzzz|<hN>:<mN> <zt>
-ko|Hms|<hn>시 <mn>분 <sn>초
-ko|Hmsz|<hn>시 <mn>분 <sn>초 <zt>
-ko|Hmszzzz|<hn>시 <mn>분 <sn>초 <zt>
+ko|Hms|<hN>:<mN>:<sN>
+ko|Hmsz|<hN>:<mN>:<sN> <zt>
+ko|Hmszzzz|<hN>:<mN>:<sN> <zt>
 ko|yMMMdh|<yn>년 <Mt> <dn>일 <at> <hn>시
 ko|yMMMdhm|<yn>년 <Mt> <dn>일 <at> <hn>:<mN>
 ko|yMMMdHm|<yn>년 <Mt> <dn>일 <hN>:<mN>
 ko|yMMMdhmz|<yn>년 <Mt> <dn>일 <at> <hn>:<mN> <zt>
-ko|yMMMdHms|<yn>년 <Mt> <dn>일 <hn>시 <mn>분 <sn>초
+ko|yMMMdHms|<yn>년 <Mt> <dn>일 <hN>:<mN>:<sN>
 ko|yMMMdHmzzzz|<yn>년 <Mt> <dn>일 <hN>:<mN> <zt>
 ko|MMMEdh|<Mt> <dn>일 (<Et>) <at> <hn>시
 ko|MMMEdhm|<Mt> <dn>일 (<Et>) <at> <hn>:<mN>
 ko|MMMEdHm|<Mt> <dn>일 (<Et>) <hN>:<mN>
 ko|MMMEdhmz|<Mt> <dn>일 (<Et>) <at> <hn>:<mN> <zt>
-ko|MMMEdHms|<Mt> <dn>일 (<Et>) <hn>시 <mn>분 <sn>초
+ko|MMMEdHms|<Mt> <dn>일 (<Et>) <hN>:<mN>:<sN>
 ko|MMMEdHmzzzz|<Mt> <dn>일 (<Et>) <hN>:<mN> <zt>
-ko|yMdh|<yn>. <Mn>. <dn>. <at> <hn>시
-ko|yMdhm|<yn>. <Mn>. <dn>. <at> <hn>:<mN>
-ko|yMdHm|<yn>. <Mn>. <dn>. <hN>:<mN>
-ko|yMdhmz|<yn>. <Mn>. <dn>. <at> <hn>:<mN> <zt>
-ko|yMdHms|<yn>. <Mn>. <dn>. <hn>시 <mn>분 <sn>초
-ko|yMdHmzzzz|<yn>. <Mn>. <dn>. <hN>:<mN> <zt>
-ko|Eh|(<Et>) <at> <hn>
+ko|yMdh|<yn>/<Mn>/<dn> <at> <hn>시
+ko|yMdhm|<yn>/<Mn>/<dn> <at> <hn>:<mN>
+ko|yMdHm|<yn>/<Mn>/<dn> <hN>:<mN>
+ko|yMdhmz|<yn>/<Mn>/<dn> <at> <hn>:<mN> <zt>
+ko|yMdHms|<yn>/<Mn>/<dn> <hN>:<mN>:<sN>
+ko|yMdHmzzzz|<yn>/<Mn>/<dn> <hN>:<mN> <zt>
+ko|Eh|<Et> <at> <hn>시
 ko|Ehm|(<Et>) <at> <hn>:<mN>
 ko|EHm|(<Et>) <hN>:<mN>
 ko|Ehmz|<Et> <at> <hn>:<mN> <zt>
@@ -5608,25 +5607,25 @@ ko|dh|<dn>일 <at> <hn>시
 ko|dhm|<dn>일 <at> <hn>:<mN>
 ko|dHm|<dn>일 <hN>:<mN>
 ko|dhmz|<dn>일 <at> <hn>:<mN> <zt>
-ko|dHms|<dn>일 <hn>시 <mn>분 <sn>초
+ko|dHms|<dn>일 <hN>:<mN>:<sN>
 ko|dHmzzzz|<dn>일 <hN>:<mN> <zt>
 ko|MMMMdh|<Mt> <dn>일 <at> <hn>시
 ko|MMMMdhm|<Mt> <dn>일 <at> <hn>:<mN>
 ko|MMMMdHm|<Mt> <dn>일 <hN>:<mN>
 ko|MMMMdhmz|<Mt> <dn>일 <at> <hn>:<mN> <zt>
-ko|MMMMdHms|<Mt> <dn>일 <hn>시 <mn>분 <sn>초
+ko|MMMMdHms|<Mt> <dn>일 <hN>:<mN>:<sN>
 ko|MMMMdHmzzzz|<Mt> <dn>일 <hN>:<mN> <zt>
 ko|yMMMMEEEEdh|<yn>년 <Mt> <dn>일 <Et> <at> <hn>시
 ko|yMMMMEEEEdhm|<yn>년 <Mt> <dn>일 <Et> <at> <hn>:<mN>
 ko|yMMMMEEEEdHm|<yn>년 <Mt> <dn>일 <Et> <hN>:<mN>
 ko|yMMMMEEEEdhmz|<yn>년 <Mt> <dn>일 <Et> <at> <hn>:<mN> <zt>
-ko|yMMMMEEEEdHms|<yn>년 <Mt> <dn>일 <Et> <hn>시 <mn>분 <sn>초
+ko|yMMMMEEEEdHms|<yn>년 <Mt> <dn>일 <Et> <hN>:<mN>:<sN>
 ko|yMMMMEEEEdHmzzzz|<yn>년 <Mt> <dn>일 <Et> <hN>:<mN> <zt>
 ko|EEEEdh|<dn>일 <Et> <at> <hn>시
 ko|EEEEdhm|<dn>일 <Et> <at> <hn>:<mN>
 ko|EEEEdHm|<dn>일 <Et> <hN>:<mN>
 ko|EEEEdhmz|<dn>일 <Et> <at> <hn>:<mN> <zt>
-ko|EEEEdHms|<dn>일 <Et> <hn>시 <mn>분 <sn>초
+ko|EEEEdHms|<dn>일 <Et> <hN>:<mN>:<sN>
 ko|EEEEdHmzzzz|<dn>일 <Et> <hN>:<mN> <zt>
 lt|d|<dN>
 lt|E|<Et>
@@ -5635,57 +5634,57 @@ lt|EEEE|<Et>
 lt|EEEEd|<dn>, <Et>
 lt|M|<MN>
 lt|Md|<MN>-<dn>
-lt|ME|<MN> <Et>
+lt|ME|<Et>, <MN>
 lt|MEd|<MN>-<dN>, <Et>
-lt|MEEEE|<MN> <Et>
+lt|MEEEE|<Et>, <MN>
 lt|MEEEEd|<MN>-<dN>, <Et>
 lt|MM|<MN>
 lt|MMd|<MN>-<dn>
 lt|MME|<Et> (mėnuo: <MN>)
 lt|MMEd|<MN>-<dN>, <Et>
-lt|MMEEEE|<MN> <Et>
+lt|MMEEEE|<Et>, <MN>
 lt|MMEEEEd|<MN>-<dN>, <Et>
 lt|MMM|<MN>
 lt|MMMd|<MN>-<dN>
-lt|MMME|<MN> <Et>
+lt|MMME|<Et>, <MN>
 lt|MMMEd|<MN>-<dN>, <Et>
-lt|MMMEEEE|<MN> <Et>
+lt|MMMEEEE|<Et>, <MN>
 lt|MMMEEEEd|<MN>-<dN>, <Et>
 lt|MMMM|<Mt>
 lt|MMMMd|<Mt> <dn> d.
-lt|MMMME|<Mt> <Et>
+lt|MMMME|<Et>, <Mt>
 lt|MMMMEd|<Mt> <dn> d., <Et>
-lt|MMMMEEEE|<Mt> <Et>
+lt|MMMMEEEE|<Et>, <Mt>
 lt|MMMMEEEEd|<Mt> <dn> d., <Et>
 lt|y|<yn>
 lt|yd|<yn> (diena: <dN>)
-lt|yE|<yn> <Et>
+lt|yE|<Et>, <yn>
 lt|yEd|<yn> <dn>, <Et>
-lt|yEEEE|<yn> <Et>
+lt|yEEEE|<Et>, <yn>
 lt|yEEEEd|<yn> <dn>, <Et>
 lt|yM|<yn>-<MN>
 lt|yMd|<yn>-<MN>-<dN>
-lt|yME|<yn>-<MN> <Et>
+lt|yME|<Et>, <yn>-<MN>
 lt|yMEd|<yn>-<MN>-<dN>, <Et>
-lt|yMEEEE|<yn>-<MN> <Et>
+lt|yMEEEE|<Et>, <yn>-<MN>
 lt|yMEEEEd|<yn>-<MN>-<dN>, <Et>
 lt|yMM|<yn>-<MN>
 lt|yMMd|<yn>-<MN>-<dn>
-lt|yMME|<yn>-<MN> <Et>
+lt|yMME|<Et>, <yn>-<MN>
 lt|yMMEd|<yn>-<MN>-<dN>, <Et>
-lt|yMMEEEE|<yn>-<MN> <Et>
+lt|yMMEEEE|<Et>, <yn>-<MN>
 lt|yMMEEEEd|<yn>-<MN>-<dN>, <Et>
 lt|yMMM|<yn>-<MN>
 lt|yMMMd|<yn>-<MN>-<dN>
-lt|yMMME|<yn>-<MN> <Et>
+lt|yMMME|<Et>, <yn>-<MN>
 lt|yMMMEd|<yn>-<MN>-<dN>, <Et>
-lt|yMMMEEEE|<yn>-<MN> <Et>
+lt|yMMMEEEE|<Et>, <yn>-<MN>
 lt|yMMMEEEEd|<yn> m. <Mt> <dn> d., <Et>
 lt|yMMMM|<yn> m. <Mt>
 lt|yMMMMd|<yn> m. <Mt> <dn> d.
-lt|yMMMME|<yn> m. <Mt> <Et>
+lt|yMMMME|<Et>, <yn> m. <Mt>
 lt|yMMMMEd|<yn> m. <Mt> <dn> d., <Et>
-lt|yMMMMEEEE|<yn> m. <Mt> <Et>
+lt|yMMMMEEEE|<Et>, <yn> m. <Mt>
 lt|yMMMMEEEEd|<yn> m. <Mt> <dn> d., <Et>
 lt|Gy|<yn> m. <Gt>
 lt|GyMMMd|<yn>-<MN>-<dN> <Gt>
@@ -5713,11 +5712,11 @@ lt|hms|<hN>:<mN>:<sN> <at>
 lt|hmsz|<hN>:<mN>:<sN> <at>; <zt>
 lt|hmszzzz|<hN>:<mN>:<sN> <at>; <zt>
 lt|H|<hN>
-lt|Hz|<hN> h <zt>
-lt|Hzzzz|<hN> h <zt>
+lt|Hz|<hN>; <zt>
+lt|Hzzzz|<hN>; <zt>
 lt|Hs|<hN> (sekundė: <sn>)
-lt|Hsz|<hN> h <zt> (sekundė: <sn>)
-lt|Hszzzz|<hN> h <zt> (sekundė: <sn>)
+lt|Hsz|<hN>; <zt> (sekundė: <sn>)
+lt|Hszzzz|<hN>; <zt> (sekundė: <sn>)
 lt|Hm|<hN>:<mN>
 lt|Hmz|<hN>:<mN>; <zt>
 lt|Hmzzzz|<hN>:<mN>; <zt>
@@ -5779,62 +5778,62 @@ lv|EEEE|<Et>
 lv|EEEEd|<Et>, <dn>.
 lv|M|<Mn>
 lv|Md|<dN>.<MN>.
-lv|ME|<Mn> <Et>
+lv|ME|<Et>, <Mn>
 lv|MEd|<Et>, <dN>.<MN>.
-lv|MEEEE|<Mn> <Et>
+lv|MEEEE|<Et>, <Mn>
 lv|MEEEEd|<Et>, <dN>.<MN>.
 lv|MM|<MN>
 lv|MMd|<dN>.<MN>.
 lv|MME|<Et> (mēnesis: <MN>)
 lv|MMEd|<Et>, <dN>.<MN>.
-lv|MMEEEE|<MN> <Et>
+lv|MMEEEE|<Et>, <MN>
 lv|MMEEEEd|<Et>, <dN>.<MN>.
 lv|MMM|<Mt>
 lv|MMMd|<dn>. <Mt>
-lv|MMME|<Mt> <Et>
+lv|MMME|<Et>, <Mt>
 lv|MMMEd|<Et>, <dn>. <Mt>
-lv|MMMEEEE|<Mt> <Et>
+lv|MMMEEEE|<Et>, <Mt>
 lv|MMMEEEEd|<Et>, <dn>. <Mt>
 lv|MMMM|<Mt>
 lv|MMMMd|<dn>. <Mt>
 lv|MMMME|<Et> (mēnesis: <Mt>)
 lv|MMMMEd|<Et>, <dn>. <Mt>
-lv|MMMMEEEE|<Mt> <Et>
+lv|MMMMEEEE|<Et>, <Mt>
 lv|MMMMEEEEd|<Et>, <dn>. <Mt>
 lv|y|<yn>. g.
 lv|yd|<yn>. g. (diena: <dn>)
-lv|yE|<yn>. g. <Et>
+lv|yE|<Et>, <yn>. g.
 lv|yEd|<yn>. g. <Et>, <dn>.
-lv|yEEEE|<yn>. g. <Et>
+lv|yEEEE|<Et>, <yn>. g.
 lv|yEEEEd|<yn>. g. <Et>, <dn>.
 lv|yM|<MN>.<yn>.
 lv|yMd|<dn>.<MN>.<yn>.
-lv|yME|<MN>.<yn>. <Et>
+lv|yME|<Et>, <MN>.<yn>.
 lv|yMEd|<Et>, <dn>.<MN>.<yn>.
-lv|yMEEEE|<MN>.<yn>. <Et>
+lv|yMEEEE|<Et>, <MN>.<yn>.
 lv|yMEEEEd|<Et>, <dn>.<MN>.<yn>.
 lv|yMM|<MN>.<yn>.
 lv|yMMd|<dn>.<MN>.<yn>.
-lv|yMME|<MN>.<yn>. <Et>
+lv|yMME|<Et>, <MN>.<yn>.
 lv|yMMEd|<Et>, <dn>.<MN>.<yn>.
-lv|yMMEEEE|<MN>.<yn>. <Et>
+lv|yMMEEEE|<Et>, <MN>.<yn>.
 lv|yMMEEEEd|<Et>, <dn>.<MN>.<yn>.
 lv|yMMM|<yn>. g. <Mt>
 lv|yMMMd|<yn>. g. <dn>. <Mt>
-lv|yMMME|<yn>. g. <Mt> <Et>
+lv|yMMME|<Et>, <yn>. g. <Mt>
 lv|yMMMEd|<Et>, <yn>. g. <dn>. <Mt>
-lv|yMMMEEEE|<yn>. g. <Mt> <Et>
+lv|yMMMEEEE|<Et>, <yn>. g. <Mt>
 lv|yMMMEEEEd|<Et>, <yn>. gada <dn>. <Mt>
-lv|yMMMM|<yn>. g. <Mt>
+lv|yMMMM|<yn>. gada. <Mt>
 lv|yMMMMd|<yn>. gada <dn>. <Mt>
-lv|yMMMME|<yn>. g. <Mt> <Et>
+lv|yMMMME|<Et>, <yn>. gada. <Mt>
 lv|yMMMMEd|<Et>, <yn>. gada <dn>. <Mt>
-lv|yMMMMEEEE|<yn>. g. <Mt> <Et>
+lv|yMMMMEEEE|<Et>, <yn>. gada. <Mt>
 lv|yMMMMEEEEd|<Et>, <yn>. gada <dn>. <Mt>
 lv|Gy|<Gt> <yn>. g.
 lv|GyMMMd|<Gt> <yn>. g. <dn>. <Mt>
-lv|GyMMMMEEEEd|<Et>, <Gt> <yn>. g. <dn>. <Mt>
-lv|GyMd|<Gt> <dN>-<MN>-<yn>
+lv|GyMMMMEEEEd|<Et>, <yn>. gada <dn>. <Mt>, <Gt>
+lv|GyMd|<dn>.<Mn>.<yn>. <Gt>
 lv|s|<sn>
 lv|sz|<sn> <zt>
 lv|szzzz|<sn> <zt>
@@ -5857,11 +5856,11 @@ lv|hms|<hn>:<mN>:<sN> <at>
 lv|hmsz|<hn>:<mN>:<sN> <at> <zt>
 lv|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 lv|H|<hN>
-lv|Hz|<hN>h <zt>
-lv|Hzzzz|<hN>h <zt>
+lv|Hz|<hN> <zt>
+lv|Hzzzz|<hN> <zt>
 lv|Hs|<hN> (sekundes: <sn>)
-lv|Hsz|<hN>h <zt> (sekundes: <sn>)
-lv|Hszzzz|<hN>h <zt> (sekundes: <sn>)
+lv|Hsz|<hN> <zt> (sekundes: <sn>)
+lv|Hszzzz|<hN> <zt> (sekundes: <sn>)
 lv|Hm|<hN>:<mN>
 lv|Hmz|<hN>:<mN> <zt>
 lv|Hmzzzz|<hN>:<mN> <zt>
@@ -5923,57 +5922,57 @@ mk|EEEE|<Et>
 mk|EEEEd|<Et>, <dn>
 mk|M|<Mn>
 mk|Md|<dn>.<Mn>
-mk|ME|<Mn> <Et>
+mk|ME|<Et> <Mn>
 mk|MEd|<Et>, <dn>.<Mn>
-mk|MEEEE|<Mn> <Et>
+mk|MEEEE|<Et> <Mn>
 mk|MEEEEd|<Et>, <dn>.<Mn>
 mk|MM|<MN>
 mk|MMd|<dn>.<MN>
 mk|MME|<Et> (месец: <MN>)
 mk|MMEd|<Et>, <dn>.<MN>
-mk|MMEEEE|<MN> <Et>
+mk|MMEEEE|<Et> <MN>
 mk|MMEEEEd|<Et>, <dn>.<MN>
 mk|MMM|<Mt>
 mk|MMMd|<dn> <Mt>
-mk|MMME|<Mt> <Et>
+mk|MMME|<Et> <Mt>
 mk|MMMEd|<Et>, <dn> <Mt>
-mk|MMMEEEE|<Mt> <Et>
+mk|MMMEEEE|<Et> <Mt>
 mk|MMMEEEEd|<Et>, <dn> <Mt>
 mk|MMMM|<Mt>
 mk|MMMMd|<dn> <Mt>
 mk|MMMME|<Et> (месец: <Mt>)
 mk|MMMMEd|<Et>, <dn> <Mt>
-mk|MMMMEEEE|<Mt> <Et>
+mk|MMMMEEEE|<Et> <Mt>
 mk|MMMMEEEEd|<Et>, <dn> <Mt>
 mk|y|<yn> г.
 mk|yd|<yn> г. (ден: <dn>)
-mk|yE|<yn> г. <Et>
+mk|yE|<Et> <yn> г.
 mk|yEd|<yn> г. <Et>, <dn>
-mk|yEEEE|<yn> г. <Et>
+mk|yEEEE|<Et> <yn> г.
 mk|yEEEEd|<yn> г. <Et>, <dn>
 mk|yM|<Mn>.<yn> г.
 mk|yMd|<dn>.<Mn>.<yn> г.
-mk|yME|<Mn>.<yn> г. <Et>
+mk|yME|<Et> <Mn>.<yn> г.
 mk|yMEd|<Et>, <dn>.<Mn>.<yn> г.
-mk|yMEEEE|<Mn>.<yn> г. <Et>
+mk|yMEEEE|<Et> <Mn>.<yn> г.
 mk|yMEEEEd|<Et>, <dn>.<Mn>.<yn> г.
 mk|yMM|<MN>.<yn> г.
 mk|yMMd|<dn>.<MN>.<yn> г.
-mk|yMME|<MN>.<yn> г. <Et>
+mk|yMME|<Et> <MN>.<yn> г.
 mk|yMMEd|<Et>, <dn>.<MN>.<yn> г.
-mk|yMMEEEE|<MN>.<yn> г. <Et>
+mk|yMMEEEE|<Et> <MN>.<yn> г.
 mk|yMMEEEEd|<Et>, <dn>.<MN>.<yn> г.
 mk|yMMM|<Mt> <yn> г.
 mk|yMMMd|<dn> <Mt> <yn> г.
-mk|yMMME|<Mt> <yn> г. <Et>
+mk|yMMME|<Et> <Mt> <yn> г.
 mk|yMMMEd|<Et>, <dn> <Mt> <yn> г.
-mk|yMMMEEEE|<Mt> <yn> г. <Et>
+mk|yMMMEEEE|<Et> <Mt> <yn> г.
 mk|yMMMEEEEd|<Et>, <dn> <Mt> <yn> г.
 mk|yMMMM|<Mt> <yn> г.
-mk|yMMMMd|<dn> <Mt> <yn> г.
-mk|yMMMME|<Mt> <yn> г. <Et>
-mk|yMMMMEd|<Et>, <dn> <Mt> <yn> г.
-mk|yMMMMEEEE|<Mt> <yn> г. <Et>
+mk|yMMMMd|<dn> <Mt> <yn> г
+mk|yMMMME|<Et> <Mt> <yn> г.
+mk|yMMMMEd|<Et>, <dn> <Mt> <yn> г
+mk|yMMMMEEEE|<Et> <Mt> <yn> г.
 mk|yMMMMEEEEd|<Et>, <dn> <Mt> <yn> г.
 mk|Gy|<yn> г. <Gt>
 mk|GyMMMd|<dn> <Mt> <yn> г. <Gt>
@@ -6001,11 +6000,11 @@ mk|hms|<hn>:<mN>:<sN> <at>
 mk|hmsz|<hn>:<mN>:<sN> <at> <zt>
 mk|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 mk|H|<hn>
-mk|Hz|<hN> ч. <zt>
-mk|Hzzzz|<hN> ч. <zt>
+mk|Hz|<hn> ч. <zt>
+mk|Hzzzz|<hn> ч. <zt>
 mk|Hs|<hn> (секунда: <sn>)
-mk|Hsz|<hN> ч. <zt> (секунда: <sn>)
-mk|Hszzzz|<hN> ч. <zt> (секунда: <sn>)
+mk|Hsz|<hn> ч. <zt> (секунда: <sn>)
+mk|Hszzzz|<hn> ч. <zt> (секунда: <sn>)
 mk|Hm|<hN>:<mN>
 mk|Hmz|<hN>:<mN> <zt>
 mk|Hmzzzz|<hN>:<mN> <zt>
@@ -6067,57 +6066,57 @@ ms|EEEE|<Et>
 ms|EEEEd|<dn> <Et>
 ms|M|<Mn>
 ms|Md|<dn>-<Mn>
-ms|ME|<Mn> <Et>
+ms|ME|<Et> <Mn>
 ms|MEd|<Et>, <dn>-<Mn>
-ms|MEEEE|<Mn> <Et>
+ms|MEEEE|<Et> <Mn>
 ms|MEEEEd|<Et>, <dn>-<Mn>
 ms|MM|<MN>
 ms|MMd|<dn>/<MN>
 ms|MME|<Et> (bulan: <MN>)
 ms|MMEd|<Et>, <dn>-<MN>
-ms|MMEEEE|<MN> <Et>
+ms|MMEEEE|<Et> <MN>
 ms|MMEEEEd|<Et>, <dn>-<MN>
 ms|MMM|<Mt>
 ms|MMMd|<dn> <Mt>
-ms|MMME|<Mt> <Et>
+ms|MMME|<Et> <Mt>
 ms|MMMEd|<Et>, <dn> <Mt>
-ms|MMMEEEE|<Mt> <Et>
+ms|MMMEEEE|<Et> <Mt>
 ms|MMMEEEEd|<Et>, <dn> <Mt>
 ms|MMMM|<Mt>
 ms|MMMMd|<dn> <Mt>
 ms|MMMME|<Et> (bulan: <Mt>)
 ms|MMMMEd|<Et>, <dn> <Mt>
-ms|MMMMEEEE|<Mt> <Et>
+ms|MMMMEEEE|<Et> <Mt>
 ms|MMMMEEEEd|<Et>, <dn> <Mt>
 ms|y|<yn>
 ms|yd|<yn> (hari: <dn>)
-ms|yE|<yn> <Et>
+ms|yE|<Et> <yn>
 ms|yEd|<yn> <dn> <Et>
-ms|yEEEE|<yn> <Et>
+ms|yEEEE|<Et> <yn>
 ms|yEEEEd|<yn> <dn> <Et>
 ms|yM|<Mn>-<yn>
 ms|yMd|<dn>/<Mn>/<yn>
-ms|yME|<Mn>-<yn> <Et>
+ms|yME|<Et> <Mn>-<yn>
 ms|yMEd|<Et>, <dn>/<Mn>/<yn>
-ms|yMEEEE|<Mn>-<yn> <Et>
+ms|yMEEEE|<Et> <Mn>-<yn>
 ms|yMEEEEd|<Et>, <dn>/<Mn>/<yn>
 ms|yMM|<MN>-<yn>
 ms|yMMd|<dn>/<MN>/<yn>
-ms|yMME|<MN>-<yn> <Et>
+ms|yMME|<Et> <MN>-<yn>
 ms|yMMEd|<Et>, <dn>/<MN>/<yn>
-ms|yMMEEEE|<MN>-<yn> <Et>
+ms|yMMEEEE|<Et> <MN>-<yn>
 ms|yMMEEEEd|<Et>, <dn>/<MN>/<yn>
 ms|yMMM|<Mt> <yn>
 ms|yMMMd|<dn> <Mt> <yn>
-ms|yMMME|<Mt> <yn> <Et>
+ms|yMMME|<Et> <Mt> <yn>
 ms|yMMMEd|<Et>, <dn> <Mt> <yn>
-ms|yMMMEEEE|<Mt> <yn> <Et>
+ms|yMMMEEEE|<Et> <Mt> <yn>
 ms|yMMMEEEEd|<Et>, <dn> <Mt> <yn>
 ms|yMMMM|<Mt> <yn>
 ms|yMMMMd|<dn> <Mt> <yn>
-ms|yMMMME|<Mt> <yn> <Et>
+ms|yMMMME|<Et> <Mt> <yn>
 ms|yMMMMEd|<Et>, <dn> <Mt> <yn>
-ms|yMMMMEEEE|<Mt> <yn> <Et>
+ms|yMMMMEEEE|<Et> <Mt> <yn>
 ms|yMMMMEEEEd|<Et>, <dn> <Mt> <yn>
 ms|Gy|<yn> <Gt>
 ms|GyMMMd|<dn> <Mt> <yn> <Gt>
@@ -6145,11 +6144,11 @@ ms|hms|<hn>:<mN>:<sN> <at>
 ms|hmsz|<hn>:<mN>:<sN> <at> <zt>
 ms|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 ms|H|<hN>
-ms|Hz|<hN>h <zt>
-ms|Hzzzz|<hN>h <zt>
+ms|Hz|<hN> <zt>
+ms|Hzzzz|<hN> <zt>
 ms|Hs|<hN> (saat: <sn>)
-ms|Hsz|<hN>h <zt> (saat: <sn>)
-ms|Hszzzz|<hN>h <zt> (saat: <sn>)
+ms|Hsz|<hN> <zt> (saat: <sn>)
+ms|Hszzzz|<hN> <zt> (saat: <sn>)
 ms|Hm|<hN>:<mN>
 ms|Hmz|<hN>:<mN> <zt>
 ms|Hmzzzz|<hN>:<mN> <zt>
@@ -6211,57 +6210,57 @@ nb|EEEE|<Et>
 nb|EEEEd|<Et> <dn>.
 nb|M|<Mn>.
 nb|Md|<dn>.<Mn>.
-nb|ME|<Mn>. <Et>
+nb|ME|<Et> <Mn>.
 nb|MEd|<Et> <dn>.<Mn>.
-nb|MEEEE|<Mn>. <Et>
+nb|MEEEE|<Et> <Mn>.
 nb|MEEEEd|<Et> <dn>.<Mn>.
 nb|MM|<MN>.
 nb|MMd|<dn>.<Mn>.
 nb|MME|<Et> (måned: <MN>.)
 nb|MMEd|<Et> <dn>.<MN>.
-nb|MMEEEE|<MN>. <Et>
+nb|MMEEEE|<Et> <MN>.
 nb|MMEEEEd|<Et> <dn>.<MN>.
 nb|MMM|<Mt>
 nb|MMMd|<dn>. <Mt>
-nb|MMME|<Mt> <Et>
+nb|MMME|<Et> <Mt>
 nb|MMMEd|<Et> <dn>. <Mt>
-nb|MMMEEEE|<Mt> <Et>
+nb|MMMEEEE|<Et> <Mt>
 nb|MMMEEEEd|<Et> <dn>. <Mt>
 nb|MMMM|<Mt>
 nb|MMMMd|<dn>. <Mt>
 nb|MMMME|<Et> (måned: <Mt>)
-nb|MMMMEd|<Et> <dn>. <Mt>
-nb|MMMMEEEE|<Mt> <Et>
-nb|MMMMEEEEd|<Et> <dn>. <Mt>
+nb|MMMMEd|<Et> <dn> <Mt>
+nb|MMMMEEEE|<Et> <Mt>
+nb|MMMMEEEEd|<Et> <dn> <Mt>
 nb|y|<yn>
 nb|yd|<yn> (dag: <dn>.)
-nb|yE|<yn> <Et>
+nb|yE|<Et> <yn>
 nb|yEd|<yn> <Et> <dn>.
-nb|yEEEE|<yn> <Et>
+nb|yEEEE|<Et> <yn>
 nb|yEEEEd|<yn> <Et> <dn>.
 nb|yM|<Mn>.<yn>
 nb|yMd|<dn>.<Mn>.<yn>
-nb|yME|<Mn>.<yn> <Et>
+nb|yME|<Et> <Mn>.<yn>
 nb|yMEd|<Et> <dn>.<Mn>.<yn>
-nb|yMEEEE|<Mn>.<yn> <Et>
+nb|yMEEEE|<Et> <Mn>.<yn>
 nb|yMEEEEd|<Et> <dn>.<Mn>.<yn>
 nb|yMM|<MN>.<yn>
 nb|yMMd|<dn>.<MN>.<yn>
-nb|yMME|<MN>.<yn> <Et>
+nb|yMME|<Et> <MN>.<yn>
 nb|yMMEd|<Et> <dn>.<MN>.<yn>
-nb|yMMEEEE|<MN>.<yn> <Et>
+nb|yMMEEEE|<Et> <MN>.<yn>
 nb|yMMEEEEd|<Et> <dn>.<MN>.<yn>
 nb|yMMM|<Mt> <yn>
 nb|yMMMd|<dn>. <Mt> <yn>
-nb|yMMME|<Mt> <yn> <Et>
+nb|yMMME|<Et> <Mt> <yn>
 nb|yMMMEd|<Et> <dn>. <Mt> <yn>
-nb|yMMMEEEE|<Mt> <yn> <Et>
+nb|yMMMEEEE|<Et> <Mt> <yn>
 nb|yMMMEEEEd|<Et> <dn>. <Mt> <yn>
 nb|yMMMM|<Mt> <yn>
 nb|yMMMMd|<dn>. <Mt> <yn>
-nb|yMMMME|<Mt> <yn> <Et>
+nb|yMMMME|<Et> <Mt> <yn>
 nb|yMMMMEd|<Et> <dn>. <Mt> <yn>
-nb|yMMMMEEEE|<Mt> <yn> <Et>
+nb|yMMMMEEEE|<Et> <Mt> <yn>
 nb|yMMMMEEEEd|<Et> <dn>. <Mt> <yn>
 nb|Gy|<yn> <Gt>
 nb|GyMMMd|<dn>. <Mt> <yn> <Gt>
@@ -6355,62 +6354,62 @@ nl|EEEE|<Et>
 nl|EEEEd|<Et> <dn>
 nl|M|<Mn>
 nl|Md|<dn>-<Mn>
-nl|ME|<Mn> <Et>
+nl|ME|<Et> <Mn>
 nl|MEd|<Et> <dn>-<Mn>
-nl|MEEEE|<Mn> <Et>
+nl|MEEEE|<Et> <Mn>
 nl|MEEEEd|<Et> <dn>-<Mn>
 nl|MM|<MN>
 nl|MMd|<dn>-<MN>
 nl|MME|<Et> (maand: <MN>)
 nl|MMEd|<Et> <dn>-<MN>
-nl|MMEEEE|<MN> <Et>
+nl|MMEEEE|<Et> <MN>
 nl|MMEEEEd|<Et> <dn>-<MN>
 nl|MMM|<Mt>
 nl|MMMd|<dn> <Mt>
-nl|MMME|<Mt> <Et>
+nl|MMME|<Et> <Mt>
 nl|MMMEd|<Et> <dn> <Mt>
-nl|MMMEEEE|<Mt> <Et>
+nl|MMMEEEE|<Et> <Mt>
 nl|MMMEEEEd|<Et> <dn> <Mt>
 nl|MMMM|<Mt>
 nl|MMMMd|<dn> <Mt>
 nl|MMMME|<Et> (maand: <Mt>)
 nl|MMMMEd|<Et> <dn> <Mt>
-nl|MMMMEEEE|<Mt> <Et>
+nl|MMMMEEEE|<Et> <Mt>
 nl|MMMMEEEEd|<Et> <dn> <Mt>
 nl|y|<yn>
 nl|yd|<yn> (dag: <dn>)
-nl|yE|<yn> <Et>
+nl|yE|<Et> <yn>
 nl|yEd|<yn> <Et> <dn>
-nl|yEEEE|<yn> <Et>
+nl|yEEEE|<Et> <yn>
 nl|yEEEEd|<yn> <Et> <dn>
 nl|yM|<Mn>-<yn>
 nl|yMd|<dn>-<Mn>-<yn>
-nl|yME|<Mn>-<yn> <Et>
+nl|yME|<Et> <Mn>-<yn>
 nl|yMEd|<Et> <dn>-<Mn>-<yn>
-nl|yMEEEE|<Mn>-<yn> <Et>
+nl|yMEEEE|<Et> <Mn>-<yn>
 nl|yMEEEEd|<Et> <dn>-<Mn>-<yn>
 nl|yMM|<MN>-<yn>
 nl|yMMd|<dn>-<MN>-<yn>
-nl|yMME|<MN>-<yn> <Et>
+nl|yMME|<Et> <MN>-<yn>
 nl|yMMEd|<Et> <dn>-<MN>-<yn>
-nl|yMMEEEE|<MN>-<yn> <Et>
+nl|yMMEEEE|<Et> <MN>-<yn>
 nl|yMMEEEEd|<Et> <dn>-<MN>-<yn>
 nl|yMMM|<Mt> <yn>
 nl|yMMMd|<dn> <Mt> <yn>
-nl|yMMME|<Mt> <yn> <Et>
+nl|yMMME|<Et> <Mt> <yn>
 nl|yMMMEd|<Et> <dn> <Mt> <yn>
-nl|yMMMEEEE|<Mt> <yn> <Et>
+nl|yMMMEEEE|<Et> <Mt> <yn>
 nl|yMMMEEEEd|<Et> <dn> <Mt> <yn>
 nl|yMMMM|<Mt> <yn>
 nl|yMMMMd|<dn> <Mt> <yn>
-nl|yMMMME|<Mt> <yn> <Et>
+nl|yMMMME|<Et> <Mt> <yn>
 nl|yMMMMEd|<Et> <dn> <Mt> <yn>
-nl|yMMMMEEEE|<Mt> <yn> <Et>
+nl|yMMMMEEEE|<Et> <Mt> <yn>
 nl|yMMMMEEEEd|<Et> <dn> <Mt> <yn>
 nl|Gy|<yn> <Gt>
 nl|GyMMMd|<dn> <Mt> <yn> <Gt>
 nl|GyMMMMEEEEd|<Et> <dn> <Mt> <yn> <Gt>
-nl|GyMd|<dn>/<Mn>/<yn> <Gt>
+nl|GyMd|<dn>-<Mn>-<yn> <Gt>
 nl|s|<sn>
 nl|sz|<sn> <zt>
 nl|szzzz|<sn> <zt>
@@ -6433,11 +6432,11 @@ nl|hms|<hn>:<mN>:<sN> <at>
 nl|hmsz|<hn>:<mN>:<sN> <at> <zt>
 nl|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 nl|H|<hN>
-nl|Hz|<hN>h <zt>
-nl|Hzzzz|<hN>h <zt>
+nl|Hz|<hN> <zt>
+nl|Hzzzz|<hN> <zt>
 nl|Hs|<hN> (seconde: <sn>)
-nl|Hsz|<hN>h <zt> (seconde: <sn>)
-nl|Hszzzz|<hN>h <zt> (seconde: <sn>)
+nl|Hsz|<hN> <zt> (seconde: <sn>)
+nl|Hszzzz|<hN> <zt> (seconde: <sn>)
 nl|Hm|<hN>:<mN>
 nl|Hmz|<hN>:<mN> <zt>
 nl|Hmzzzz|<hN>:<mN> <zt>
@@ -6499,57 +6498,57 @@ nn|EEEE|<Et>
 nn|EEEEd|<Et> <dn>.
 nn|M|<Mn>.
 nn|Md|<dn>.<Mn>.
-nn|ME|<Mn>. <Et>
+nn|ME|<Et> <Mn>.
 nn|MEd|<Et> <dn>.<Mn>.
-nn|MEEEE|<Mn>. <Et>
+nn|MEEEE|<Et> <Mn>.
 nn|MEEEEd|<Et> <dn>.<Mn>.
 nn|MM|<MN>.
 nn|MMd|<dn>.<Mn>.
 nn|MME|<Et> (månad: <MN>.)
 nn|MMEd|<Et> <dn>.<MN>.
-nn|MMEEEE|<MN>. <Et>
+nn|MMEEEE|<Et> <MN>.
 nn|MMEEEEd|<Et> <dn>.<MN>.
 nn|MMM|<Mt>
 nn|MMMd|<dn>. <Mt>
-nn|MMME|<Mt> <Et>
+nn|MMME|<Et> <Mt>
 nn|MMMEd|<Et> <dn>. <Mt>
-nn|MMMEEEE|<Mt> <Et>
+nn|MMMEEEE|<Et> <Mt>
 nn|MMMEEEEd|<Et> <dn>. <Mt>
 nn|MMMM|<Mt>
 nn|MMMMd|<dn>. <Mt>
 nn|MMMME|<Et> (månad: <Mt>)
-nn|MMMMEd|<Et> <dn>. <Mt>
-nn|MMMMEEEE|<Mt> <Et>
-nn|MMMMEEEEd|<Et> <dn>. <Mt>
+nn|MMMMEd|<Et> <dn> <Mt>
+nn|MMMMEEEE|<Et> <Mt>
+nn|MMMMEEEEd|<Et> <dn> <Mt>
 nn|y|<yn>
 nn|yd|<yn> (dag: <dn>.)
-nn|yE|<yn> <Et>
+nn|yE|<Et> <yn>
 nn|yEd|<yn> <Et> <dn>.
-nn|yEEEE|<yn> <Et>
+nn|yEEEE|<Et> <yn>
 nn|yEEEEd|<yn> <Et> <dn>.
 nn|yM|<Mn>.<yn>
 nn|yMd|<dn>.<Mn>.<yn>
-nn|yME|<Mn>.<yn> <Et>
+nn|yME|<Et> <Mn>.<yn>
 nn|yMEd|<Et> <dn>.<Mn>.<yn>
-nn|yMEEEE|<Mn>.<yn> <Et>
+nn|yMEEEE|<Et> <Mn>.<yn>
 nn|yMEEEEd|<Et> <dn>.<Mn>.<yn>
 nn|yMM|<MN>.<yn>
 nn|yMMd|<dn>.<MN>.<yn>
-nn|yMME|<MN>.<yn> <Et>
+nn|yMME|<Et> <MN>.<yn>
 nn|yMMEd|<Et> <dn>.<MN>.<yn>
-nn|yMMEEEE|<MN>.<yn> <Et>
+nn|yMMEEEE|<Et> <MN>.<yn>
 nn|yMMEEEEd|<Et> <dn>.<MN>.<yn>
 nn|yMMM|<Mt> <yn>
 nn|yMMMd|<dn>. <Mt> <yn>
-nn|yMMME|<Mt> <yn> <Et>
+nn|yMMME|<Et> <Mt> <yn>
 nn|yMMMEd|<Et> <dn>. <Mt> <yn>
-nn|yMMMEEEE|<Mt> <yn> <Et>
+nn|yMMMEEEE|<Et> <Mt> <yn>
 nn|yMMMEEEEd|<Et> <dn>. <Mt> <yn>
 nn|yMMMM|<Mt> <yn>
 nn|yMMMMd|<dn>. <Mt> <yn>
-nn|yMMMME|<Mt> <yn> <Et>
+nn|yMMMME|<Et> <Mt> <yn>
 nn|yMMMMEd|<Et> <dn>. <Mt> <yn>
-nn|yMMMMEEEE|<Mt> <yn> <Et>
+nn|yMMMMEEEE|<Et> <Mt> <yn>
 nn|yMMMMEEEEd|<Et> <dn>. <Mt> <yn>
 nn|Gy|<yn> <Gt>
 nn|GyMMMd|<dn>. <Mt> <yn> <Gt>
@@ -6643,57 +6642,57 @@ no|EEEE|<Et>
 no|EEEEd|<Et> <dn>.
 no|M|<Mn>.
 no|Md|<dn>.<Mn>.
-no|ME|<Mn>. <Et>
+no|ME|<Et> <Mn>.
 no|MEd|<Et> <dn>.<Mn>.
-no|MEEEE|<Mn>. <Et>
+no|MEEEE|<Et> <Mn>.
 no|MEEEEd|<Et> <dn>.<Mn>.
 no|MM|<MN>.
 no|MMd|<dn>.<Mn>.
 no|MME|<Et> (måned: <MN>.)
 no|MMEd|<Et> <dn>.<MN>.
-no|MMEEEE|<MN>. <Et>
+no|MMEEEE|<Et> <MN>.
 no|MMEEEEd|<Et> <dn>.<MN>.
 no|MMM|<Mt>
 no|MMMd|<dn>. <Mt>
-no|MMME|<Mt> <Et>
+no|MMME|<Et> <Mt>
 no|MMMEd|<Et> <dn>. <Mt>
-no|MMMEEEE|<Mt> <Et>
+no|MMMEEEE|<Et> <Mt>
 no|MMMEEEEd|<Et> <dn>. <Mt>
 no|MMMM|<Mt>
 no|MMMMd|<dn>. <Mt>
 no|MMMME|<Et> (måned: <Mt>)
-no|MMMMEd|<Et> <dn>. <Mt>
-no|MMMMEEEE|<Mt> <Et>
-no|MMMMEEEEd|<Et> <dn>. <Mt>
+no|MMMMEd|<Et> <dn> <Mt>
+no|MMMMEEEE|<Et> <Mt>
+no|MMMMEEEEd|<Et> <dn> <Mt>
 no|y|<yn>
 no|yd|<yn> (dag: <dn>.)
-no|yE|<yn> <Et>
+no|yE|<Et> <yn>
 no|yEd|<yn> <Et> <dn>.
-no|yEEEE|<yn> <Et>
+no|yEEEE|<Et> <yn>
 no|yEEEEd|<yn> <Et> <dn>.
 no|yM|<Mn>.<yn>
 no|yMd|<dn>.<Mn>.<yn>
-no|yME|<Mn>.<yn> <Et>
+no|yME|<Et> <Mn>.<yn>
 no|yMEd|<Et> <dn>.<Mn>.<yn>
-no|yMEEEE|<Mn>.<yn> <Et>
+no|yMEEEE|<Et> <Mn>.<yn>
 no|yMEEEEd|<Et> <dn>.<Mn>.<yn>
 no|yMM|<MN>.<yn>
 no|yMMd|<dn>.<MN>.<yn>
-no|yMME|<MN>.<yn> <Et>
+no|yMME|<Et> <MN>.<yn>
 no|yMMEd|<Et> <dn>.<MN>.<yn>
-no|yMMEEEE|<MN>.<yn> <Et>
+no|yMMEEEE|<Et> <MN>.<yn>
 no|yMMEEEEd|<Et> <dn>.<MN>.<yn>
 no|yMMM|<Mt> <yn>
 no|yMMMd|<dn>. <Mt> <yn>
-no|yMMME|<Mt> <yn> <Et>
+no|yMMME|<Et> <Mt> <yn>
 no|yMMMEd|<Et> <dn>. <Mt> <yn>
-no|yMMMEEEE|<Mt> <yn> <Et>
+no|yMMMEEEE|<Et> <Mt> <yn>
 no|yMMMEEEEd|<Et> <dn>. <Mt> <yn>
 no|yMMMM|<Mt> <yn>
 no|yMMMMd|<dn>. <Mt> <yn>
-no|yMMMME|<Mt> <yn> <Et>
+no|yMMMME|<Et> <Mt> <yn>
 no|yMMMMEd|<Et> <dn>. <Mt> <yn>
-no|yMMMMEEEE|<Mt> <yn> <Et>
+no|yMMMMEEEE|<Et> <Mt> <yn>
 no|yMMMMEEEEd|<Et> <dn>. <Mt> <yn>
 no|Gy|<yn> <Gt>
 no|GyMMMd|<dn>. <Mt> <yn> <Gt>
@@ -6787,57 +6786,57 @@ pl|EEEE|<Et>
 pl|EEEEd|<Et>, <dn>
 pl|M|<Mn>
 pl|Md|<dn>.<MN>
-pl|ME|<Mn> <Et>
+pl|ME|<Et> <Mn>
 pl|MEd|<Et>, <dn>.<MN>
-pl|MEEEE|<Mn> <Et>
+pl|MEEEE|<Et> <Mn>
 pl|MEEEEd|<Et>, <dn>.<MN>
 pl|MM|<MN>
 pl|MMd|<dn>.<MN>
 pl|MME|<Et> (miesiąc: <MN>)
 pl|MMEd|<Et>, <dn>.<MN>
-pl|MMEEEE|<MN> <Et>
+pl|MMEEEE|<Et> <MN>
 pl|MMEEEEd|<Et>, <dn>.<MN>
 pl|MMM|<Mt>
 pl|MMMd|<dn> <Mt>
-pl|MMME|<Mt> <Et>
+pl|MMME|<Et> <Mt>
 pl|MMMEd|<Et>, <dn> <Mt>
-pl|MMMEEEE|<Mt> <Et>
+pl|MMMEEEE|<Et> <Mt>
 pl|MMMEEEEd|<Et>, <dn> <Mt>
 pl|MMMM|<Mt>
 pl|MMMMd|<dn> <Mt>
 pl|MMMME|<Et> (miesiąc: <Mt>)
 pl|MMMMEd|<Et>, <dn> <Mt>
-pl|MMMMEEEE|<Mt> <Et>
+pl|MMMMEEEE|<Et> <Mt>
 pl|MMMMEEEEd|<Et>, <dn> <Mt>
 pl|y|<yn>
 pl|yd|<yn> (dzień: <dn>)
-pl|yE|<yn> <Et>
+pl|yE|<Et> <yn>
 pl|yEd|<yn> <Et>, <dn>
-pl|yEEEE|<yn> <Et>
+pl|yEEEE|<Et> <yn>
 pl|yEEEEd|<yn> <Et>, <dn>
 pl|yM|<MN>.<yn>
 pl|yMd|<dn>.<MN>.<yn>
-pl|yME|<MN>.<yn> <Et>
+pl|yME|<Et> <MN>.<yn>
 pl|yMEd|<Et>, <dn>.<MN>.<yn>
-pl|yMEEEE|<MN>.<yn> <Et>
+pl|yMEEEE|<Et> <MN>.<yn>
 pl|yMEEEEd|<Et>, <dn>.<MN>.<yn>
 pl|yMM|<MN>.<yn>
 pl|yMMd|<dn>.<MN>.<yn>
-pl|yMME|<MN>.<yn> <Et>
+pl|yMME|<Et> <MN>.<yn>
 pl|yMMEd|<Et>, <dn>.<MN>.<yn>
-pl|yMMEEEE|<MN>.<yn> <Et>
+pl|yMMEEEE|<Et> <MN>.<yn>
 pl|yMMEEEEd|<Et>, <dn>.<MN>.<yn>
 pl|yMMM|<Mt> <yn>
 pl|yMMMd|<dn> <Mt> <yn>
-pl|yMMME|<Mt> <yn> <Et>
+pl|yMMME|<Et> <Mt> <yn>
 pl|yMMMEd|<Et>, <dn> <Mt> <yn>
-pl|yMMMEEEE|<Mt> <yn> <Et>
+pl|yMMMEEEE|<Et> <Mt> <yn>
 pl|yMMMEEEEd|<Et>, <dn> <Mt> <yn>
 pl|yMMMM|<Mt> <yn>
 pl|yMMMMd|<dn> <Mt> <yn>
-pl|yMMMME|<Mt> <yn> <Et>
+pl|yMMMME|<Et> <Mt> <yn>
 pl|yMMMMEd|<Et>, <dn> <Mt> <yn>
-pl|yMMMMEEEE|<Mt> <yn> <Et>
+pl|yMMMMEEEE|<Et> <Mt> <yn>
 pl|yMMMMEEEEd|<Et>, <dn> <Mt> <yn>
 pl|Gy|<yn> <Gt>
 pl|GyMMMd|<dn> <Mt> <yn> <Gt>
@@ -6865,11 +6864,11 @@ pl|hms|<hn>:<mN>:<sN> <at>
 pl|hmsz|<hn>:<mN>:<sN> <at> <zt>
 pl|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 pl|H|<hN>
-pl|Hz|<hN>h <zt>
-pl|Hzzzz|<hN>h <zt>
+pl|Hz|<hN> <zt>
+pl|Hzzzz|<hN> <zt>
 pl|Hs|<hN> (sekunda: <sn>)
-pl|Hsz|<hN>h <zt> (sekunda: <sn>)
-pl|Hszzzz|<hN>h <zt> (sekunda: <sn>)
+pl|Hsz|<hN> <zt> (sekunda: <sn>)
+pl|Hszzzz|<hN> <zt> (sekunda: <sn>)
 pl|Hm|<hN>:<mN>
 pl|Hmz|<hN>:<mN> <zt>
 pl|Hmzzzz|<hN>:<mN> <zt>
@@ -6931,57 +6930,57 @@ pt|EEEE|<Et>
 pt|EEEEd|<Et>, <dn>
 pt|M|<Mn>
 pt|Md|<dN>/<MN>
-pt|ME|<Mn> <Et>
+pt|ME|<Et>, <Mn>
 pt|MEd|<Et>, <dN>/<MN>
-pt|MEEEE|<Mn> <Et>
+pt|MEEEE|<Et>, <Mn>
 pt|MEEEEd|<Et>, <dN>/<MN>
 pt|MM|<MN>
 pt|MMd|<dn>/<MN>
 pt|MME|<Et> (mês: <MN>)
 pt|MMEd|<Et>, <dN>/<MN>
-pt|MMEEEE|<MN> <Et>
+pt|MMEEEE|<Et>, <MN>
 pt|MMEEEEd|<Et>, <dN>/<MN>
 pt|MMM|<Mt>
 pt|MMMd|<dn> de <Mt>
-pt|MMME|<Mt> <Et>
+pt|MMME|<Et>, <Mt>
 pt|MMMEd|<Et>, <dn> de <Mt>
-pt|MMMEEEE|<Mt> <Et>
+pt|MMMEEEE|<Et>, <Mt>
 pt|MMMEEEEd|<Et>, <dn> de <Mt>
 pt|MMMM|<Mt>
 pt|MMMMd|<dn> de <Mt>
 pt|MMMME|<Et> (mês: <Mt>)
 pt|MMMMEd|<Et>, <dn> de <Mt>
-pt|MMMMEEEE|<Mt> <Et>
+pt|MMMMEEEE|<Et>, <Mt>
 pt|MMMMEEEEd|<Et>, <dn> de <Mt>
 pt|y|<yn>
 pt|yd|<yn> (dia: <dn>)
-pt|yE|<yn> <Et>
+pt|yE|<Et>, <yn>
 pt|yEd|<yn> <Et>, <dn>
-pt|yEEEE|<yn> <Et>
+pt|yEEEE|<Et>, <yn>
 pt|yEEEEd|<yn> <Et>, <dn>
 pt|yM|<MN>/<yn>
 pt|yMd|<dN>/<MN>/<yn>
-pt|yME|<MN>/<yn> <Et>
+pt|yME|<Et>, <MN>/<yn>
 pt|yMEd|<Et>, <dN>/<MN>/<yn>
-pt|yMEEEE|<MN>/<yn> <Et>
+pt|yMEEEE|<Et>, <MN>/<yn>
 pt|yMEEEEd|<Et>, <dN>/<MN>/<yn>
 pt|yMM|<MN>/<yn>
 pt|yMMd|<dn>/<MN>/<yn>
-pt|yMME|<MN>/<yn> <Et>
+pt|yMME|<Et>, <MN>/<yn>
 pt|yMMEd|<Et>, <dN>/<MN>/<yn>
-pt|yMMEEEE|<MN>/<yn> <Et>
+pt|yMMEEEE|<Et>, <MN>/<yn>
 pt|yMMEEEEd|<Et>, <dN>/<MN>/<yn>
 pt|yMMM|<Mt> de <yn>
 pt|yMMMd|<dn> de <Mt> de <yn>
-pt|yMMME|<Mt> de <yn> <Et>
+pt|yMMME|<Et>, <Mt> de <yn>
 pt|yMMMEd|<Et>, <dn> de <Mt> de <yn>
-pt|yMMMEEEE|<Mt> de <yn> <Et>
+pt|yMMMEEEE|<Et>, <Mt> de <yn>
 pt|yMMMEEEEd|<Et>, <dn> de <Mt> de <yn>
 pt|yMMMM|<Mt> de <yn>
 pt|yMMMMd|<dn> de <Mt> de <yn>
-pt|yMMMME|<Mt> de <yn> <Et>
+pt|yMMMME|<Et>, <Mt> de <yn>
 pt|yMMMMEd|<Et>, <dn> de <Mt> de <yn>
-pt|yMMMMEEEE|<Mt> de <yn> <Et>
+pt|yMMMMEEEE|<Et>, <Mt> de <yn>
 pt|yMMMMEEEEd|<Et>, <dn> de <Mt> de <yn>
 pt|Gy|<yn> <Gt>
 pt|GyMMMd|<dn> de <Mt> de <yn> <Gt>
@@ -7075,57 +7074,57 @@ ro|EEEE|<Et>
 ro|EEEEd|<Et> <dn>
 ro|M|<Mn>
 ro|Md|<dN>.<MN>
-ro|ME|<Mn> <Et>
+ro|ME|<Et>, <Mn>
 ro|MEd|<Et>, <dN>.<MN>
-ro|MEEEE|<Mn> <Et>
+ro|MEEEE|<Et>, <Mn>
 ro|MEEEEd|<Et>, <dN>.<MN>
 ro|MM|<MN>
 ro|MMd|<dn>.<MN>
 ro|MME|<Et> (lună: <MN>)
 ro|MMEd|<Et>, <dN>.<MN>
-ro|MMEEEE|<MN> <Et>
+ro|MMEEEE|<Et>, <MN>
 ro|MMEEEEd|<Et>, <dN>.<MN>
 ro|MMM|<Mt>
 ro|MMMd|<dn> <Mt>
-ro|MMME|<Mt> <Et>
+ro|MMME|<Et>, <Mt>
 ro|MMMEd|<Et>, <dn> <Mt>
-ro|MMMEEEE|<Mt> <Et>
+ro|MMMEEEE|<Et>, <Mt>
 ro|MMMEEEEd|<Et>, <dn> <Mt>
 ro|MMMM|<Mt>
 ro|MMMMd|<dn> <Mt>
 ro|MMMME|<Et> (lună: <Mt>)
 ro|MMMMEd|<Et>, <dn> <Mt>
-ro|MMMMEEEE|<Mt> <Et>
+ro|MMMMEEEE|<Et>, <Mt>
 ro|MMMMEEEEd|<Et>, <dn> <Mt>
 ro|y|<yn>
 ro|yd|<yn> (zi: <dn>)
-ro|yE|<yn> <Et>
+ro|yE|<Et>, <yn>
 ro|yEd|<yn> <Et> <dn>
-ro|yEEEE|<yn> <Et>
+ro|yEEEE|<Et>, <yn>
 ro|yEEEEd|<yn> <Et> <dn>
 ro|yM|<MN>.<yn>
 ro|yMd|<dN>.<MN>.<yn>
-ro|yME|<MN>.<yn> <Et>
+ro|yME|<Et>, <MN>.<yn>
 ro|yMEd|<Et>, <dN>.<MN>.<yn>
-ro|yMEEEE|<MN>.<yn> <Et>
+ro|yMEEEE|<Et>, <MN>.<yn>
 ro|yMEEEEd|<Et>, <dN>.<MN>.<yn>
 ro|yMM|<MN>.<yn>
 ro|yMMd|<dn>.<MN>.<yn>
-ro|yMME|<MN>.<yn> <Et>
+ro|yMME|<Et>, <MN>.<yn>
 ro|yMMEd|<Et>, <dN>.<MN>.<yn>
-ro|yMMEEEE|<MN>.<yn> <Et>
+ro|yMMEEEE|<Et>, <MN>.<yn>
 ro|yMMEEEEd|<Et>, <dN>.<MN>.<yn>
 ro|yMMM|<Mt> <yn>
 ro|yMMMd|<dn> <Mt> <yn>
-ro|yMMME|<Mt> <yn> <Et>
+ro|yMMME|<Et>, <Mt> <yn>
 ro|yMMMEd|<Et>, <dn> <Mt> <yn>
-ro|yMMMEEEE|<Mt> <yn> <Et>
+ro|yMMMEEEE|<Et>, <Mt> <yn>
 ro|yMMMEEEEd|<Et>, <dn> <Mt> <yn>
 ro|yMMMM|<Mt> <yn>
 ro|yMMMMd|<dn> <Mt> <yn>
-ro|yMMMME|<Mt> <yn> <Et>
+ro|yMMMME|<Et>, <Mt> <yn>
 ro|yMMMMEd|<Et>, <dn> <Mt> <yn>
-ro|yMMMMEEEE|<Mt> <yn> <Et>
+ro|yMMMMEEEE|<Et>, <Mt> <yn>
 ro|yMMMMEEEEd|<Et>, <dn> <Mt> <yn>
 ro|Gy|<yn> <Gt>
 ro|GyMMMd|<dn> <Mt> <yn> <Gt>
@@ -7153,11 +7152,11 @@ ro|hms|<hn>:<mN>:<sN> <at>
 ro|hmsz|<hn>:<mN>:<sN> <at> <zt>
 ro|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 ro|H|<hN>
-ro|Hz|h <hN> <zt>
-ro|Hzzzz|h <hN> <zt>
+ro|Hz|<hN> <zt>
+ro|Hzzzz|<hN> <zt>
 ro|Hs|<hN> (secundă: <sn>)
-ro|Hsz|h <hN> <zt> (secundă: <sn>)
-ro|Hszzzz|h <hN> <zt> (secundă: <sn>)
+ro|Hsz|<hN> <zt> (secundă: <sn>)
+ro|Hszzzz|<hN> <zt> (secundă: <sn>)
 ro|Hm|<hN>:<mN>
 ro|Hmz|<hN>:<mN> <zt>
 ro|Hmzzzz|<hN>:<mN> <zt>
@@ -7219,57 +7218,57 @@ ru|EEEE|<Et>
 ru|EEEEd|<Et>, <dn>
 ru|M|<Mn>
 ru|Md|<dN>.<MN>
-ru|ME|<Mn> <Et>
+ru|ME|<Et>, <Mn>
 ru|MEd|<Et>, <dN>.<MN>
-ru|MEEEE|<Mn> <Et>
+ru|MEEEE|<Et>, <Mn>
 ru|MEEEEd|<Et>, <dN>.<MN>
 ru|MM|<MN>
 ru|MMd|<dn>.<MN>
 ru|MME|<Et> (месяц: <MN>)
 ru|MMEd|<Et>, <dN>.<MN>
-ru|MMEEEE|<MN> <Et>
+ru|MMEEEE|<Et>, <MN>
 ru|MMEEEEd|<Et>, <dN>.<MN>
 ru|MMM|<Mt>
 ru|MMMd|<dn> <Mt>
-ru|MMME|<Mt> <Et>
+ru|MMME|<Et>, <Mt>
 ru|MMMEd|<Et>, <dn> <Mt>
-ru|MMMEEEE|<Mt> <Et>
+ru|MMMEEEE|<Et>, <Mt>
 ru|MMMEEEEd|<Et>, <dn> <Mt>
 ru|MMMM|<Mt>
 ru|MMMMd|<dn> <Mt>
 ru|MMMME|<Et> (месяц: <Mt>)
 ru|MMMMEd|<Et>, <dn> <Mt>
-ru|MMMMEEEE|<Mt> <Et>
+ru|MMMMEEEE|<Et>, <Mt>
 ru|MMMMEEEEd|<Et>, <dn> <Mt>
 ru|y|<yn>
 ru|yd|<yn> (день: <dn>)
-ru|yE|<yn> <Et>
+ru|yE|<Et>, <yn>
 ru|yEd|<yn> <Et>, <dn>
-ru|yEEEE|<yn> <Et>
+ru|yEEEE|<Et>, <yn>
 ru|yEEEEd|<yn> <Et>, <dn>
 ru|yM|<MN>.<yn>
 ru|yMd|<dN>.<MN>.<yn>
-ru|yME|<MN>.<yn> <Et>
+ru|yME|<Et>, <MN>.<yn>
 ru|yMEd|<Et>, <dN>.<MN>.<yn>
-ru|yMEEEE|<MN>.<yn> <Et>
+ru|yMEEEE|<Et>, <MN>.<yn>
 ru|yMEEEEd|<Et>, <dN>.<MN>.<yn>
 ru|yMM|<MN>.<yn>
 ru|yMMd|<dn>.<MN>.<yn>
-ru|yMME|<MN>.<yn> <Et>
+ru|yMME|<Et>, <MN>.<yn>
 ru|yMMEd|<Et>, <dN>.<MN>.<yn>
-ru|yMMEEEE|<MN>.<yn> <Et>
+ru|yMMEEEE|<Et>, <MN>.<yn>
 ru|yMMEEEEd|<Et>, <dN>.<MN>.<yn>
 ru|yMMM|<Mt> <yn> г.
 ru|yMMMd|<dn> <Mt> <yn> г.
-ru|yMMME|<Mt> <yn> г. <Et>
+ru|yMMME|<Et>, <Mt> <yn> г.
 ru|yMMMEd|<Et>, <dn> <Mt> <yn> г.
-ru|yMMMEEEE|<Mt> <yn> г. <Et>
+ru|yMMMEEEE|<Et>, <Mt> <yn> г.
 ru|yMMMEEEEd|<Et>, <dn> <Mt> <yn> г.
 ru|yMMMM|<Mt> <yn> г.
 ru|yMMMMd|<dn> <Mt> <yn> г.
-ru|yMMMME|<Mt> <yn> г. <Et>
+ru|yMMMME|<Et>, <Mt> <yn> г.
 ru|yMMMMEd|<Et>, <dn> <Mt> <yn> г.
-ru|yMMMMEEEE|<Mt> <yn> г. <Et>
+ru|yMMMMEEEE|<Et>, <Mt> <yn> г.
 ru|yMMMMEEEEd|<Et>, <dn> <Mt> <yn> г.
 ru|Gy|<yn> г. <Gt>
 ru|GyMMMd|<dn> <Mt> <yn> г. <Gt>
@@ -7297,11 +7296,11 @@ ru|hms|<hn>:<mN>:<sN> <at>
 ru|hmsz|<hn>:<mN>:<sN> <at> <zt>
 ru|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 ru|H|<hn>
-ru|Hz|<hN> ч. <zt>
-ru|Hzzzz|<hN> ч. <zt>
+ru|Hz|<hN> <zt>
+ru|Hzzzz|<hN> <zt>
 ru|Hs|<hn> (секунда: <sn>)
-ru|Hsz|<hN> ч. <zt> (секунда: <sn>)
-ru|Hszzzz|<hN> ч. <zt> (секунда: <sn>)
+ru|Hsz|<hN> <zt> (секунда: <sn>)
+ru|Hszzzz|<hN> <zt> (секунда: <sn>)
 ru|Hm|<hN>:<mN>
 ru|Hmz|<hN>:<mN> <zt>
 ru|Hmzzzz|<hN>:<mN> <zt>
@@ -7363,61 +7362,61 @@ sk|EEEE|<Et>
 sk|EEEEd|<Et> <dn>.
 sk|M|<Mn>.
 sk|Md|<dn>. <Mn>.
-sk|ME|<Mn>. <Et>
+sk|ME|<Et>, <Mn>.
 sk|MEd|<Et> <dn>. <Mn>.
-sk|MEEEE|<Mn>. <Et>
+sk|MEEEE|<Et>, <Mn>.
 sk|MEEEEd|<Et> <dn>. <Mn>.
 sk|MM|<MN>.
 sk|MMd|<dn>. <MN>.
 sk|MME|<Et> (mesiac: <MN>.)
 sk|MMEd|<Et> <dn>. <MN>.
-sk|MMEEEE|<MN>. <Et>
+sk|MMEEEE|<Et>, <MN>.
 sk|MMEEEEd|<Et> <dn>. <MN>.
 sk|MMM|<Mt>
 sk|MMMd|<dn>. <Mn>.
-sk|MMME|<Mt> <Et>
+sk|MMME|<Et>, <Mt>
 sk|MMMEd|<Et> <dn>. <Mn>.
-sk|MMMEEEE|<Mt> <Et>
+sk|MMMEEEE|<Et>, <Mt>
 sk|MMMEEEEd|<Et> <dn>. <Mn>.
 sk|MMMM|<Mt>
 sk|MMMMd|<dn>. <Mt>
 sk|MMMME|<Et> (mesiac: <Mt>)
 sk|MMMMEd|<Et> <dn>. <Mt>
-sk|MMMMEEEE|<Mt> <Et>
+sk|MMMMEEEE|<Et>, <Mt>
 sk|MMMMEEEEd|<Et> <dn>. <Mt>
 sk|y|<yn>
 sk|yd|<yn> (deň: <dn>.)
-sk|yE|<yn> <Et>
+sk|yE|<Et>, <yn>
 sk|yEd|<yn> <Et> <dn>.
-sk|yEEEE|<yn> <Et>
+sk|yEEEE|<Et>, <yn>
 sk|yEEEEd|<yn> <Et> <dn>.
 sk|yM|<Mn>/<yn>
 sk|yMd|<dn>. <Mn>. <yn>
-sk|yME|<Mn>/<yn> <Et>
+sk|yME|<Et>, <Mn>/<yn>
 sk|yMEd|<Et> <dn>. <Mn>. <yn>
-sk|yMEEEE|<Mn>/<yn> <Et>
+sk|yMEEEE|<Et>, <Mn>/<yn>
 sk|yMEEEEd|<Et> <dn>. <Mn>. <yn>
 sk|yMM|<MN>/<yn>
 sk|yMMd|<dn>. <MN>. <yn>
-sk|yMME|<MN>/<yn> <Et>
+sk|yMME|<Et>, <MN>/<yn>
 sk|yMMEd|<Et> <dn>. <MN>. <yn>
-sk|yMMEEEE|<MN>/<yn> <Et>
+sk|yMMEEEE|<Et>, <MN>/<yn>
 sk|yMMEEEEd|<Et> <dn>. <MN>. <yn>
 sk|yMMM|<Mn>/<yn>
 sk|yMMMd|<dn>. <Mn>. <yn>
-sk|yMMME|<Mn>/<yn> <Et>
+sk|yMMME|<Et>, <Mn>/<yn>
 sk|yMMMEd|<Et> <dn>. <Mn>. <yn>
-sk|yMMMEEEE|<Mn>/<yn> <Et>
+sk|yMMMEEEE|<Et>, <Mn>/<yn>
 sk|yMMMEEEEd|<Et> <dn>. <Mt> <yn>
 sk|yMMMM|<Mt> <yn>
 sk|yMMMMd|<dn>. <Mt> <yn>
-sk|yMMMME|<Mt> <yn> <Et>
-sk|yMMMMEd|<Et> <dn>. <Mt> <yn>
-sk|yMMMMEEEE|<Mt> <yn> <Et>
+sk|yMMMME|<Et>, <Mt> <yn>
+sk|yMMMMEd|<Et>, <dn>. <Mt> <yn>
+sk|yMMMMEEEE|<Et>, <Mt> <yn>
 sk|yMMMMEEEEd|<Et> <dn>. <Mt> <yn>
 sk|Gy|<yn> <Gt>
 sk|GyMMMd|<dn>. <Mn>. <yn> <Gt>
-sk|GyMMMMEEEEd|<Et> <dn>. <Mn>. <yn> <Gt>
+sk|GyMMMMEEEEd|<Et>, <dn>. <Mt> <yn> <Gt>
 sk|GyMd|<dn>. <Mn>. <yn> <Gt>
 sk|s|<sn>
 sk|sz|<sn> <zt>
@@ -7441,11 +7440,11 @@ sk|hms|<hn>:<mN>:<sN> <at>
 sk|hmsz|<hn>:<mN>:<sN> <at> <zt>
 sk|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 sk|H|<hn>
-sk|Hz|<hN>h <zt>
-sk|Hzzzz|<hN>h <zt>
+sk|Hz|<hn> <zt>
+sk|Hzzzz|<hn> <zt>
 sk|Hs|<hn> (sekunda: <sn>)
-sk|Hsz|<hN>h <zt> (sekunda: <sn>)
-sk|Hszzzz|<hN>h <zt> (sekunda: <sn>)
+sk|Hsz|<hn> <zt> (sekunda: <sn>)
+sk|Hszzzz|<hn> <zt> (sekunda: <sn>)
 sk|Hm|<hn>:<mN>
 sk|Hmz|<hn>:<mN> <zt>
 sk|Hmzzzz|<hn>:<mN> <zt>
@@ -7507,71 +7506,71 @@ sl|EEEE|<Et>
 sl|EEEEd|<Et>, <dn>.
 sl|M|<Mn>
 sl|Md|<dn>. <Mn>.
-sl|ME|<Mn> <Et>
+sl|ME|<Et>, <Mn>
 sl|MEd|<Et>, <dn>. <Mn>.
-sl|MEEEE|<Mn> <Et>
+sl|MEEEE|<Et>, <Mn>
 sl|MEEEEd|<Et>, <dn>. <Mn>.
 sl|MM|<MN>
 sl|MMd|<dn>. <MN>.
 sl|MME|<Et> (mesec: <MN>)
 sl|MMEd|<Et>, <dn>. <MN>.
-sl|MMEEEE|<MN> <Et>
+sl|MMEEEE|<Et>, <MN>
 sl|MMEEEEd|<Et>, <dn>. <MN>.
 sl|MMM|<Mt>
 sl|MMMd|<dn>. <Mt>
-sl|MMME|<Mt> <Et>
+sl|MMME|<Et>, <Mt>
 sl|MMMEd|<Et>, <dn>. <Mt>
-sl|MMMEEEE|<Mt> <Et>
+sl|MMMEEEE|<Et>, <Mt>
 sl|MMMEEEEd|<Et>, <dn>. <Mt>
 sl|MMMM|<Mt>
 sl|MMMMd|<dn>. <Mt>
 sl|MMMME|<Et> (mesec: <Mt>)
 sl|MMMMEd|<Et>, <dn>. <Mt>
-sl|MMMMEEEE|<Mt> <Et>
+sl|MMMMEEEE|<Et>, <Mt>
 sl|MMMMEEEEd|<Et>, <dn>. <Mt>
 sl|y|<yn>
 sl|yd|<yn> (dan: <dn>.)
-sl|yE|<yn> <Et>
+sl|yE|<Et>, <yn>
 sl|yEd|<yn> <Et>, <dn>.
-sl|yEEEE|<yn> <Et>
+sl|yEEEE|<Et>, <yn>
 sl|yEEEEd|<yn> <Et>, <dn>.
 sl|yM|<Mn>/<yn>
 sl|yMd|<dn>. <Mn>. <yn>
-sl|yME|<Mn>/<yn> <Et>
+sl|yME|<Et>, <Mn>/<yn>
 sl|yMEd|<Et>, <dn>. <Mn>. <yn>
-sl|yMEEEE|<Mn>/<yn> <Et>
+sl|yMEEEE|<Et>, <Mn>/<yn>
 sl|yMEEEEd|<Et>, <dn>. <Mn>. <yn>
 sl|yMM|<MN>/<yn>
 sl|yMMd|<dn>. <MN>. <yn>
-sl|yMME|<MN>/<yn> <Et>
+sl|yMME|<Et>, <MN>/<yn>
 sl|yMMEd|<Et>, <dn>. <MN>. <yn>
-sl|yMMEEEE|<MN>/<yn> <Et>
+sl|yMMEEEE|<Et>, <MN>/<yn>
 sl|yMMEEEEd|<Et>, <dn>. <MN>. <yn>
 sl|yMMM|<Mt> <yn>
 sl|yMMMd|<dn>. <Mt> <yn>
-sl|yMMME|<Mt> <yn> <Et>
+sl|yMMME|<Et>, <Mt> <yn>
 sl|yMMMEd|<Et>, <dn>. <Mt> <yn>
-sl|yMMMEEEE|<Mt> <yn> <Et>
+sl|yMMMEEEE|<Et>, <Mt> <yn>
 sl|yMMMEEEEd|<Et>, <dn>. <Mt> <yn>
 sl|yMMMM|<Mt> <yn>
 sl|yMMMMd|<dn>. <Mt> <yn>
-sl|yMMMME|<Mt> <yn> <Et>
+sl|yMMMME|<Et>, <Mt> <yn>
 sl|yMMMMEd|<Et>, <dn>. <Mt> <yn>
-sl|yMMMMEEEE|<Mt> <yn> <Et>
+sl|yMMMMEEEE|<Et>, <Mt> <yn>
 sl|yMMMMEEEEd|<Et>, <dn>. <Mt> <yn>
 sl|Gy|<yn> <Gt>
 sl|GyMMMd|<dn>. <Mt> <yn> <Gt>
 sl|GyMMMMEEEEd|<Et>, <dn>. <Mt> <yn> <Gt>
 sl|GyMd|<dn>. <Mn>. <yn> <Gt>
 sl|s|<sn>
-sl|sz|<sn> <zt>
-sl|szzzz|<sn> <zt>
+sl|sz|<sn> (<zt>)
+sl|szzzz|<sn> (<zt>)
 sl|m|<mn>
-sl|mz|<mn> <zt>
-sl|mzzzz|<mn> <zt>
+sl|mz|<mn> (<zt>)
+sl|mzzzz|<mn> (<zt>)
 sl|ms|<mN>:<sN>
-sl|msz|<mN>:<sN> <zt>
-sl|mszzzz|<mN>:<sN> <zt>
+sl|msz|<mN>:<sN> (<zt>)
+sl|mszzzz|<mN>:<sN> (<zt>)
 sl|h|<hn> <at>
 sl|hz|<hn> <at> <zt>
 sl|hzzzz|<hn> <at> <zt>
@@ -7585,11 +7584,11 @@ sl|hms|<hn>:<mN>:<sN> <at>
 sl|hmsz|<hn>:<mN>:<sN> <at> <zt>
 sl|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 sl|H|<hN>
-sl|Hz|<hN>h <zt>
-sl|Hzzzz|<hN>h <zt>
+sl|Hz|<hN> <zt>
+sl|Hzzzz|<hN> <zt>
 sl|Hs|<hN> (sekunda: <sn>)
-sl|Hsz|<hN>h <zt> (sekunda: <sn>)
-sl|Hszzzz|<hN>h <zt> (sekunda: <sn>)
+sl|Hsz|<hN> <zt> (sekunda: <sn>)
+sl|Hszzzz|<hN> <zt> (sekunda: <sn>)
 sl|Hm|<hN>:<mN>
 sl|Hmz|<hN>:<mN> <zt>
 sl|Hmzzzz|<hN>:<mN> <zt>
@@ -7651,57 +7650,57 @@ sq|EEEE|<Et>
 sq|EEEEd|<Et>, <dn>
 sq|M|<Mn>
 sq|Md|<dn>.<Mn>
-sq|ME|<Mn> <Et>
+sq|ME|<Et>, <Mn>
 sq|MEd|<Et>, <dn>.<Mn>
-sq|MEEEE|<Mn> <Et>
+sq|MEEEE|<Et>, <Mn>
 sq|MEEEEd|<Et>, <dn>.<Mn>
 sq|MM|<MN>
 sq|MMd|<dn>.<Mn>
 sq|MME|<Et> (muaj: <MN>)
 sq|MMEd|<Et>, <dn>.<MN>
-sq|MMEEEE|<MN> <Et>
+sq|MMEEEE|<Et>, <MN>
 sq|MMEEEEd|<Et>, <dn>.<MN>
 sq|MMM|<Mt>
 sq|MMMd|<dn> <Mt>
-sq|MMME|<Mt> <Et>
+sq|MMME|<Et>, <Mt>
 sq|MMMEd|<Et>, <dn> <Mt>
-sq|MMMEEEE|<Mt> <Et>
+sq|MMMEEEE|<Et>, <Mt>
 sq|MMMEEEEd|<Et>, <dn> <Mt>
 sq|MMMM|<Mt>
 sq|MMMMd|<dn> <Mt>
 sq|MMMME|<Et> (muaj: <Mt>)
 sq|MMMMEd|<Et>, <dn> <Mt>
-sq|MMMMEEEE|<Mt> <Et>
+sq|MMMMEEEE|<Et>, <Mt>
 sq|MMMMEEEEd|<Et>, <dn> <Mt>
 sq|y|<yn>
 sq|yd|<yn> (ditë: <dn>)
-sq|yE|<yn> <Et>
+sq|yE|<Et>, <yn>
 sq|yEd|<yn> <Et>, <dn>
-sq|yEEEE|<yn> <Et>
+sq|yEEEE|<Et>, <yn>
 sq|yEEEEd|<yn> <Et>, <dn>
 sq|yM|<Mn>.<yn>
 sq|yMd|<dn>.<Mn>.<yn>
-sq|yME|<Mn>.<yn> <Et>
+sq|yME|<Et>, <Mn>.<yn>
 sq|yMEd|<Et>, <dn>.<Mn>.<yn>
-sq|yMEEEE|<Mn>.<yn> <Et>
+sq|yMEEEE|<Et>, <Mn>.<yn>
 sq|yMEEEEd|<Et>, <dn>.<Mn>.<yn>
 sq|yMM|<MN>.<yn>
 sq|yMMd|<dn>.<MN>.<yn>
-sq|yMME|<MN>.<yn> <Et>
+sq|yMME|<Et>, <MN>.<yn>
 sq|yMMEd|<Et>, <dn>.<MN>.<yn>
-sq|yMMEEEE|<MN>.<yn> <Et>
+sq|yMMEEEE|<Et>, <MN>.<yn>
 sq|yMMEEEEd|<Et>, <dn>.<MN>.<yn>
 sq|yMMM|<Mt> <yn>
 sq|yMMMd|<dn> <Mt> <yn>
-sq|yMMME|<Mt> <yn> <Et>
+sq|yMMME|<Et>, <Mt> <yn>
 sq|yMMMEd|<Et>, <dn> <Mt> <yn>
-sq|yMMMEEEE|<Mt> <yn> <Et>
+sq|yMMMEEEE|<Et>, <Mt> <yn>
 sq|yMMMEEEEd|<Et>, <dn> <Mt> <yn>
 sq|yMMMM|<Mt> <yn>
 sq|yMMMMd|<dn> <Mt> <yn>
-sq|yMMMME|<Mt> <yn> <Et>
+sq|yMMMME|<Et>, <Mt> <yn>
 sq|yMMMMEd|<Et>, <dn> <Mt> <yn>
-sq|yMMMMEEEE|<Mt> <yn> <Et>
+sq|yMMMMEEEE|<Et>, <Mt> <yn>
 sq|yMMMMEEEEd|<Et>, <dn> <Mt> <yn>
 sq|Gy|<yn> <Gt>
 sq|GyMMMd|<dn> <Mt> <yn> <Gt>
@@ -7770,18 +7769,18 @@ sq|dHm|<dn>, <hN>:<mN>
 sq|dhmz|<dn>, <hn>:<mN> <at>, <zt>
 sq|dHms|<dn>, <hN>:<mN>:<sN>
 sq|dHmzzzz|<dn>, <hN>:<mN>, <zt>
-sq|MMMMdh|<dn> <Mt> në <hn> <at>
-sq|MMMMdhm|<dn> <Mt> në <hn>:<mN> <at>
-sq|MMMMdHm|<dn> <Mt> në <hN>:<mN>
-sq|MMMMdhmz|<dn> <Mt> në <hn>:<mN> <at>, <zt>
-sq|MMMMdHms|<dn> <Mt> në <hN>:<mN>:<sN>
-sq|MMMMdHmzzzz|<dn> <Mt> në <hN>:<mN>, <zt>
-sq|yMMMMEEEEdh|<Et>, <dn> <Mt> <yn> në <hn> <at>
-sq|yMMMMEEEEdhm|<Et>, <dn> <Mt> <yn> në <hn>:<mN> <at>
-sq|yMMMMEEEEdHm|<Et>, <dn> <Mt> <yn> në <hN>:<mN>
-sq|yMMMMEEEEdhmz|<Et>, <dn> <Mt> <yn> në <hn>:<mN> <at>, <zt>
-sq|yMMMMEEEEdHms|<Et>, <dn> <Mt> <yn> në <hN>:<mN>:<sN>
-sq|yMMMMEEEEdHmzzzz|<Et>, <dn> <Mt> <yn> në <hN>:<mN>, <zt>
+sq|MMMMdh|<dn> <Mt>, <hn> <at>
+sq|MMMMdhm|<dn> <Mt>, <hn>:<mN> <at>
+sq|MMMMdHm|<dn> <Mt>, <hN>:<mN>
+sq|MMMMdhmz|<dn> <Mt>, <hn>:<mN> <at>, <zt>
+sq|MMMMdHms|<dn> <Mt>, <hN>:<mN>:<sN>
+sq|MMMMdHmzzzz|<dn> <Mt>, <hN>:<mN>, <zt>
+sq|yMMMMEEEEdh|<Et>, <dn> <Mt> <yn>, <hn> <at>
+sq|yMMMMEEEEdhm|<Et>, <dn> <Mt> <yn>, <hn>:<mN> <at>
+sq|yMMMMEEEEdHm|<Et>, <dn> <Mt> <yn>, <hN>:<mN>
+sq|yMMMMEEEEdhmz|<Et>, <dn> <Mt> <yn>, <hn>:<mN> <at>, <zt>
+sq|yMMMMEEEEdHms|<Et>, <dn> <Mt> <yn>, <hN>:<mN>:<sN>
+sq|yMMMMEEEEdHmzzzz|<Et>, <dn> <Mt> <yn>, <hN>:<mN>, <zt>
 sq|EEEEdh|<Et>, <dn>, <hn> <at>
 sq|EEEEdhm|<Et>, <dn>, <hn>:<mN> <at>
 sq|EEEEdHm|<Et>, <dn>, <hN>:<mN>
@@ -7793,64 +7792,64 @@ sr|E|<Et>
 sr|Ed|<Et> <dn>.
 sr|EEEE|<Et>
 sr|EEEEd|<Et> <dn>.
-sr|M|<Mn>
+sr|M|<Mn>.
 sr|Md|<dn>. <Mn>.
-sr|ME|<Mn> <Et>
-sr|MEd|<Et>, <dn>. <Mn>.
-sr|MEEEE|<Mn> <Et>
-sr|MEEEEd|<Et>, <dn>. <Mn>.
-sr|MM|<MN>
-sr|MMd|<dn>.<MN>.
-sr|MME|<Et> (месец: <MN>)
-sr|MMEd|<Et>, <dn>. <MN>.
-sr|MMEEEE|<MN> <Et>
-sr|MMEEEEd|<Et>, <dn>. <MN>.
+sr|ME|<Et> <Mn>.
+sr|MEd|<Et> <dn>. <Mn>.
+sr|MEEEE|<Et> <Mn>.
+sr|MEEEEd|<Et> <dn>. <Mn>.
+sr|MM|<MN>.
+sr|MMd|<dn>.<Mn>.
+sr|MME|<Et> (месец: <MN>.)
+sr|MMEd|<Et> <dn>. <MN>.
+sr|MMEEEE|<Et> <MN>.
+sr|MMEEEEd|<Et> <dn>. <MN>.
 sr|MMM|<Mt>
 sr|MMMd|<dn>. <Mt>
-sr|MMME|<Mt> <Et>
+sr|MMME|<Et> <Mt>
 sr|MMMEd|<Et> <dn>. <Mt>
-sr|MMMEEEE|<Mt> <Et>
+sr|MMMEEEE|<Et> <Mt>
 sr|MMMEEEEd|<Et> <dn>. <Mt>
 sr|MMMM|<Mt>
 sr|MMMMd|<dn>. <Mt>
 sr|MMMME|<Et> (месец: <Mt>)
-sr|MMMMEd|<Et>, <dn>. <Mt>
-sr|MMMMEEEE|<Mt> <Et>
-sr|MMMMEEEEd|<Et>, <dn>. <Mt>
+sr|MMMMEd|<Et> <dn>. <Mt>
+sr|MMMMEEEE|<Et> <Mt>
+sr|MMMMEEEEd|<Et> <dn>. <Mt>
 sr|y|<yn>.
 sr|yd|<yn>. (дан: <dn>)
-sr|yE|<yn>. <Et>
+sr|yE|<Et> <yn>.
 sr|yEd|<yn>. <Et> <dn>.
-sr|yEEEE|<yn>. <Et>
+sr|yEEEE|<Et> <yn>.
 sr|yEEEEd|<yn>. <Et> <dn>.
 sr|yM|<Mn>. <yn>.
 sr|yMd|<dn>. <Mn>. <yn>.
-sr|yME|<Mn>. <yn>. <Et>
+sr|yME|<Et> <Mn>. <yn>.
 sr|yMEd|<Et>, <dn>. <Mn>. <yn>.
-sr|yMEEEE|<Mn>. <yn>. <Et>
+sr|yMEEEE|<Et> <Mn>. <yn>.
 sr|yMEEEEd|<Et>, <dn>. <Mn>. <yn>.
 sr|yMM|<MN>.<yn>.
 sr|yMMd|<dn>. <MN>. <yn>.
-sr|yMME|<MN>.<yn>. <Et>
+sr|yMME|<Et> <MN>.<yn>.
 sr|yMMEd|<Et>, <dn>. <MN>. <yn>.
-sr|yMMEEEE|<MN>.<yn>. <Et>
+sr|yMMEEEE|<Et> <MN>.<yn>.
 sr|yMMEEEEd|<Et>, <dn>. <MN>. <yn>.
 sr|yMMM|<Mt> <yn>.
 sr|yMMMd|<dn>. <Mt> <yn>.
-sr|yMMME|<Mt> <yn>. <Et>
+sr|yMMME|<Et> <Mt> <yn>.
 sr|yMMMEd|<Et>, <dn>. <Mt> <yn>.
-sr|yMMMEEEE|<Mt> <yn>. <Et>
+sr|yMMMEEEE|<Et> <Mt> <yn>.
 sr|yMMMEEEEd|<Et>, <dn>. <Mt> <yn>.
 sr|yMMMM|<Mt> <yn>.
 sr|yMMMMd|<dn>. <Mt> <yn>.
-sr|yMMMME|<Mt> <yn>. <Et>
-sr|yMMMMEd|<Et>, <dn>. <Mt> <yn>.
-sr|yMMMMEEEE|<Mt> <yn>. <Et>
+sr|yMMMME|<Et> <Mt> <yn>.
+sr|yMMMMEd|<Et> <dn>. <Mt> <yn>.
+sr|yMMMMEEEE|<Et> <Mt> <yn>.
 sr|yMMMMEEEEd|<Et>, <dn>. <Mt> <yn>.
 sr|Gy|<yn>. <Gt>
 sr|GyMMMd|<dn>. <Mt> <yn>. <Gt>
-sr|GyMMMMEEEEd|<Et>, <dn>. <Mt> <yn>. <Gt>
-sr|GyMd|<dn>.<MN>.<yn>. <Gt>
+sr|GyMMMMEEEEd|<Et> <dn>. <Mt> <yn>. <Gt>
+sr|GyMd|<dn>.<Mn>.<yn>. <Gt>
 sr|s|<sn>
 sr|sz|<sn> <zt>
 sr|szzzz|<sn> <zt>
@@ -7873,11 +7872,11 @@ sr|hms|<hn>:<mN>:<sN> <at>
 sr|hmsz|<hn>:<mN>:<sN> <at> <zt>
 sr|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 sr|H|<hN>
-sr|Hz|<hN> h <zt>
-sr|Hzzzz|<hN> h <zt>
+sr|Hz|<hN> <zt>
+sr|Hzzzz|<hN> <zt>
 sr|Hs|<hN> (секунд: <sn>)
-sr|Hsz|<hN> h <zt> (секунд: <sn>)
-sr|Hszzzz|<hN> h <zt> (секунд: <sn>)
+sr|Hsz|<hN> <zt> (секунд: <sn>)
+sr|Hszzzz|<hN> <zt> (секунд: <sn>)
 sr|Hm|<hN>:<mN>
 sr|Hmz|<hN>:<mN> <zt>
 sr|Hmzzzz|<hN>:<mN> <zt>
@@ -7939,57 +7938,57 @@ sv|EEEE|<Et>
 sv|EEEEd|<Et> <dn>
 sv|M|<Mn>
 sv|Md|<dn>/<Mn>
-sv|ME|<Mn> <Et>
+sv|ME|<Et> <Mn>
 sv|MEd|<Et> <dn>/<Mn>
-sv|MEEEE|<Mn> <Et>
+sv|MEEEE|<Et> <Mn>
 sv|MEEEEd|<Et> <dn>/<Mn>
 sv|MM|<MN>
 sv|MMd|<dn>/<Mn>
 sv|MME|<Et> (månad: <MN>)
 sv|MMEd|<Et> <dn>/<MN>
-sv|MMEEEE|<MN> <Et>
+sv|MMEEEE|<Et> <MN>
 sv|MMEEEEd|<Et> <dn>/<MN>
 sv|MMM|<Mt>
 sv|MMMd|<dn> <Mt>
-sv|MMME|<Mt> <Et>
+sv|MMME|<Et> <Mt>
 sv|MMMEd|<Et> <dn> <Mt>
-sv|MMMEEEE|<Mt> <Et>
+sv|MMMEEEE|<Et> <Mt>
 sv|MMMEEEEd|<Et> <dn> <Mt>
 sv|MMMM|<Mt>
 sv|MMMMd|<dn> <Mt>
 sv|MMMME|<Et> (månad: <Mt>)
 sv|MMMMEd|<Et> <dn> <Mt>
-sv|MMMMEEEE|<Mt> <Et>
+sv|MMMMEEEE|<Et> <Mt>
 sv|MMMMEEEEd|<Et> <dn> <Mt>
 sv|y|<yn>
 sv|yd|<yn> (dag: <dn>)
-sv|yE|<yn> <Et>
+sv|yE|<Et> <yn>
 sv|yEd|<yn> <Et> <dn>
-sv|yEEEE|<yn> <Et>
+sv|yEEEE|<Et> <yn>
 sv|yEEEEd|<yn> <Et> <dn>
 sv|yM|<yn>-<MN>
 sv|yMd|<yn>-<MN>-<dN>
-sv|yME|<yn>-<MN> <Et>
+sv|yME|<Et> <yn>-<MN>
 sv|yMEd|<Et>, <yn>-<MN>-<dN>
-sv|yMEEEE|<yn>-<MN> <Et>
+sv|yMEEEE|<Et> <yn>-<MN>
 sv|yMEEEEd|<Et>, <yn>-<MN>-<dN>
 sv|yMM|<yn>-<MN>
 sv|yMMd|<yn>-<MN>-<dn>
-sv|yMME|<yn>-<MN> <Et>
+sv|yMME|<Et> <yn>-<MN>
 sv|yMMEd|<Et>, <yn>-<MN>-<dN>
-sv|yMMEEEE|<yn>-<MN> <Et>
+sv|yMMEEEE|<Et> <yn>-<MN>
 sv|yMMEEEEd|<Et>, <yn>-<MN>-<dN>
 sv|yMMM|<Mt> <yn>
 sv|yMMMd|<dn> <Mt> <yn>
-sv|yMMME|<Mt> <yn> <Et>
+sv|yMMME|<Et> <Mt> <yn>
 sv|yMMMEd|<Et> <dn> <Mt> <yn>
-sv|yMMMEEEE|<Mt> <yn> <Et>
+sv|yMMMEEEE|<Et> <Mt> <yn>
 sv|yMMMEEEEd|<Et> <dn> <Mt> <yn>
 sv|yMMMM|<Mt> <yn>
 sv|yMMMMd|<dn> <Mt> <yn>
-sv|yMMMME|<Mt> <yn> <Et>
+sv|yMMMME|<Et> <Mt> <yn>
 sv|yMMMMEd|<Et> <dn> <Mt> <yn>
-sv|yMMMMEEEE|<Mt> <yn> <Et>
+sv|yMMMMEEEE|<Et> <Mt> <yn>
 sv|yMMMMEEEEd|<Et> <dn> <Mt> <yn>
 sv|Gy|<yn> <Gt>
 sv|GyMMMd|<dn> <Mt> <yn> <Gt>
@@ -8017,11 +8016,11 @@ sv|hms|<hn>:<mN>:<sN> <at>
 sv|hmsz|<hn>:<mN>:<sN> <at> <zt>
 sv|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 sv|H|<hN>
-sv|Hz|<hN>h <zt>
-sv|Hzzzz|<hN>h <zt>
+sv|Hz|<hN> <zt>
+sv|Hzzzz|<hN> <zt>
 sv|Hs|<hN> (sekund: <sn>)
-sv|Hsz|<hN>h <zt> (sekund: <sn>)
-sv|Hszzzz|<hN>h <zt> (sekund: <sn>)
+sv|Hsz|<hN> <zt> (sekund: <sn>)
+sv|Hszzzz|<hN> <zt> (sekund: <sn>)
 sv|Hm|<hN>:<mN>
 sv|Hmz|<hN>:<mN> <zt>
 sv|Hmzzzz|<hN>:<mN> <zt>
@@ -8083,57 +8082,57 @@ sw|EEEE|<Et>
 sw|EEEEd|<Et> <dn>
 sw|M|<Mn>
 sw|Md|<dn>/<Mn>
-sw|ME|<Mn> <Et>
+sw|ME|<Et> <Mn>
 sw|MEd|<Et>, <dn>/<Mn>
-sw|MEEEE|<Mn> <Et>
+sw|MEEEE|<Et> <Mn>
 sw|MEEEEd|<Et>, <dn>/<Mn>
 sw|MM|<MN>
 sw|MMd|<dn>/<MN>
 sw|MME|<Et> (mwezi: <MN>)
 sw|MMEd|<Et>, <dn>/<MN>
-sw|MMEEEE|<MN> <Et>
+sw|MMEEEE|<Et> <MN>
 sw|MMEEEEd|<Et>, <dn>/<MN>
 sw|MMM|<Mt>
 sw|MMMd|<dn> <Mt>
-sw|MMME|<Mt> <Et>
+sw|MMME|<Et> <Mt>
 sw|MMMEd|<Et>, <dn> <Mt>
-sw|MMMEEEE|<Mt> <Et>
+sw|MMMEEEE|<Et> <Mt>
 sw|MMMEEEEd|<Et>, <dn> <Mt>
 sw|MMMM|<Mt>
 sw|MMMMd|<dn> <Mt>
 sw|MMMME|<Et> (mwezi: <Mt>)
 sw|MMMMEd|<Et>, <dn> <Mt>
-sw|MMMMEEEE|<Mt> <Et>
+sw|MMMMEEEE|<Et> <Mt>
 sw|MMMMEEEEd|<Et>, <dn> <Mt>
 sw|y|<yn>
 sw|yd|<yn> (siku: <dn>)
-sw|yE|<yn> <Et>
+sw|yE|<Et> <yn>
 sw|yEd|<yn> <Et> <dn>
-sw|yEEEE|<yn> <Et>
+sw|yEEEE|<Et> <yn>
 sw|yEEEEd|<yn> <Et> <dn>
 sw|yM|<Mn>/<yn>
 sw|yMd|<dn>/<Mn>/<yn>
-sw|yME|<Mn>/<yn> <Et>
+sw|yME|<Et> <Mn>/<yn>
 sw|yMEd|<Et>, <dn>/<Mn>/<yn>
-sw|yMEEEE|<Mn>/<yn> <Et>
+sw|yMEEEE|<Et> <Mn>/<yn>
 sw|yMEEEEd|<Et>, <dn>/<Mn>/<yn>
 sw|yMM|<MN>/<yn>
 sw|yMMd|<dn>/<MN>/<yn>
-sw|yMME|<MN>/<yn> <Et>
+sw|yMME|<Et> <MN>/<yn>
 sw|yMMEd|<Et>, <dn>/<MN>/<yn>
-sw|yMMEEEE|<MN>/<yn> <Et>
+sw|yMMEEEE|<Et> <MN>/<yn>
 sw|yMMEEEEd|<Et>, <dn>/<MN>/<yn>
 sw|yMMM|<Mt> <yn>
 sw|yMMMd|<dn> <Mt> <yn>
-sw|yMMME|<Mt> <yn> <Et>
+sw|yMMME|<Et> <Mt> <yn>
 sw|yMMMEd|<Et>, <dn> <Mt> <yn>
-sw|yMMMEEEE|<Mt> <yn> <Et>
+sw|yMMMEEEE|<Et> <Mt> <yn>
 sw|yMMMEEEEd|<Et>, <dn> <Mt> <yn>
 sw|yMMMM|<Mt> <yn>
 sw|yMMMMd|<dn> <Mt> <yn>
-sw|yMMMME|<Mt> <yn> <Et>
-sw|yMMMMEd|<Et>, <dn> <Mt> <yn>
-sw|yMMMMEEEE|<Mt> <yn> <Et>
+sw|yMMMME|<Et> <Mt> <yn>
+sw|yMMMMEd|<Et> <dn>, <Mt> <yn>
+sw|yMMMMEEEE|<Et> <Mt> <yn>
 sw|yMMMMEEEEd|<Et>, <dn> <Mt> <yn>
 sw|Gy|<yn> <Gt>
 sw|GyMMMd|<dn> <Mt> <yn> <Gt>
@@ -8161,11 +8160,11 @@ sw|hms|<hn>:<mN>:<sN> <at>
 sw|hmsz|<hn>:<mN>:<sN> <at> <zt>
 sw|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 sw|H|<hN>
-sw|Hz|<hN>h <zt>
-sw|Hzzzz|<hN>h <zt>
+sw|Hz|<hN> <zt>
+sw|Hzzzz|<hN> <zt>
 sw|Hs|<hN> (sekunde: <sn>)
-sw|Hsz|<hN>h <zt> (sekunde: <sn>)
-sw|Hszzzz|<hN>h <zt> (sekunde: <sn>)
+sw|Hsz|<hN> <zt> (sekunde: <sn>)
+sw|Hszzzz|<hN> <zt> (sekunde: <sn>)
 sw|Hm|<hN>:<mN>
 sw|Hmz|<hN>:<mN> <zt>
 sw|Hmzzzz|<hN>:<mN> <zt>
@@ -8227,57 +8226,57 @@ th|EEEE|<Et>
 th|EEEEd|<Et> <dn>
 th|M|<Mn>
 th|Md|<dn>/<Mn>
-th|ME|<Mn> <Et>
+th|ME|<Et>ที่ <Mn>
 th|MEd|<Et> <dn>/<Mn>
-th|MEEEE|<Mn> <Et>
+th|MEEEE|<Et>ที่ <Mn>
 th|MEEEEd|<Et> <dn>/<Mn>
 th|MM|<MN>
 th|MMd|<dn>/<MN>
 th|MME|<Et> (เดือน: <MN>)
 th|MMEd|<Et> <dn>/<MN>
-th|MMEEEE|<MN> <Et>
+th|MMEEEE|<Et>ที่ <MN>
 th|MMEEEEd|<Et> <dn>/<MN>
 th|MMM|<Mt>
 th|MMMd|<dn> <Mt>
-th|MMME|<Mt> <Et>
+th|MMME|<Et>ที่ <Mt>
 th|MMMEd|<Et> <dn> <Mt>
-th|MMMEEEE|<Mt> <Et>
+th|MMMEEEE|<Et>ที่ <Mt>
 th|MMMEEEEd|<Et>ที่ <dn> <Mt>
 th|MMMM|<Mt>
 th|MMMMd|<dn> <Mt>
 th|MMMME|<Et> (เดือน: <Mt>)
 th|MMMMEd|<Et> <dn> <Mt>
-th|MMMMEEEE|<Mt> <Et>
+th|MMMMEEEE|<Et>ที่ <Mt>
 th|MMMMEEEEd|<Et>ที่ <dn> <Mt>
 th|y|<yn>
 th|yd|<yn> (วัน: <dn>)
-th|yE|<yn> <Et>
+th|yE|<Et>ที่ <yn>
 th|yEd|<yn> <Et> <dn>
-th|yEEEE|<yn> <Et>
+th|yEEEE|<Et>ที่ <yn>
 th|yEEEEd|<yn> <Et> <dn>
 th|yM|<Mn>/<yn>
 th|yMd|<dn>/<Mn>/<yn>
-th|yME|<Mn>/<yn> <Et>
+th|yME|<Et>ที่ <Mn>/<yn>
 th|yMEd|<Et> <dn>/<Mn>/<yn>
-th|yMEEEE|<Mn>/<yn> <Et>
+th|yMEEEE|<Et>ที่ <Mn>/<yn>
 th|yMEEEEd|<Et> <dn>/<Mn>/<yn>
 th|yMM|<MN>/<yn>
 th|yMMd|<dn>/<MN>/<yn>
-th|yMME|<MN>/<yn> <Et>
+th|yMME|<Et>ที่ <MN>/<yn>
 th|yMMEd|<Et> <dn>/<MN>/<yn>
-th|yMMEEEE|<MN>/<yn> <Et>
+th|yMMEEEE|<Et>ที่ <MN>/<yn>
 th|yMMEEEEd|<Et> <dn>/<MN>/<yn>
 th|yMMM|<Mt> <yn>
 th|yMMMd|<dn> <Mt> <yn>
-th|yMMME|<Mt> <yn> <Et>
+th|yMMME|<Et>ที่ <Mt> <yn>
 th|yMMMEd|<Et> <dn> <Mt> <yn>
-th|yMMMEEEE|<Mt> <yn> <Et>
+th|yMMMEEEE|<Et>ที่ <Mt> <yn>
 th|yMMMEEEEd|<Et>ที่ <dn> <Mt> <yn>
 th|yMMMM|<Mt> <yn>
 th|yMMMMd|<dn> <Mt> <yn>
-th|yMMMME|<Mt> <yn> <Et>
+th|yMMMME|<Et>ที่ <Mt> <yn>
 th|yMMMMEd|<Et> <dn> <Mt> <yn>
-th|yMMMMEEEE|<Mt> <yn> <Et>
+th|yMMMMEEEE|<Et>ที่ <Mt> <yn>
 th|yMMMMEEEEd|<Et>ที่ <dn> <Mt> <yn>
 th|Gy|<Gt> <yn>
 th|GyMMMd|<dn> <Mt> <Gt> <yn>
@@ -8299,17 +8298,17 @@ th|hs|<hn> <at> (วินาที: <sn>)
 th|hsz|<hn> <at> <zt> (วินาที: <sn>)
 th|hszzzz|<hn> <at> <zt> (วินาที: <sn>)
 th|hm|<hn>:<mN> <at>
-th|hmz|<hn>:<mN> น. <at> <zt>
-th|hmzzzz|<hn>:<mN> น. <at> <zt>
+th|hmz|<hn>:<mN> <at> <zt>
+th|hmzzzz|<hn>:<mN> <at> <zt>
 th|hms|<hn>:<mN>:<sN> <at>
 th|hmsz|<hn>:<mN>:<sN> <at> <zt>
 th|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 th|H|<hN>
-th|Hz|<hN>h <zt>
-th|Hzzzz|<hN>h <zt>
+th|Hz|<hN> <zt>
+th|Hzzzz|<hN> <zt>
 th|Hs|<hN> (วินาที: <sn>)
-th|Hsz|<hN>h <zt> (วินาที: <sn>)
-th|Hszzzz|<hN>h <zt> (วินาที: <sn>)
+th|Hsz|<hN> <zt> (วินาที: <sn>)
+th|Hszzzz|<hN> <zt> (วินาที: <sn>)
 th|Hm|<hN>:<mN> น.
 th|Hmz|<hN>:<mN> <zt>
 th|Hmzzzz|<hN>:<mN> <zt>
@@ -8319,49 +8318,49 @@ th|Hmszzzz|<hn> นาฬิกา <mN> นาที <sN> วินาที <zt
 th|yMMMdh|<dn> <Mt> <yn> <hn> <at>
 th|yMMMdhm|<dn> <Mt> <yn> <hn>:<mN> <at>
 th|yMMMdHm|<dn> <Mt> <yn> <hN>:<mN> น.
-th|yMMMdhmz|<dn> <Mt> <yn> <hn>:<mN> น. <at> <zt>
+th|yMMMdhmz|<dn> <Mt> <yn> <hn>:<mN> <at> <zt>
 th|yMMMdHms|<dn> <Mt> <yn> <hN>:<mN>:<sN>
 th|yMMMdHmzzzz|<dn> <Mt> <yn> <hN>:<mN> <zt>
 th|MMMEdh|<Et> <dn> <Mt> <hn> <at>
 th|MMMEdhm|<Et> <dn> <Mt> <hn>:<mN> <at>
 th|MMMEdHm|<Et> <dn> <Mt> <hN>:<mN> น.
-th|MMMEdhmz|<Et> <dn> <Mt> <hn>:<mN> น. <at> <zt>
+th|MMMEdhmz|<Et> <dn> <Mt> <hn>:<mN> <at> <zt>
 th|MMMEdHms|<Et> <dn> <Mt> <hN>:<mN>:<sN>
 th|MMMEdHmzzzz|<Et> <dn> <Mt> <hN>:<mN> <zt>
 th|yMdh|<dn>/<Mn>/<yn> <hn> <at>
 th|yMdhm|<dn>/<Mn>/<yn> <hn>:<mN> <at>
 th|yMdHm|<dn>/<Mn>/<yn> <hN>:<mN> น.
-th|yMdhmz|<dn>/<Mn>/<yn> <hn>:<mN> น. <at> <zt>
+th|yMdhmz|<dn>/<Mn>/<yn> <hn>:<mN> <at> <zt>
 th|yMdHms|<dn>/<Mn>/<yn> <hN>:<mN>:<sN>
 th|yMdHmzzzz|<dn>/<Mn>/<yn> <hN>:<mN> <zt>
 th|Eh|<Et> <hn> <at>
 th|Ehm|<Et> <hn>:<mN> <at>
 th|EHm|<Et> <hN>:<mN> น.
-th|Ehmz|<Et> <hn>:<mN> น. <at> <zt>
+th|Ehmz|<Et> <hn>:<mN> <at> <zt>
 th|EHms|<Et> <hN>:<mN>:<sN>
 th|EHmzzzz|<Et> <hN>:<mN> <zt>
 th|dh|<dn> <hn> <at>
 th|dhm|<dn> <hn>:<mN> <at>
 th|dHm|<dn> <hN>:<mN> น.
-th|dhmz|<dn> <hn>:<mN> น. <at> <zt>
+th|dhmz|<dn> <hn>:<mN> <at> <zt>
 th|dHms|<dn> <hN>:<mN>:<sN>
 th|dHmzzzz|<dn> <hN>:<mN> <zt>
 th|MMMMdh|<dn> <Mt> เวลา <hn> <at>
 th|MMMMdhm|<dn> <Mt> เวลา <hn>:<mN> <at>
 th|MMMMdHm|<dn> <Mt> เวลา <hN>:<mN> น.
-th|MMMMdhmz|<dn> <Mt> เวลา <hn>:<mN> น. <at> <zt>
+th|MMMMdhmz|<dn> <Mt> เวลา <hn>:<mN> <at> <zt>
 th|MMMMdHms|<dn> <Mt> เวลา <hN>:<mN>:<sN>
 th|MMMMdHmzzzz|<dn> <Mt> เวลา <hN>:<mN> <zt>
 th|yMMMMEEEEdh|<Et>ที่ <dn> <Mt> <yn> เวลา <hn> <at>
 th|yMMMMEEEEdhm|<Et>ที่ <dn> <Mt> <yn> เวลา <hn>:<mN> <at>
 th|yMMMMEEEEdHm|<Et>ที่ <dn> <Mt> <yn> เวลา <hN>:<mN> น.
-th|yMMMMEEEEdhmz|<Et>ที่ <dn> <Mt> <yn> เวลา <hn>:<mN> น. <at> <zt>
+th|yMMMMEEEEdhmz|<Et>ที่ <dn> <Mt> <yn> เวลา <hn>:<mN> <at> <zt>
 th|yMMMMEEEEdHms|<Et>ที่ <dn> <Mt> <yn> เวลา <hN>:<mN>:<sN>
 th|yMMMMEEEEdHmzzzz|<Et>ที่ <dn> <Mt> <yn> เวลา <hN>:<mN> <zt>
 th|EEEEdh|<Et> <dn> <hn> <at>
 th|EEEEdhm|<Et> <dn> <hn>:<mN> <at>
 th|EEEEdHm|<Et> <dn> <hN>:<mN> น.
-th|EEEEdhmz|<Et> <dn> <hn>:<mN> น. <at> <zt>
+th|EEEEdhmz|<Et> <dn> <hn>:<mN> <at> <zt>
 th|EEEEdHms|<Et> <dn> <hN>:<mN>:<sN>
 th|EEEEdHmzzzz|<Et> <dn> <hN>:<mN> <zt>
 tr|d|<dn>
@@ -8400,7 +8399,7 @@ tr|yEd|<yn> <dn> <Et>
 tr|yEEEE|<yn> <Et>
 tr|yEEEEd|<yn> <dn> <Et>
 tr|yM|<MN>/<yn>
-tr|yMd|<dN>.<MN>.<yn>
+tr|yMd|<dn>.<Mn>.<yn>
 tr|yME|<MN>/<yn> <Et>
 tr|yMEd|<dn>.<Mn>.<yn> <Et>
 tr|yMEEEE|<MN>/<yn> <Et>
@@ -8426,7 +8425,7 @@ tr|yMMMMEEEEd|<dn> <Mt> <yn> <Et>
 tr|Gy|<Gt> <yn>
 tr|GyMMMd|<Gt> <dn> <Mt> <yn>
 tr|GyMMMMEEEEd|<Gt> <dn> <Mt> <yn> <Et>
-tr|GyMd|<Gt> <dN>.<MN>.<yn>
+tr|GyMd|<Gt> <dn>.<Mn>.<yn>
 tr|s|<sn>
 tr|sz|<sn> <zt>
 tr|szzzz|<sn> <zt>
@@ -8437,11 +8436,11 @@ tr|ms|<mN>:<sN>
 tr|msz|<mN>:<sN> <zt>
 tr|mszzzz|<mN>:<sN> <zt>
 tr|h|<at> <hn>
-tr|hz|<hn> <at> <zt>
-tr|hzzzz|<hn> <at> <zt>
+tr|hz|<at> <hn> <zt>
+tr|hzzzz|<at> <hn> <zt>
 tr|hs|<at> <hn> (saniye: <sn>)
-tr|hsz|<hn> <at> <zt> (saniye: <sn>)
-tr|hszzzz|<hn> <at> <zt> (saniye: <sn>)
+tr|hsz|<at> <hn> <zt> (saniye: <sn>)
+tr|hszzzz|<at> <hn> <zt> (saniye: <sn>)
 tr|hm|<at> <hn>:<mN>
 tr|hmz|<at> <hn>:<mN> <zt>
 tr|hmzzzz|<at> <hn>:<mN> <zt>
@@ -8472,12 +8471,12 @@ tr|MMMEdHm|<dn> <Mt> <Et> <hN>:<mN>
 tr|MMMEdhmz|<dn> <Mt> <Et> <at> <hn>:<mN> <zt>
 tr|MMMEdHms|<dn> <Mt> <Et> <hN>:<mN>:<sN>
 tr|MMMEdHmzzzz|<dn> <Mt> <Et> <hN>:<mN> <zt>
-tr|yMdh|<dN>.<MN>.<yn> <at> <hn>
-tr|yMdhm|<dN>.<MN>.<yn> <at> <hn>:<mN>
-tr|yMdHm|<dN>.<MN>.<yn> <hN>:<mN>
-tr|yMdhmz|<dN>.<MN>.<yn> <at> <hn>:<mN> <zt>
-tr|yMdHms|<dN>.<MN>.<yn> <hN>:<mN>:<sN>
-tr|yMdHmzzzz|<dN>.<MN>.<yn> <hN>:<mN> <zt>
+tr|yMdh|<dn>.<Mn>.<yn> <at> <hn>
+tr|yMdhm|<dn>.<Mn>.<yn> <at> <hn>:<mN>
+tr|yMdHm|<dn>.<Mn>.<yn> <hN>:<mN>
+tr|yMdhmz|<dn>.<Mn>.<yn> <at> <hn>:<mN> <zt>
+tr|yMdHms|<dn>.<Mn>.<yn> <hN>:<mN>:<sN>
+tr|yMdHmzzzz|<dn>.<Mn>.<yn> <hN>:<mN> <zt>
 tr|Eh|<Et> <hn> <at>
 tr|Ehm|<Et> <at> <hn>:<mN>
 tr|EHm|<Et> <hN>:<mN>
@@ -8515,62 +8514,62 @@ uk|EEEE|<Et>
 uk|EEEEd|<Et>, <dn>
 uk|M|<MN>
 uk|Md|<dN>.<MN>
-uk|ME|<MN> <Et>
+uk|ME|<Et>, <MN>
 uk|MEd|<Et>, <dN>.<MN>
-uk|MEEEE|<MN> <Et>
+uk|MEEEE|<Et>, <MN>
 uk|MEEEEd|<Et>, <dN>.<MN>
 uk|MM|<MN>
 uk|MMd|<dN>.<MN>
 uk|MME|<Et> (місяць: <MN>)
 uk|MMEd|<Et>, <dN>.<MN>
-uk|MMEEEE|<MN> <Et>
+uk|MMEEEE|<Et>, <MN>
 uk|MMEEEEd|<Et>, <dN>.<MN>
 uk|MMM|<Mt>
 uk|MMMd|<dn> <Mt>
-uk|MMME|<Mt> <Et>
+uk|MMME|<Et>, <Mt>
 uk|MMMEd|<Et>, <dn> <Mt>
-uk|MMMEEEE|<Mt> <Et>
+uk|MMMEEEE|<Et>, <Mt>
 uk|MMMEEEEd|<Et>, <dn> <Mt>
 uk|MMMM|<Mt>
 uk|MMMMd|<dn> <Mt>
 uk|MMMME|<Et> (місяць: <Mt>)
 uk|MMMMEd|<Et>, <dn> <Mt>
-uk|MMMMEEEE|<Mt> <Et>
+uk|MMMMEEEE|<Et>, <Mt>
 uk|MMMMEEEEd|<Et>, <dn> <Mt>
 uk|y|<yn>
 uk|yd|<yn> (день: <dn>)
-uk|yE|<yn> <Et>
+uk|yE|<Et>, <yn>
 uk|yEd|<yn> <Et>, <dn>
-uk|yEEEE|<yn> <Et>
+uk|yEEEE|<Et>, <yn>
 uk|yEEEEd|<yn> <Et>, <dn>
 uk|yM|<MN>.<yn>
 uk|yMd|<dN>.<MN>.<yn>
-uk|yME|<MN>.<yn> <Et>
+uk|yME|<Et>, <MN>.<yn>
 uk|yMEd|<Et>, <dN>.<MN>.<yn>
-uk|yMEEEE|<MN>.<yn> <Et>
+uk|yMEEEE|<Et>, <MN>.<yn>
 uk|yMEEEEd|<Et>, <dN>.<MN>.<yn>
 uk|yMM|<MN>.<yn>
 uk|yMMd|<dN>.<MN>.<yn>
-uk|yMME|<MN>.<yn> <Et>
+uk|yMME|<Et>, <MN>.<yn>
 uk|yMMEd|<Et>, <dN>.<MN>.<yn>
-uk|yMMEEEE|<MN>.<yn> <Et>
+uk|yMMEEEE|<Et>, <MN>.<yn>
 uk|yMMEEEEd|<Et>, <dN>.<MN>.<yn>
 uk|yMMM|<Mt> <yn> р.
 uk|yMMMd|<dn> <Mt> <yn> р.
-uk|yMMME|<Mt> <yn> р. <Et>
+uk|yMMME|<Et>, <Mt> <yn> р.
 uk|yMMMEd|<Et>, <dn> <Mt> <yn> р.
-uk|yMMMEEEE|<Mt> <yn> р. <Et>
+uk|yMMMEEEE|<Et>, <Mt> <yn> р.
 uk|yMMMEEEEd|<Et>, <dn> <Mt> <yn> р.
 uk|yMMMM|<Mt> <yn> р.
 uk|yMMMMd|<dn> <Mt> <yn> р.
-uk|yMMMME|<Mt> <yn> р. <Et>
+uk|yMMMME|<Et>, <Mt> <yn> р.
 uk|yMMMMEd|<Et>, <dn> <Mt> <yn> р.
-uk|yMMMMEEEE|<Mt> <yn> р. <Et>
+uk|yMMMMEEEE|<Et>, <Mt> <yn> р.
 uk|yMMMMEEEEd|<Et>, <dn> <Mt> <yn> р.
 uk|Gy|<yn> <Gt>
 uk|GyMMMd|<dn> <Mt> <yn> р. <Gt>
 uk|GyMMMMEEEEd|<Et>, <dn> <Mt> <yn> р. <Gt>
-uk|GyMd|<dN>-<MN>-<yn> <Gt>
+uk|GyMd|<dN>.<MN>.<yn> <Gt>
 uk|s|<sn>
 uk|sz|<sn> <zt>
 uk|szzzz|<sn> <zt>
@@ -8592,12 +8591,12 @@ uk|hmzzzz|<hn>:<mN> <at> <zt>
 uk|hms|<hn>:<mN>:<sN> <at>
 uk|hmsz|<hn>:<mN>:<sN> <at> <zt>
 uk|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
-uk|H|<hn>
-uk|Hz|<hN> год <zt>
-uk|Hzzzz|<hN> год <zt>
-uk|Hs|<hn> (секунда: <sn>)
-uk|Hsz|<hN> год <zt> (секунда: <sn>)
-uk|Hszzzz|<hN> год <zt> (секунда: <sn>)
+uk|H|<hN>
+uk|Hz|<hN> <zt>
+uk|Hzzzz|<hN> <zt>
+uk|Hs|<hN> (секунда: <sn>)
+uk|Hsz|<hN> <zt> (секунда: <sn>)
+uk|Hszzzz|<hN> <zt> (секунда: <sn>)
 uk|Hm|<hN>:<mN>
 uk|Hmz|<hN>:<mN> <zt>
 uk|Hmzzzz|<hN>:<mN> <zt>
@@ -8659,57 +8658,57 @@ uz|EEEE|<Et>
 uz|EEEEd|<dn>, <Et>
 uz|M|<MN>
 uz|Md|<dN>/<MN>
-uz|ME|<MN> <Et>
+uz|ME|<Et> <MN>
 uz|MEd|<Et>, <dN>/<MN>
-uz|MEEEE|<MN> <Et>
+uz|MEEEE|<Et> <MN>
 uz|MEEEEd|<Et>, <dN>/<MN>
 uz|MM|<MN>
 uz|MMd|<dN>/<MN>
 uz|MME|<Et> (oy: <MN>)
 uz|MMEd|<Et>, <dN>/<MN>
-uz|MMEEEE|<MN> <Et>
+uz|MMEEEE|<Et> <MN>
 uz|MMEEEEd|<Et>, <dN>/<MN>
 uz|MMM|<Mt>
 uz|MMMd|<dn>-<Mt>
-uz|MMME|<Mt> <Et>
+uz|MMME|<Et> <Mt>
 uz|MMMEd|<Et>, <dn>-<Mt>
-uz|MMMEEEE|<Mt> <Et>
+uz|MMMEEEE|<Et> <Mt>
 uz|MMMEEEEd|<Et>, <dn>-<Mt>
 uz|MMMM|<Mt>
 uz|MMMMd|<dn>-<Mt>
 uz|MMMME|<Et> (oy: <Mt>)
 uz|MMMMEd|<Et>, <dn>-<Mt>
-uz|MMMMEEEE|<Mt> <Et>
+uz|MMMMEEEE|<Et> <Mt>
 uz|MMMMEEEEd|<Et>, <dn>-<Mt>
 uz|y|<yn>
 uz|yd|<yn> (kun: <dn>)
-uz|yE|<yn> <Et>
+uz|yE|<Et> <yn>
 uz|yEd|<yn> <dn>, <Et>
-uz|yEEEE|<yn> <Et>
+uz|yEEEE|<Et> <yn>
 uz|yEEEEd|<yn> <dn>, <Et>
 uz|yM|<MN>.<yn>
 uz|yMd|<dN>/<MN>/<yn>
-uz|yME|<MN>.<yn> <Et>
+uz|yME|<Et> <MN>.<yn>
 uz|yMEd|<Et>, <dN>/<MN>/<yn>
-uz|yMEEEE|<MN>.<yn> <Et>
+uz|yMEEEE|<Et> <MN>.<yn>
 uz|yMEEEEd|<Et>, <dN>/<MN>/<yn>
 uz|yMM|<MN>.<yn>
 uz|yMMd|<dN>/<MN>/<yn>
-uz|yMME|<MN>.<yn> <Et>
+uz|yMME|<Et> <MN>.<yn>
 uz|yMMEd|<Et>, <dN>/<MN>/<yn>
-uz|yMMEEEE|<MN>.<yn> <Et>
+uz|yMMEEEE|<Et> <MN>.<yn>
 uz|yMMEEEEd|<Et>, <dN>/<MN>/<yn>
 uz|yMMM|<Mt>, <yn>
 uz|yMMMd|<dn>-<Mt>, <yn>
-uz|yMMME|<Mt>, <yn> <Et>
+uz|yMMME|<Et> <Mt>, <yn>
 uz|yMMMEd|<Et>, <dn>-<Mt>, <yn>
-uz|yMMMEEEE|<Mt>, <yn> <Et>
+uz|yMMMEEEE|<Et> <Mt>, <yn>
 uz|yMMMEEEEd|<Et>, <dn>-<Mt>, <yn>
 uz|yMMMM|<Mt>, <yn>
 uz|yMMMMd|<dn>-<Mt>, <yn>
-uz|yMMMME|<Mt>, <yn> <Et>
+uz|yMMMME|<Et> <Mt>, <yn>
 uz|yMMMMEd|<Et>, <dn>-<Mt>, <yn>
-uz|yMMMMEEEE|<Mt>, <yn> <Et>
+uz|yMMMMEEEE|<Et> <Mt>, <yn>
 uz|yMMMMEEEEd|<Et>, <dn>-<Mt>, <yn>
 uz|Gy|<Gt> <yn>
 uz|GyMMMd|<dn>-<Mt>, <Gt> <yn>
@@ -8737,11 +8736,11 @@ uz|hms|<hn>:<mN>:<sN> <at>
 uz|hmsz|<hn>:<mN>:<sN> <at> (<zt>)
 uz|hmszzzz|<hn>:<mN>:<sN> <at> (<zt>)
 uz|H|<hN>
-uz|Hz|<hN>h <zt>
-uz|Hzzzz|<hN>h <zt>
+uz|Hz|<hN> <zt>
+uz|Hzzzz|<hN> <zt>
 uz|Hs|<hN> (soniya: <sn>)
-uz|Hsz|<hN>h <zt> (soniya: <sn>)
-uz|Hszzzz|<hN>h <zt> (soniya: <sn>)
+uz|Hsz|<hN> <zt> (soniya: <sn>)
+uz|Hszzzz|<hN> <zt> (soniya: <sn>)
 uz|Hm|<hN>:<mN>
 uz|Hmz|<hN>:<mN> (<zt>)
 uz|Hmzzzz|<hN>:<mN> (<zt>)
@@ -8803,61 +8802,61 @@ vi|EEEE|<Et>
 vi|EEEEd|<Et>, ngày <dn>
 vi|M|<Mn>
 vi|Md|<dn>/<Mn>
-vi|ME|<Mn> <Et>
+vi|ME|<Et>, <Mn>
 vi|MEd|<Et>, <dn>/<Mn>
-vi|MEEEE|<Mn> <Et>
+vi|MEEEE|<Et>, <Mn>
 vi|MEEEEd|<Et>, <dn>/<Mn>
 vi|MM|<MN>
 vi|MMd|<dn>-<MN>
 vi|MME|<Et> (Tháng: <MN>)
 vi|MMEd|<Et>, <dn>/<MN>
-vi|MMEEEE|<MN> <Et>
+vi|MMEEEE|<Et>, <MN>
 vi|MMEEEEd|<Et>, <dn>/<MN>
 vi|MMM|<Mt>
 vi|MMMd|<dn> <Mt>
-vi|MMME|<Mt> <Et>
+vi|MMME|<Et>, <Mt>
 vi|MMMEd|<Et>, <dn> <Mt>
-vi|MMMEEEE|<Mt> <Et>
+vi|MMMEEEE|<Et>, <Mt>
 vi|MMMEEEEd|<Et>, <dn> <Mt>
 vi|MMMM|<Mt>
 vi|MMMMd|<dn> <Mt>
 vi|MMMME|<Et> (Tháng: <Mt>)
 vi|MMMMEd|<Et>, <dn> <Mt>
-vi|MMMMEEEE|<Mt> <Et>
+vi|MMMMEEEE|<Et>, <Mt>
 vi|MMMMEEEEd|<Et>, <dn> <Mt>
 vi|y|<yn>
 vi|yd|<yn> (Ngày: <dn>)
-vi|yE|<yn> <Et>
+vi|yE|<Et>, <yn>
 vi|yEd|<yn> <Et>, ngày <dn>
-vi|yEEEE|<yn> <Et>
+vi|yEEEE|<Et>, <yn>
 vi|yEEEEd|<yn> <Et>, ngày <dn>
 vi|yM|<Mn>/<yn>
 vi|yMd|<dn>/<Mn>/<yn>
-vi|yME|<Mn>/<yn> <Et>
+vi|yME|<Et>, <Mn>/<yn>
 vi|yMEd|<Et>, <dn>/<Mn>/<yn>
-vi|yMEEEE|<Mn>/<yn> <Et>
+vi|yMEEEE|<Et>, <Mn>/<yn>
 vi|yMEEEEd|<Et>, <dn>/<Mn>/<yn>
 vi|yMM|tháng <MN>, <yn>
 vi|yMMd|<dn>/<MN>/<yn>
-vi|yMME|tháng <MN>, <yn> <Et>
+vi|yMME|<Et>, tháng <MN>, <yn>
 vi|yMMEd|<Et>, <dn>/<MN>/<yn>
-vi|yMMEEEE|tháng <MN>, <yn> <Et>
+vi|yMMEEEE|<Et>, tháng <MN>, <yn>
 vi|yMMEEEEd|<Et>, <dn>/<MN>/<yn>
 vi|yMMM|<Mt> <yn>
 vi|yMMMd|<dn> <Mt>, <yn>
-vi|yMMME|<Mt> <yn> <Et>
+vi|yMMME|<Et>, <Mt> <yn>
 vi|yMMMEd|<Et>, <dn> <Mt>, <yn>
-vi|yMMMEEEE|<Mt> <yn> <Et>
+vi|yMMMEEEE|<Et>, <Mt> <yn>
 vi|yMMMEEEEd|<Et>, <dn> <Mt>, <yn>
 vi|yMMMM|<Mt> năm <yn>
-vi|yMMMMd|<dn> <Mt>, <yn>
-vi|yMMMME|<Mt> năm <yn> <Et>
-vi|yMMMMEd|<Et>, <dn> <Mt>, <yn>
-vi|yMMMMEEEE|<Mt> năm <yn> <Et>
+vi|yMMMMd|<dn> <Mt> <yn>
+vi|yMMMME|<Et>, <Mt> năm <yn>
+vi|yMMMMEd|<Et>, <dn> <Mt> <yn>
+vi|yMMMMEEEE|<Et>, <Mt> năm <yn>
 vi|yMMMMEEEEd|<Et>, <dn> <Mt>, <yn>
 vi|Gy|<yn> <Gt>
 vi|GyMMMd|<dn> <Mt>, <yn> <Gt>
-vi|GyMMMMEEEEd|<Et>, <dn> <Mt>, <yn> <Gt>
+vi|GyMMMMEEEEd|<Et>, <dn> <Mt> <yn> <Gt>
 vi|GyMd|<dn>/<Mn>/<yn> <Gt>
 vi|s|<sn>
 vi|sz|<sn> <zt>
@@ -8881,11 +8880,11 @@ vi|hms|<hn>:<mN>:<sN> <at>
 vi|hmsz|<hn>:<mN>:<sN> <at> <zt>
 vi|hmszzzz|<hn>:<mN>:<sN> <at> <zt>
 vi|H|<hN> giờ
-vi|Hz|<hN>h <zt>
-vi|Hzzzz|<hN>h <zt>
+vi|Hz|<hN> giờ <zt>
+vi|Hzzzz|<hN> giờ <zt>
 vi|Hs|<hN> giờ (Giây: <sn>)
-vi|Hsz|<hN>h <zt> (Giây: <sn>)
-vi|Hszzzz|<hN>h <zt> (Giây: <sn>)
+vi|Hsz|<hN> giờ <zt> (Giây: <sn>)
+vi|Hszzzz|<hN> giờ <zt> (Giây: <sn>)
 vi|Hm|<hn>:<mN>
 vi|Hmz|<hN>:<mN> <zt>
 vi|Hmzzzz|<hN>:<mN> <zt>
@@ -8947,71 +8946,71 @@ zh|EEEE|<Et>
 zh|EEEEd|<dn>日<Et>
 zh|M|<Mn>月
 zh|Md|<Mn>/<dn>
-zh|ME|<Mn>月 <Et>
+zh|ME|<Mn>月<Et>
 zh|MEd|<Mn>/<dn><Et>
-zh|MEEEE|<Mn>月 <Et>
+zh|MEEEE|<Mn>月<Et>
 zh|MEEEEd|<Mn>/<dn><Et>
 zh|MM|<MN>月
 zh|MMd|<MN>/<dn>
 zh|MME|<Et> (月: <MN>月)
 zh|MMEd|<MN>/<dn><Et>
-zh|MMEEEE|<MN>月 <Et>
+zh|MMEEEE|<MN>月<Et>
 zh|MMEEEEd|<MN>/<dn><Et>
 zh|MMM|<Mt>
 zh|MMMd|<Mn>月<dn>日
-zh|MMME|<Mt> <Et>
+zh|MMME|<Mt><Et>
 zh|MMMEd|<Mn>月<dn>日<Et>
-zh|MMMEEEE|<Mt> <Et>
+zh|MMMEEEE|<Mt><Et>
 zh|MMMEEEEd|<Mn>月<dn>日<Et>
 zh|MMMM|<Mt>
 zh|MMMMd|<Mn>月<dn>日
 zh|MMMME|<Et> (月: <Mt>)
 zh|MMMMEd|<Mn>月<dn>日<Et>
-zh|MMMMEEEE|<Mt> <Et>
+zh|MMMMEEEE|<Mt><Et>
 zh|MMMMEEEEd|<Mn>月<dn>日<Et>
 zh|y|<yn>年
 zh|yd|<yn>年 (日: <dn>日)
-zh|yE|<yn>年 <Et>
+zh|yE|<yn>年<Et>
 zh|yEd|<yn>年 <dn>日<Et>
-zh|yEEEE|<yn>年 <Et>
+zh|yEEEE|<yn>年<Et>
 zh|yEEEEd|<yn>年 <dn>日<Et>
 zh|yM|<yn>/<Mn>
 zh|yMd|<yn>/<Mn>/<dn>
-zh|yME|<yn>/<Mn> <Et>
+zh|yME|<yn>/<Mn><Et>
 zh|yMEd|<yn>/<Mn>/<dn><Et>
-zh|yMEEEE|<yn>/<Mn> <Et>
+zh|yMEEEE|<yn>/<Mn><Et>
 zh|yMEEEEd|<yn>年<Mn>月<dn>日<Et>
 zh|yMM|<yn>年<Mn>月
 zh|yMMd|<yn>/<MN>/<dn>
-zh|yMME|<yn>年<Mn>月 <Et>
+zh|yMME|<yn>年<Mn>月<Et>
 zh|yMMEd|<yn>/<MN>/<dn><Et>
-zh|yMMEEEE|<yn>年<Mn>月 <Et>
+zh|yMMEEEE|<yn>年<Mn>月<Et>
 zh|yMMEEEEd|<yn>年<MN>月<dn>日<Et>
 zh|yMMM|<yn>年<Mn>月
 zh|yMMMd|<yn>年<Mn>月<dn>日
-zh|yMMME|<yn>年<Mn>月 <Et>
+zh|yMMME|<yn>年<Mn>月<Et>
 zh|yMMMEd|<yn>年<Mn>月<dn>日<Et>
-zh|yMMMEEEE|<yn>年<Mn>月 <Et>
+zh|yMMMEEEE|<yn>年<Mn>月<Et>
 zh|yMMMEEEEd|<yn>年<Mn>月<dn>日<Et>
 zh|yMMMM|<yn>年<Mn>月
 zh|yMMMMd|<yn>年<Mn>月<dn>日
-zh|yMMMME|<yn>年<Mn>月 <Et>
+zh|yMMMME|<yn>年<Mn>月<Et>
 zh|yMMMMEd|<yn>年<Mn>月<dn>日<Et>
-zh|yMMMMEEEE|<yn>年<Mn>月 <Et>
+zh|yMMMMEEEE|<yn>年<Mn>月<Et>
 zh|yMMMMEEEEd|<yn>年<Mn>月<dn>日<Et>
 zh|Gy|<Gt><yn>年
 zh|GyMMMd|<Gt><yn>年<Mn>月<dn>日
 zh|GyMMMMEEEEd|<Gt><yn>年<Mn>月<dn>日<Et>
 zh|GyMd|<Gt><yn>-<MN>-<dN>
 zh|s|<sn>
-zh|sz|<zt><sn>
-zh|szzzz|<zt><sn>
+zh|sz|<zt> <sn>
+zh|szzzz|<zt> <sn>
 zh|m|<mn>
-zh|mz|<zt><mn>
-zh|mzzzz|<zt><mn>
+zh|mz|<zt> <mn>
+zh|mzzzz|<zt> <mn>
 zh|ms|<mN>:<sN>
-zh|msz|<zt><mN>:<sN>
-zh|mszzzz|<zt><mN>:<sN>
+zh|msz|<zt> <mN>:<sN>
+zh|mszzzz|<zt> <mN>:<sN>
 zh|h|<at><hn>时
 zh|hz|<zt><at><hn>时
 zh|hzzzz|<zt><at><hn>时

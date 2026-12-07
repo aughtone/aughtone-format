@@ -1,7 +1,7 @@
 package io.github.aughtone.readable.duration
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Generated from Unicode CLDR 48.0 by tools/cldr/relative-time.mjs — do not edit by
+// Generated from Unicode CLDR 49.0 by tools/cldr/relative-time.mjs — do not edit by
 // hand; change the generator and run it again.
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -169,7 +169,7 @@ second|21|21 ಸೆಕೆಂಡುಗಳು
 second|22|22 ಸೆಕೆಂಡುಗಳು
 second|25|25 ಸೆಕೆಂಡುಗಳು
 second|59|59 ಸೆಕೆಂಡುಗಳು
-minute|1|1 ನಿಮಿಷವು
+minute|1|1 ನಿಮಿಷ
 minute|2|2 ನಿಮಿಷಗಳು
 minute|3|3 ನಿಮಿಷಗಳು
 minute|4|4 ನಿಮಿಷಗಳು
@@ -194,7 +194,7 @@ hour|20|20 ಗಂಟೆಗಳು
 hour|21|21 ಗಂಟೆಗಳು
 hour|22|22 ಗಂಟೆಗಳು
 hour|23|23 ಗಂಟೆಗಳು
-day|1|1 ದಿನವು
+day|1|1 ದಿನ
 day|2|2 ದಿನಗಳು
 day|3|3 ದಿನಗಳು
 day|4|4 ದಿನಗಳು
@@ -202,7 +202,7 @@ day|5|5 ದಿನಗಳು
 day|6|6 ದಿನಗಳು
 day|25|25 ದಿನಗಳು
 day|29|29 ದಿನಗಳು
-week|1|1 ವಾರವು
+week|1|1 ವಾರ
 week|2|2 ವಾರಗಳು
 week|3|3 ವಾರಗಳು
 month|1|1 ತಿಂಗಳು
@@ -465,7 +465,7 @@ second|21|21 விநாடிகள்
 second|22|22 விநாடிகள்
 second|25|25 விநாடிகள்
 second|59|59 விநாடிகள்
-minute|1|1 நிமி.
+minute|1|1 நிமிடம்
 minute|2|2 நிமிடங்கள்
 minute|3|3 நிமிடங்கள்
 minute|4|4 நிமிடங்கள்
@@ -478,18 +478,18 @@ minute|21|21 நிமிடங்கள்
 minute|22|22 நிமிடங்கள்
 minute|25|25 நிமிடங்கள்
 minute|59|59 நிமிடங்கள்
-hour|1|1 ம.
-hour|2|2 ம.
-hour|3|3 ம.
-hour|4|4 ம.
-hour|5|5 ம.
-hour|10|10 ம.
-hour|11|11 ம.
-hour|12|12 ம.
-hour|20|20 ம.
-hour|21|21 ம.
-hour|22|22 ம.
-hour|23|23 ம.
+hour|1|1 மணிநேரம்
+hour|2|2 மணிநேரம்
+hour|3|3 மணிநேரம்
+hour|4|4 மணிநேரம்
+hour|5|5 மணிநேரம்
+hour|10|10 மணிநேரம்
+hour|11|11 மணிநேரம்
+hour|12|12 மணிநேரம்
+hour|20|20 மணிநேரம்
+hour|21|21 மணிநேரம்
+hour|22|22 மணிநேரம்
+hour|23|23 மணிநேரம்
 day|1|1 நாள்
 day|2|2 நாட்கள்
 day|3|3 நாட்கள்
@@ -1518,18 +1518,18 @@ minute|21|21 phút
 minute|22|22 phút
 minute|25|25 phút
 minute|59|59 phút
-hour|1|1 giờ
-hour|2|2 giờ
-hour|3|3 giờ
-hour|4|4 giờ
-hour|5|5 giờ
-hour|10|10 giờ
-hour|11|11 giờ
-hour|12|12 giờ
-hour|20|20 giờ
-hour|21|21 giờ
-hour|22|22 giờ
-hour|23|23 giờ
+hour|1|1 tiếng
+hour|2|2 tiếng
+hour|3|3 tiếng
+hour|4|4 tiếng
+hour|5|5 tiếng
+hour|10|10 tiếng
+hour|11|11 tiếng
+hour|12|12 tiếng
+hour|20|20 tiếng
+hour|21|21 tiếng
+hour|22|22 tiếng
+hour|23|23 tiếng
 day|1|1 ngày
 day|2|2 ngày
 day|3|3 ngày
@@ -4970,44 +4970,44 @@ year|102|102 ವರ್ಷಗಳು
 year|111|111 ವರ್ಷಗಳು
 """,
     "ml" to """
-second|1|1 സെ.
-second|2|2 സെ.
-second|3|3 സെ.
-second|4|4 സെ.
-second|5|5 സെ.
-second|10|10 സെ.
-second|11|11 സെ.
-second|12|12 സെ.
-second|20|20 സെ.
-second|21|21 സെ.
-second|22|22 സെ.
-second|25|25 സെ.
-second|59|59 സെ.
-minute|1|1 മി.
-minute|2|2 മി.
-minute|3|3 മി.
-minute|4|4 മി.
-minute|5|5 മി.
-minute|10|10 മി.
-minute|11|11 മി.
-minute|12|12 മി.
-minute|20|20 മി.
-minute|21|21 മി.
-minute|22|22 മി.
-minute|25|25 മി.
-minute|59|59 മി.
-hour|1|1 മ
-hour|2|2 മ
-hour|3|3 മ
-hour|4|4 മ
-hour|5|5 മ
-hour|10|10 മ
-hour|11|11 മ
-hour|12|12 മ
-hour|20|20 മ
-hour|21|21 മ
-hour|22|22 മ
-hour|23|23 മ
+second|1|1 സെക്കൻഡ്
+second|2|2 സെക്കൻഡ്
+second|3|3 സെക്കൻഡ്
+second|4|4 സെക്കൻഡ്
+second|5|5 സെക്കൻഡ്
+second|10|10 സെക്കൻഡ്
+second|11|11 സെക്കൻഡ്
+second|12|12 സെക്കൻഡ്
+second|20|20 സെക്കൻഡ്
+second|21|21 സെക്കൻഡ്
+second|22|22 സെക്കൻഡ്
+second|25|25 സെക്കൻഡ്
+second|59|59 സെക്കൻഡ്
+minute|1|1 മിനിറ്റ്
+minute|2|2 മിനിറ്റ്
+minute|3|3 മിനിറ്റ്
+minute|4|4 മിനിറ്റ്
+minute|5|5 മിനിറ്റ്
+minute|10|10 മിനിറ്റ്
+minute|11|11 മിനിറ്റ്
+minute|12|12 മിനിറ്റ്
+minute|20|20 മിനിറ്റ്
+minute|21|21 മിനിറ്റ്
+minute|22|22 മിനിറ്റ്
+minute|25|25 മിനിറ്റ്
+minute|59|59 മിനിറ്റ്
+hour|1|1 മണിക്കൂർ
+hour|2|2 മണിക്കൂർ
+hour|3|3 മണിക്കൂർ
+hour|4|4 മണിക്കൂർ
+hour|5|5 മണിക്കൂർ
+hour|10|10 മണിക്കൂർ
+hour|11|11 മണിക്കൂർ
+hour|12|12 മണിക്കൂർ
+hour|20|20 മണിക്കൂർ
+hour|21|21 മണിക്കൂർ
+hour|22|22 മണിക്കൂർ
+hour|23|23 മണിക്കൂർ
 day|1|1 ദിവസം‌
 day|2|2 ദിവസം‌
 day|3|3 ദിവസം‌
@@ -5057,19 +5057,19 @@ second|21|21 से
 second|22|22 से
 second|25|25 से
 second|59|59 से
-minute|1|1 मिनि
-minute|2|2 मिनि
-minute|3|3 मिनि
-minute|4|4 मिनि
-minute|5|5 मिनि
-minute|10|10 मिनि
-minute|11|11 मिनि
-minute|12|12 मिनि
-minute|20|20 मिनि
-minute|21|21 मिनि
-minute|22|22 मिनि
-minute|25|25 मिनि
-minute|59|59 मिनि
+minute|1|1 मि.
+minute|2|2 मि.
+minute|3|3 मि.
+minute|4|4 मि.
+minute|5|5 मि.
+minute|10|10 मि.
+minute|11|11 मि.
+minute|12|12 मि.
+minute|20|20 मि.
+minute|21|21 मि.
+minute|22|22 मि.
+minute|25|25 मि.
+minute|59|59 मि.
 hour|1|1 ता
 hour|2|2 ता
 hour|3|3 ता
@@ -5413,4 +5413,1808 @@ year|101|101 سال
 year|102|102 سال
 year|111|111 سال
 """,
+)
+
+/** What Unicode CLDR writes for a sample of millisecond counts, per language, one case per line as `count|long phrase|short phrase`. */
+internal val millisecondCldrFixture: Map<String, String> = mapOf(
+    "en" to """
+1|1 millisecond|1 ms
+2|2 milliseconds|2 ms
+3|3 milliseconds|3 ms
+4|4 milliseconds|4 ms
+5|5 milliseconds|5 ms
+10|10 milliseconds|10 ms
+11|11 milliseconds|11 ms
+12|12 milliseconds|12 ms
+20|20 milliseconds|20 ms
+21|21 milliseconds|21 ms
+22|22 milliseconds|22 ms
+25|25 milliseconds|25 ms
+100|100 milliseconds|100 ms
+101|101 milliseconds|101 ms
+102|102 milliseconds|102 ms
+111|111 milliseconds|111 ms
+420|420 milliseconds|420 ms
+500|500 milliseconds|500 ms
+999|999 milliseconds|999 ms
+""",
+    "af" to """
+1|1 millisekonde|1 ms.
+2|2 millisekondes|2 ms
+3|3 millisekondes|3 ms
+4|4 millisekondes|4 ms
+5|5 millisekondes|5 ms
+10|10 millisekondes|10 ms
+11|11 millisekondes|11 ms
+12|12 millisekondes|12 ms
+20|20 millisekondes|20 ms
+21|21 millisekondes|21 ms
+22|22 millisekondes|22 ms
+25|25 millisekondes|25 ms
+100|100 millisekondes|100 ms
+101|101 millisekondes|101 ms
+102|102 millisekondes|102 ms
+111|111 millisekondes|111 ms
+420|420 millisekondes|420 ms
+500|500 millisekondes|500 ms
+999|999 millisekondes|999 ms
+""",
+    "nl" to """
+1|1 milliseconde|1 ms
+2|2 milliseconden|2 ms
+3|3 milliseconden|3 ms
+4|4 milliseconden|4 ms
+5|5 milliseconden|5 ms
+10|10 milliseconden|10 ms
+11|11 milliseconden|11 ms
+12|12 milliseconden|12 ms
+20|20 milliseconden|20 ms
+21|21 milliseconden|21 ms
+22|22 milliseconden|22 ms
+25|25 milliseconden|25 ms
+100|100 milliseconden|100 ms
+101|101 milliseconden|101 ms
+102|102 milliseconden|102 ms
+111|111 milliseconden|111 ms
+420|420 milliseconden|420 ms
+500|500 milliseconden|500 ms
+999|999 milliseconden|999 ms
+""",
+    "de" to """
+1|1 Millisekunde|1 ms
+2|2 Millisekunden|2 ms
+3|3 Millisekunden|3 ms
+4|4 Millisekunden|4 ms
+5|5 Millisekunden|5 ms
+10|10 Millisekunden|10 ms
+11|11 Millisekunden|11 ms
+12|12 Millisekunden|12 ms
+20|20 Millisekunden|20 ms
+21|21 Millisekunden|21 ms
+22|22 Millisekunden|22 ms
+25|25 Millisekunden|25 ms
+100|100 Millisekunden|100 ms
+101|101 Millisekunden|101 ms
+102|102 Millisekunden|102 ms
+111|111 Millisekunden|111 ms
+420|420 Millisekunden|420 ms
+500|500 Millisekunden|500 ms
+999|999 Millisekunden|999 ms
+""",
+    "da" to """
+1|1 millisekund|1 ms
+2|2 millisekunder|2 ms
+3|3 millisekunder|3 ms
+4|4 millisekunder|4 ms
+5|5 millisekunder|5 ms
+10|10 millisekunder|10 ms
+11|11 millisekunder|11 ms
+12|12 millisekunder|12 ms
+20|20 millisekunder|20 ms
+21|21 millisekunder|21 ms
+22|22 millisekunder|22 ms
+25|25 millisekunder|25 ms
+100|100 millisekunder|100 ms
+101|101 millisekunder|101 ms
+102|102 millisekunder|102 ms
+111|111 millisekunder|111 ms
+420|420 millisekunder|420 ms
+500|500 millisekunder|500 ms
+999|999 millisekunder|999 ms
+""",
+    "nb" to """
+1|1 millisekund|1 ms
+2|2 millisekunder|2 ms
+3|3 millisekunder|3 ms
+4|4 millisekunder|4 ms
+5|5 millisekunder|5 ms
+10|10 millisekunder|10 ms
+11|11 millisekunder|11 ms
+12|12 millisekunder|12 ms
+20|20 millisekunder|20 ms
+21|21 millisekunder|21 ms
+22|22 millisekunder|22 ms
+25|25 millisekunder|25 ms
+100|100 millisekunder|100 ms
+101|101 millisekunder|101 ms
+102|102 millisekunder|102 ms
+111|111 millisekunder|111 ms
+420|420 millisekunder|420 ms
+500|500 millisekunder|500 ms
+999|999 millisekunder|999 ms
+""",
+    "nn" to """
+1|1 millisekund|1 ms
+2|2 millisekund|2 ms
+3|3 millisekund|3 ms
+4|4 millisekund|4 ms
+5|5 millisekund|5 ms
+10|10 millisekund|10 ms
+11|11 millisekund|11 ms
+12|12 millisekund|12 ms
+20|20 millisekund|20 ms
+21|21 millisekund|21 ms
+22|22 millisekund|22 ms
+25|25 millisekund|25 ms
+100|100 millisekund|100 ms
+101|101 millisekund|101 ms
+102|102 millisekund|102 ms
+111|111 millisekund|111 ms
+420|420 millisekund|420 ms
+500|500 millisekund|500 ms
+999|999 millisekund|999 ms
+""",
+    "sv" to """
+1|1 millisekund|1 ms
+2|2 millisekunder|2 ms
+3|3 millisekunder|3 ms
+4|4 millisekunder|4 ms
+5|5 millisekunder|5 ms
+10|10 millisekunder|10 ms
+11|11 millisekunder|11 ms
+12|12 millisekunder|12 ms
+20|20 millisekunder|20 ms
+21|21 millisekunder|21 ms
+22|22 millisekunder|22 ms
+25|25 millisekunder|25 ms
+100|100 millisekunder|100 ms
+101|101 millisekunder|101 ms
+102|102 millisekunder|102 ms
+111|111 millisekunder|111 ms
+420|420 millisekunder|420 ms
+500|500 millisekunder|500 ms
+999|999 millisekunder|999 ms
+""",
+    "is" to """
+1|1 millisekúnda|1 ms
+2|2 millisekúndur|2 ms
+3|3 millisekúndur|3 ms
+4|4 millisekúndur|4 ms
+5|5 millisekúndur|5 ms
+10|10 millisekúndur|10 ms
+11|11 millisekúndur|11 ms
+12|12 millisekúndur|12 ms
+20|20 millisekúndur|20 ms
+21|21 millisekúnda|21 ms
+22|22 millisekúndur|22 ms
+25|25 millisekúndur|25 ms
+100|100 millisekúndur|100 ms
+101|101 millisekúnda|101 ms
+102|102 millisekúndur|102 ms
+111|111 millisekúndur|111 ms
+420|420 millisekúndur|420 ms
+500|500 millisekúndur|500 ms
+999|999 millisekúndur|999 ms
+""",
+    "et" to """
+1|1 millisekund|1 ms
+2|2 millisekundit|2 ms
+3|3 millisekundit|3 ms
+4|4 millisekundit|4 ms
+5|5 millisekundit|5 ms
+10|10 millisekundit|10 ms
+11|11 millisekundit|11 ms
+12|12 millisekundit|12 ms
+20|20 millisekundit|20 ms
+21|21 millisekundit|21 ms
+22|22 millisekundit|22 ms
+25|25 millisekundit|25 ms
+100|100 millisekundit|100 ms
+101|101 millisekundit|101 ms
+102|102 millisekundit|102 ms
+111|111 millisekundit|111 ms
+420|420 millisekundit|420 ms
+500|500 millisekundit|500 ms
+999|999 millisekundit|999 ms
+""",
+    "fi" to """
+1|1 millisekunti|1 ms
+2|2 millisekuntia|2 ms
+3|3 millisekuntia|3 ms
+4|4 millisekuntia|4 ms
+5|5 millisekuntia|5 ms
+10|10 millisekuntia|10 ms
+11|11 millisekuntia|11 ms
+12|12 millisekuntia|12 ms
+20|20 millisekuntia|20 ms
+21|21 millisekuntia|21 ms
+22|22 millisekuntia|22 ms
+25|25 millisekuntia|25 ms
+100|100 millisekuntia|100 ms
+101|101 millisekuntia|101 ms
+102|102 millisekuntia|102 ms
+111|111 millisekuntia|111 ms
+420|420 millisekuntia|420 ms
+500|500 millisekuntia|500 ms
+999|999 millisekuntia|999 ms
+""",
+    "vi" to """
+1|1 mili giây|1 mili giây
+2|2 mili giây|2 mili giây
+3|3 mili giây|3 mili giây
+4|4 mili giây|4 mili giây
+5|5 mili giây|5 mili giây
+10|10 mili giây|10 mili giây
+11|11 mili giây|11 mili giây
+12|12 mili giây|12 mili giây
+20|20 mili giây|20 mili giây
+21|21 mili giây|21 mili giây
+22|22 mili giây|22 mili giây
+25|25 mili giây|25 mili giây
+100|100 mili giây|100 mili giây
+101|101 mili giây|101 mili giây
+102|102 mili giây|102 mili giây
+111|111 mili giây|111 mili giây
+420|420 mili giây|420 mili giây
+500|500 mili giây|500 mili giây
+999|999 mili giây|999 mili giây
+""",
+    "el" to """
+1|1 χιλιοστό του δευτερολέπτου|1 ms
+2|2 χιλιοστά του δευτερολέπτου|2 ms
+3|3 χιλιοστά του δευτερολέπτου|3 ms
+4|4 χιλιοστά του δευτερολέπτου|4 ms
+5|5 χιλιοστά του δευτερολέπτου|5 ms
+10|10 χιλιοστά του δευτερολέπτου|10 ms
+11|11 χιλιοστά του δευτερολέπτου|11 ms
+12|12 χιλιοστά του δευτερολέπτου|12 ms
+20|20 χιλιοστά του δευτερολέπτου|20 ms
+21|21 χιλιοστά του δευτερολέπτου|21 ms
+22|22 χιλιοστά του δευτερολέπτου|22 ms
+25|25 χιλιοστά του δευτερολέπτου|25 ms
+100|100 χιλιοστά του δευτερολέπτου|100 ms
+101|101 χιλιοστά του δευτερολέπτου|101 ms
+102|102 χιλιοστά του δευτερολέπτου|102 ms
+111|111 χιλιοστά του δευτερολέπτου|111 ms
+420|420 χιλιοστά του δευτερολέπτου|420 ms
+500|500 χιλιοστά του δευτερολέπτου|500 ms
+999|999 χιλιοστά του δευτερολέπτου|999 ms
+""",
+    "hu" to """
+1|1 ezredmásodperc|1 ms
+2|2 ezredmásodperc|2 ms
+3|3 ezredmásodperc|3 ms
+4|4 ezredmásodperc|4 ms
+5|5 ezredmásodperc|5 ms
+10|10 ezredmásodperc|10 ms
+11|11 ezredmásodperc|11 ms
+12|12 ezredmásodperc|12 ms
+20|20 ezredmásodperc|20 ms
+21|21 ezredmásodperc|21 ms
+22|22 ezredmásodperc|22 ms
+25|25 ezredmásodperc|25 ms
+100|100 ezredmásodperc|100 ms
+101|101 ezredmásodperc|101 ms
+102|102 ezredmásodperc|102 ms
+111|111 ezredmásodperc|111 ms
+420|420 ezredmásodperc|420 ms
+500|500 ezredmásodperc|500 ms
+999|999 ezredmásodperc|999 ms
+""",
+    "ro" to """
+1|1 milisecundă|1 ms
+2|2 milisecunde|2 ms
+3|3 milisecunde|3 ms
+4|4 milisecunde|4 ms
+5|5 milisecunde|5 ms
+10|10 milisecunde|10 ms
+11|11 milisecunde|11 ms
+12|12 milisecunde|12 ms
+20|20 de milisecunde|20 ms
+21|21 de milisecunde|21 ms
+22|22 de milisecunde|22 ms
+25|25 de milisecunde|25 ms
+100|100 de milisecunde|100 ms
+101|101 milisecunde|101 ms
+102|102 milisecunde|102 ms
+111|111 milisecunde|111 ms
+420|420 de milisecunde|420 ms
+500|500 de milisecunde|500 ms
+999|999 de milisecunde|999 ms
+""",
+    "tr" to """
+1|1 milisaniye|1 msn
+2|2 milisaniye|2 msn
+3|3 milisaniye|3 msn
+4|4 milisaniye|4 msn
+5|5 milisaniye|5 msn
+10|10 milisaniye|10 msn
+11|11 milisaniye|11 msn
+12|12 milisaniye|12 msn
+20|20 milisaniye|20 msn
+21|21 milisaniye|21 msn
+22|22 milisaniye|22 msn
+25|25 milisaniye|25 msn
+100|100 milisaniye|100 msn
+101|101 milisaniye|101 msn
+102|102 milisaniye|102 msn
+111|111 milisaniye|111 msn
+420|420 milisaniye|420 msn
+500|500 milisaniye|500 msn
+999|999 milisaniye|999 msn
+""",
+    "ru" to """
+1|1 миллисекунда|1 мс
+2|2 миллисекунды|2 мс
+3|3 миллисекунды|3 мс
+4|4 миллисекунды|4 мс
+5|5 миллисекунд|5 мс
+10|10 миллисекунд|10 мс
+11|11 миллисекунд|11 мс
+12|12 миллисекунд|12 мс
+20|20 миллисекунд|20 мс
+21|21 миллисекунда|21 мс
+22|22 миллисекунды|22 мс
+25|25 миллисекунд|25 мс
+100|100 миллисекунд|100 мс
+101|101 миллисекунда|101 мс
+102|102 миллисекунды|102 мс
+111|111 миллисекунд|111 мс
+420|420 миллисекунд|420 мс
+500|500 миллисекунд|500 мс
+999|999 миллисекунд|999 мс
+""",
+    "uk" to """
+1|1 мілісекунда|1 мс
+2|2 мілісекунди|2 мс
+3|3 мілісекунди|3 мс
+4|4 мілісекунди|4 мс
+5|5 мілісекунд|5 мс
+10|10 мілісекунд|10 мс
+11|11 мілісекунд|11 мс
+12|12 мілісекунд|12 мс
+20|20 мілісекунд|20 мс
+21|21 мілісекунда|21 мс
+22|22 мілісекунди|22 мс
+25|25 мілісекунд|25 мс
+100|100 мілісекунд|100 мс
+101|101 мілісекунда|101 мс
+102|102 мілісекунди|102 мс
+111|111 мілісекунд|111 мс
+420|420 мілісекунд|420 мс
+500|500 мілісекунд|500 мс
+999|999 мілісекунд|999 мс
+""",
+    "be" to """
+1|1 мілісекунда|1 мс
+2|2 мілісекунды|2 мс
+3|3 мілісекунды|3 мс
+4|4 мілісекунды|4 мс
+5|5 мілісекунд|5 мс
+10|10 мілісекунд|10 мс
+11|11 мілісекунд|11 мс
+12|12 мілісекунд|12 мс
+20|20 мілісекунд|20 мс
+21|21 мілісекунда|21 мс
+22|22 мілісекунды|22 мс
+25|25 мілісекунд|25 мс
+100|100 мілісекунд|100 мс
+101|101 мілісекунда|101 мс
+102|102 мілісекунды|102 мс
+111|111 мілісекунд|111 мс
+420|420 мілісекунд|420 мс
+500|500 мілісекунд|500 мс
+999|999 мілісекунд|999 мс
+""",
+    "pl" to """
+1|1 milisekunda|1 ms
+2|2 milisekundy|2 ms
+3|3 milisekundy|3 ms
+4|4 milisekundy|4 ms
+5|5 milisekund|5 ms
+10|10 milisekund|10 ms
+11|11 milisekund|11 ms
+12|12 milisekund|12 ms
+20|20 milisekund|20 ms
+21|21 milisekund|21 ms
+22|22 milisekundy|22 ms
+25|25 milisekund|25 ms
+100|100 milisekund|100 ms
+101|101 milisekund|101 ms
+102|102 milisekundy|102 ms
+111|111 milisekund|111 ms
+420|420 milisekund|420 ms
+500|500 milisekund|500 ms
+999|999 milisekund|999 ms
+""",
+    "cs" to """
+1|1 milisekunda|1 ms
+2|2 milisekundy|2 ms
+3|3 milisekundy|3 ms
+4|4 milisekundy|4 ms
+5|5 milisekund|5 ms
+10|10 milisekund|10 ms
+11|11 milisekund|11 ms
+12|12 milisekund|12 ms
+20|20 milisekund|20 ms
+21|21 milisekund|21 ms
+22|22 milisekund|22 ms
+25|25 milisekund|25 ms
+100|100 milisekund|100 ms
+101|101 milisekund|101 ms
+102|102 milisekund|102 ms
+111|111 milisekund|111 ms
+420|420 milisekund|420 ms
+500|500 milisekund|500 ms
+999|999 milisekund|999 ms
+""",
+    "sk" to """
+1|1 milisekunda|1 ms
+2|2 milisekundy|2 ms
+3|3 milisekundy|3 ms
+4|4 milisekundy|4 ms
+5|5 milisekúnd|5 ms
+10|10 milisekúnd|10 ms
+11|11 milisekúnd|11 ms
+12|12 milisekúnd|12 ms
+20|20 milisekúnd|20 ms
+21|21 milisekúnd|21 ms
+22|22 milisekúnd|22 ms
+25|25 milisekúnd|25 ms
+100|100 milisekúnd|100 ms
+101|101 milisekúnd|101 ms
+102|102 milisekúnd|102 ms
+111|111 milisekúnd|111 ms
+420|420 milisekúnd|420 ms
+500|500 milisekúnd|500 ms
+999|999 milisekúnd|999 ms
+""",
+    "sl" to """
+1|1 milisekunda|1 ms
+2|2 millisekundi|2 ms
+3|3 milisekunde|3 ms
+4|4 milisekunde|4 ms
+5|5 milisekund|5 ms
+10|10 milisekund|10 ms
+11|11 milisekund|11 ms
+12|12 milisekund|12 ms
+20|20 milisekund|20 ms
+21|21 milisekund|21 ms
+22|22 milisekund|22 ms
+25|25 milisekund|25 ms
+100|100 milisekund|100 ms
+101|101 milisekunda|101 ms
+102|102 millisekundi|102 ms
+111|111 milisekund|111 ms
+420|420 milisekund|420 ms
+500|500 milisekund|500 ms
+999|999 milisekund|999 ms
+""",
+    "hr" to """
+1|1 milisekunda|1 ms
+2|2 milisekunde|2 ms
+3|3 milisekunde|3 ms
+4|4 milisekunde|4 ms
+5|5 milisekundi|5 ms
+10|10 milisekundi|10 ms
+11|11 milisekundi|11 ms
+12|12 milisekundi|12 ms
+20|20 milisekundi|20 ms
+21|21 milisekunda|21 ms
+22|22 milisekunde|22 ms
+25|25 milisekundi|25 ms
+100|100 milisekundi|100 ms
+101|101 milisekunda|101 ms
+102|102 milisekunde|102 ms
+111|111 milisekundi|111 ms
+420|420 milisekundi|420 ms
+500|500 milisekundi|500 ms
+999|999 milisekundi|999 ms
+""",
+    "sr" to """
+1|1 милисекунда|1 ms
+2|2 милисекунде|2 ms
+3|3 милисекунде|3 ms
+4|4 милисекунде|4 ms
+5|5 милисекунди|5 ms
+10|10 милисекунди|10 ms
+11|11 милисекунди|11 ms
+12|12 милисекунди|12 ms
+20|20 милисекунди|20 ms
+21|21 милисекунда|21 ms
+22|22 милисекунде|22 ms
+25|25 милисекунди|25 ms
+100|100 милисекунди|100 ms
+101|101 милисекунда|101 ms
+102|102 милисекунде|102 ms
+111|111 милисекунди|111 ms
+420|420 милисекунди|420 ms
+500|500 милисекунди|500 ms
+999|999 милисекунди|999 ms
+""",
+    "bg" to """
+1|1 милисекунда|1 мсек
+2|2 милисекунди|2 мсек
+3|3 милисекунди|3 мсек
+4|4 милисекунди|4 мсек
+5|5 милисекунди|5 мсек
+10|10 милисекунди|10 мсек
+11|11 милисекунди|11 мсек
+12|12 милисекунди|12 мсек
+20|20 милисекунди|20 мсек
+21|21 милисекунди|21 мсек
+22|22 милисекунди|22 мсек
+25|25 милисекунди|25 мсек
+100|100 милисекунди|100 мсек
+101|101 милисекунди|101 мсек
+102|102 милисекунди|102 мсек
+111|111 милисекунди|111 мсек
+420|420 милисекунди|420 мсек
+500|500 милисекунди|500 мсек
+999|999 милисекунди|999 мсек
+""",
+    "mk" to """
+1|1 милисекунда|1 мс
+2|2 милисекунди|2 мс
+3|3 милисекунди|3 мс
+4|4 милисекунди|4 мс
+5|5 милисекунди|5 мс
+10|10 милисекунди|10 мс
+11|11 милисекунди|11 мс
+12|12 милисекунди|12 мс
+20|20 милисекунди|20 мс
+21|21 милисекунда|21 мс
+22|22 милисекунди|22 мс
+25|25 милисекунди|25 мс
+100|100 милисекунди|100 мс
+101|101 милисекунда|101 мс
+102|102 милисекунди|102 мс
+111|111 милисекунди|111 мс
+420|420 милисекунди|420 мс
+500|500 милисекунди|500 мс
+999|999 милисекунди|999 мс
+""",
+    "fr" to """
+1|1 milliseconde|1 ms
+2|2 millisecondes|2 ms
+3|3 millisecondes|3 ms
+4|4 millisecondes|4 ms
+5|5 millisecondes|5 ms
+10|10 millisecondes|10 ms
+11|11 millisecondes|11 ms
+12|12 millisecondes|12 ms
+20|20 millisecondes|20 ms
+21|21 millisecondes|21 ms
+22|22 millisecondes|22 ms
+25|25 millisecondes|25 ms
+100|100 millisecondes|100 ms
+101|101 millisecondes|101 ms
+102|102 millisecondes|102 ms
+111|111 millisecondes|111 ms
+420|420 millisecondes|420 ms
+500|500 millisecondes|500 ms
+999|999 millisecondes|999 ms
+""",
+    "it" to """
+1|1 millisecondo|1 ms
+2|2 millisecondi|2 ms
+3|3 millisecondi|3 ms
+4|4 millisecondi|4 ms
+5|5 millisecondi|5 ms
+10|10 millisecondi|10 ms
+11|11 millisecondi|11 ms
+12|12 millisecondi|12 ms
+20|20 millisecondi|20 ms
+21|21 millisecondi|21 ms
+22|22 millisecondi|22 ms
+25|25 millisecondi|25 ms
+100|100 millisecondi|100 ms
+101|101 millisecondi|101 ms
+102|102 millisecondi|102 ms
+111|111 millisecondi|111 ms
+420|420 millisecondi|420 ms
+500|500 millisecondi|500 ms
+999|999 millisecondi|999 ms
+""",
+    "es" to """
+1|1 milisegundo|1 ms
+2|2 milisegundos|2 ms
+3|3 milisegundos|3 ms
+4|4 milisegundos|4 ms
+5|5 milisegundos|5 ms
+10|10 milisegundos|10 ms
+11|11 milisegundos|11 ms
+12|12 milisegundos|12 ms
+20|20 milisegundos|20 ms
+21|21 milisegundos|21 ms
+22|22 milisegundos|22 ms
+25|25 milisegundos|25 ms
+100|100 milisegundos|100 ms
+101|101 milisegundos|101 ms
+102|102 milisegundos|102 ms
+111|111 milisegundos|111 ms
+420|420 milisegundos|420 ms
+500|500 milisegundos|500 ms
+999|999 milisegundos|999 ms
+""",
+    "pt" to """
+1|1 milissegundo|1 ms
+2|2 milissegundos|2 ms
+3|3 milissegundos|3 ms
+4|4 milissegundos|4 ms
+5|5 milissegundos|5 ms
+10|10 milissegundos|10 ms
+11|11 milissegundos|11 ms
+12|12 milissegundos|12 ms
+20|20 milissegundos|20 ms
+21|21 milissegundos|21 ms
+22|22 milissegundos|22 ms
+25|25 milissegundos|25 ms
+100|100 milissegundos|100 ms
+101|101 milissegundos|101 ms
+102|102 milissegundos|102 ms
+111|111 milissegundos|111 ms
+420|420 milissegundos|420 ms
+500|500 milissegundos|500 ms
+999|999 milissegundos|999 ms
+""",
+    "ca" to """
+1|1 mil·lisegon|1 ms
+2|2 mil·lisegons|2 ms
+3|3 mil·lisegons|3 ms
+4|4 mil·lisegons|4 ms
+5|5 mil·lisegons|5 ms
+10|10 mil·lisegons|10 ms
+11|11 mil·lisegons|11 ms
+12|12 mil·lisegons|12 ms
+20|20 mil·lisegons|20 ms
+21|21 mil·lisegons|21 ms
+22|22 mil·lisegons|22 ms
+25|25 mil·lisegons|25 ms
+100|100 mil·lisegons|100 ms
+101|101 mil·lisegons|101 ms
+102|102 mil·lisegons|102 ms
+111|111 mil·lisegons|111 ms
+420|420 mil·lisegons|420 ms
+500|500 mil·lisegons|500 ms
+999|999 mil·lisegons|999 ms
+""",
+    "gl" to """
+1|1 milisegundo|1 ms
+2|2 milisegundos|2 ms
+3|3 milisegundos|3 ms
+4|4 milisegundos|4 ms
+5|5 milisegundos|5 ms
+10|10 milisegundos|10 ms
+11|11 milisegundos|11 ms
+12|12 milisegundos|12 ms
+20|20 milisegundos|20 ms
+21|21 milisegundos|21 ms
+22|22 milisegundos|22 ms
+25|25 milisegundos|25 ms
+100|100 milisegundos|100 ms
+101|101 milisegundos|101 ms
+102|102 milisegundos|102 ms
+111|111 milisegundos|111 ms
+420|420 milisegundos|420 ms
+500|500 milisegundos|500 ms
+999|999 milisegundos|999 ms
+""",
+    "hi" to """
+1|1 मिलीसेकंड|1 मि॰से॰
+2|2 मिलीसेकंड|2 मि॰से॰
+3|3 मिलीसेकंड|3 मि॰से॰
+4|4 मिलीसेकंड|4 मि॰से॰
+5|5 मिलीसेकंड|5 मि॰से॰
+10|10 मिलीसेकंड|10 मि॰से॰
+11|11 मिलीसेकंड|11 मि॰से॰
+12|12 मिलीसेकंड|12 मि॰से॰
+20|20 मिलीसेकंड|20 मि॰से॰
+21|21 मिलीसेकंड|21 मि॰से॰
+22|22 मिलीसेकंड|22 मि॰से॰
+25|25 मिलीसेकंड|25 मि॰से॰
+100|100 मिलीसेकंड|100 मि॰से॰
+101|101 मिलीसेकंड|101 मि॰से॰
+102|102 मिलीसेकंड|102 मि॰से॰
+111|111 मिलीसेकंड|111 मि॰से॰
+420|420 मिलीसेकंड|420 मि॰से॰
+500|500 मिलीसेकंड|500 मि॰से॰
+999|999 मिलीसेकंड|999 मि॰से॰
+""",
+    "ar" to """
+1|1 ملي ثانية|1 ملي ث
+2|2 ملي ثانية|2 ملي ث
+3|3 ملي ثانية|3 ملي ث
+4|4 ملي ثانية|4 ملي ث
+5|5 ملي ثانية|5 ملي ث
+10|10 ملي ثانية|10 ملي ث
+11|11 ملي ثانية|11 ملي ث
+12|12 ملي ثانية|12 ملي ث
+20|20 ملي ثانية|20 ملي ث
+21|21 ملي ثانية|21 ملي ث
+22|22 ملي ثانية|22 ملي ث
+25|25 ملي ثانية|25 ملي ث
+100|100 ملي ثانية|100 ملي ث
+101|101 ملي ثانية|101 ملي ث
+102|102 ملي ثانية|102 ملي ث
+111|111 ملي ثانية|111 ملي ث
+420|420 ملي ثانية|420 ملي ث
+500|500 ملي ثانية|500 ملي ث
+999|999 ملي ثانية|999 ملي ث
+""",
+    "he" to """
+1|1 אלפית שנייה|1 ms
+2|2 אלפיות שנייה|2 ms
+3|3 אלפיות שנייה|3 ms
+4|4 אלפיות שנייה|4 ms
+5|5 אלפיות שנייה|5 ms
+10|10 אלפיות שנייה|10 ms
+11|11 אלפיות שנייה|11 ms
+12|12 אלפיות שנייה|12 ms
+20|20 אלפיות שנייה|20 ms
+21|21 אלפיות שנייה|21 ms
+22|22 אלפיות שנייה|22 ms
+25|25 אלפיות שנייה|25 ms
+100|100 אלפיות שנייה|100 ms
+101|101 אלפיות שנייה|101 ms
+102|102 אלפיות שנייה|102 ms
+111|111 אלפיות שנייה|111 ms
+420|420 אלפיות שנייה|420 ms
+500|500 אלפיות שנייה|500 ms
+999|999 אלפיות שנייה|999 ms
+""",
+    "fa" to """
+1|1 میلی‌ثانیه|1 میلی‌ثانیه
+2|2 میلی‌ثانیه|2 میلی‌ثانیه
+3|3 میلی‌ثانیه|3 میلی‌ثانیه
+4|4 میلی‌ثانیه|4 میلی‌ثانیه
+5|5 میلی‌ثانیه|5 میلی‌ثانیه
+10|10 میلی‌ثانیه|10 میلی‌ثانیه
+11|11 میلی‌ثانیه|11 میلی‌ثانیه
+12|12 میلی‌ثانیه|12 میلی‌ثانیه
+20|20 میلی‌ثانیه|20 میلی‌ثانیه
+21|21 میلی‌ثانیه|21 میلی‌ثانیه
+22|22 میلی‌ثانیه|22 میلی‌ثانیه
+25|25 میلی‌ثانیه|25 میلی‌ثانیه
+100|100 میلی‌ثانیه|100 میلی‌ثانیه
+101|101 میلی‌ثانیه|101 میلی‌ثانیه
+102|102 میلی‌ثانیه|102 میلی‌ثانیه
+111|111 میلی‌ثانیه|111 میلی‌ثانیه
+420|420 میلی‌ثانیه|420 میلی‌ثانیه
+500|500 میلی‌ثانیه|500 میلی‌ثانیه
+999|999 میلی‌ثانیه|999 میلی‌ثانیه
+""",
+    "th" to """
+1|1 มิลลิวินาที|1 มิลลิวินาที
+2|2 มิลลิวินาที|2 มิลลิวินาที
+3|3 มิลลิวินาที|3 มิลลิวินาที
+4|4 มิลลิวินาที|4 มิลลิวินาที
+5|5 มิลลิวินาที|5 มิลลิวินาที
+10|10 มิลลิวินาที|10 มิลลิวินาที
+11|11 มิลลิวินาที|11 มิลลิวินาที
+12|12 มิลลิวินาที|12 มิลลิวินาที
+20|20 มิลลิวินาที|20 มิลลิวินาที
+21|21 มิลลิวินาที|21 มิลลิวินาที
+22|22 มิลลิวินาที|22 มิลลิวินาที
+25|25 มิลลิวินาที|25 มิลลิวินาที
+100|100 มิลลิวินาที|100 มิลลิวินาที
+101|101 มิลลิวินาที|101 มิลลิวินาที
+102|102 มิลลิวินาที|102 มิลลิวินาที
+111|111 มิลลิวินาที|111 มิลลิวินาที
+420|420 มิลลิวินาที|420 มิลลิวินาที
+500|500 มิลลิวินาที|500 มิลลิวินาที
+999|999 มิลลิวินาที|999 มิลลิวินาที
+""",
+    "ko" to """
+1|1밀리초|1ms
+2|2밀리초|2ms
+3|3밀리초|3ms
+4|4밀리초|4ms
+5|5밀리초|5ms
+10|10밀리초|10ms
+11|11밀리초|11ms
+12|12밀리초|12ms
+20|20밀리초|20ms
+21|21밀리초|21ms
+22|22밀리초|22ms
+25|25밀리초|25ms
+100|100밀리초|100ms
+101|101밀리초|101ms
+102|102밀리초|102ms
+111|111밀리초|111ms
+420|420밀리초|420ms
+500|500밀리초|500ms
+999|999밀리초|999ms
+""",
+    "ja" to """
+1|1 ミリ秒|1 ms
+2|2 ミリ秒|2 ms
+3|3 ミリ秒|3 ms
+4|4 ミリ秒|4 ms
+5|5 ミリ秒|5 ms
+10|10 ミリ秒|10 ms
+11|11 ミリ秒|11 ms
+12|12 ミリ秒|12 ms
+20|20 ミリ秒|20 ms
+21|21 ミリ秒|21 ms
+22|22 ミリ秒|22 ms
+25|25 ミリ秒|25 ms
+100|100 ミリ秒|100 ms
+101|101 ミリ秒|101 ms
+102|102 ミリ秒|102 ms
+111|111 ミリ秒|111 ms
+420|420 ミリ秒|420 ms
+500|500 ミリ秒|500 ms
+999|999 ミリ秒|999 ms
+""",
+    "zh" to """
+1|1毫秒|1毫秒
+2|2毫秒|2毫秒
+3|3毫秒|3毫秒
+4|4毫秒|4毫秒
+5|5毫秒|5毫秒
+10|10毫秒|10毫秒
+11|11毫秒|11毫秒
+12|12毫秒|12毫秒
+20|20毫秒|20毫秒
+21|21毫秒|21毫秒
+22|22毫秒|22毫秒
+25|25毫秒|25毫秒
+100|100毫秒|100毫秒
+101|101毫秒|101毫秒
+102|102毫秒|102毫秒
+111|111毫秒|111毫秒
+420|420毫秒|420毫秒
+500|500毫秒|500毫秒
+999|999毫秒|999毫秒
+""",
+    "zh-Hant" to """
+1|1 毫秒|1 毫秒
+2|2 毫秒|2 毫秒
+3|3 毫秒|3 毫秒
+4|4 毫秒|4 毫秒
+5|5 毫秒|5 毫秒
+10|10 毫秒|10 毫秒
+11|11 毫秒|11 毫秒
+12|12 毫秒|12 毫秒
+20|20 毫秒|20 毫秒
+21|21 毫秒|21 毫秒
+22|22 毫秒|22 毫秒
+25|25 毫秒|25 毫秒
+100|100 毫秒|100 毫秒
+101|101 毫秒|101 毫秒
+102|102 毫秒|102 毫秒
+111|111 毫秒|111 毫秒
+420|420 毫秒|420 毫秒
+500|500 毫秒|500 毫秒
+999|999 毫秒|999 毫秒
+""",
+    "zh-HK" to """
+1|1 毫秒|1 毫秒
+2|2 毫秒|2 毫秒
+3|3 毫秒|3 毫秒
+4|4 毫秒|4 毫秒
+5|5 毫秒|5 毫秒
+10|10 毫秒|10 毫秒
+11|11 毫秒|11 毫秒
+12|12 毫秒|12 毫秒
+20|20 毫秒|20 毫秒
+21|21 毫秒|21 毫秒
+22|22 毫秒|22 毫秒
+25|25 毫秒|25 毫秒
+100|100 毫秒|100 毫秒
+101|101 毫秒|101 毫秒
+102|102 毫秒|102 毫秒
+111|111 毫秒|111 毫秒
+420|420 毫秒|420 毫秒
+500|500 毫秒|500 毫秒
+999|999 毫秒|999 毫秒
+""",
+    "eu" to """
+1|1 milisegundo|1 ms
+2|2 milisegundo|2 ms
+3|3 milisegundo|3 ms
+4|4 milisegundo|4 ms
+5|5 milisegundo|5 ms
+10|10 milisegundo|10 ms
+11|11 milisegundo|11 ms
+12|12 milisegundo|12 ms
+20|20 milisegundo|20 ms
+21|21 milisegundo|21 ms
+22|22 milisegundo|22 ms
+25|25 milisegundo|25 ms
+100|100 milisegundo|100 ms
+101|101 milisegundo|101 ms
+102|102 milisegundo|102 ms
+111|111 milisegundo|111 ms
+420|420 milisegundo|420 ms
+500|500 milisegundo|500 ms
+999|999 milisegundo|999 ms
+""",
+    "hy" to """
+1|1 միլիվայրկյան|1 մվ
+2|2 միլիվայրկյան|2 մվ
+3|3 միլիվայրկյան|3 մվ
+4|4 միլիվայրկյան|4 մվ
+5|5 միլիվայրկյան|5 մվ
+10|10 միլիվայրկյան|10 մվ
+11|11 միլիվայրկյան|11 մվ
+12|12 միլիվայրկյան|12 մվ
+20|20 միլիվայրկյան|20 մվ
+21|21 միլիվայրկյան|21 մվ
+22|22 միլիվայրկյան|22 մվ
+25|25 միլիվայրկյան|25 մվ
+100|100 միլիվայրկյան|100 մվ
+101|101 միլիվայրկյան|101 մվ
+102|102 միլիվայրկյան|102 մվ
+111|111 միլիվայրկյան|111 մվ
+420|420 միլիվայրկյան|420 մվ
+500|500 միլիվայրկյան|500 մվ
+999|999 միլիվայրկյան|999 մվ
+""",
+    "ka" to """
+1|1 მილიწამი|1 მწმ
+2|2 მილიწამი|2 მწმ
+3|3 მილიწამი|3 მწმ
+4|4 მილიწამი|4 მწმ
+5|5 მილიწამი|5 მწმ
+10|10 მილიწამი|10 მწმ
+11|11 მილიწამი|11 მწმ
+12|12 მილიწამი|12 მწმ
+20|20 მილიწამი|20 მწმ
+21|21 მილიწამი|21 მწმ
+22|22 მილიწამი|22 მწმ
+25|25 მილიწამი|25 მწმ
+100|100 მილიწამი|100 მწმ
+101|101 მილიწამი|101 მწმ
+102|102 მილიწამი|102 მწმ
+111|111 მილიწამი|111 მწმ
+420|420 მილიწამი|420 მწმ
+500|500 მილიწამი|500 მწმ
+999|999 მილიწამი|999 მწმ
+""",
+    "az" to """
+1|1 millisaniyə|1 msan
+2|2 millisaniyə|2 msan
+3|3 millisaniyə|3 msan
+4|4 millisaniyə|4 msan
+5|5 millisaniyə|5 msan
+10|10 millisaniyə|10 msan
+11|11 millisaniyə|11 msan
+12|12 millisaniyə|12 msan
+20|20 millisaniyə|20 msan
+21|21 millisaniyə|21 msan
+22|22 millisaniyə|22 msan
+25|25 millisaniyə|25 msan
+100|100 millisaniyə|100 msan
+101|101 millisaniyə|101 msan
+102|102 millisaniyə|102 msan
+111|111 millisaniyə|111 msan
+420|420 millisaniyə|420 msan
+500|500 millisaniyə|500 msan
+999|999 millisaniyə|999 msan
+""",
+    "uz" to """
+1|1 millisoniya|1 ms
+2|2 millisoniya|2 ms
+3|3 millisoniya|3 ms
+4|4 millisoniya|4 ms
+5|5 millisoniya|5 ms
+10|10 millisoniya|10 ms
+11|11 millisoniya|11 ms
+12|12 millisoniya|12 ms
+20|20 millisoniya|20 ms
+21|21 millisoniya|21 ms
+22|22 millisoniya|22 ms
+25|25 millisoniya|25 ms
+100|100 millisoniya|100 ms
+101|101 millisoniya|101 ms
+102|102 millisoniya|102 ms
+111|111 millisoniya|111 ms
+420|420 millisoniya|420 ms
+500|500 millisoniya|500 ms
+999|999 millisoniya|999 ms
+""",
+    "kk" to """
+1|1 миллисекунд|1 мс
+2|2 миллисекунд|2 мс
+3|3 миллисекунд|3 мс
+4|4 миллисекунд|4 мс
+5|5 миллисекунд|5 мс
+10|10 миллисекунд|10 мс
+11|11 миллисекунд|11 мс
+12|12 миллисекунд|12 мс
+20|20 миллисекунд|20 мс
+21|21 миллисекунд|21 мс
+22|22 миллисекунд|22 мс
+25|25 миллисекунд|25 мс
+100|100 миллисекунд|100 мс
+101|101 миллисекунд|101 мс
+102|102 миллисекунд|102 мс
+111|111 миллисекунд|111 мс
+420|420 миллисекунд|420 мс
+500|500 миллисекунд|500 мс
+999|999 миллисекунд|999 мс
+""",
+    "lt" to """
+1|1 milisekundė|1 ms
+2|2 milisekundės|2 ms
+3|3 milisekundės|3 ms
+4|4 milisekundės|4 ms
+5|5 milisekundės|5 ms
+10|10 milisekundžių|10 ms
+11|11 milisekundžių|11 ms
+12|12 milisekundžių|12 ms
+20|20 milisekundžių|20 ms
+21|21 milisekundė|21 ms
+22|22 milisekundės|22 ms
+25|25 milisekundės|25 ms
+100|100 milisekundžių|100 ms
+101|101 milisekundė|101 ms
+102|102 milisekundės|102 ms
+111|111 milisekundžių|111 ms
+420|420 milisekundžių|420 ms
+500|500 milisekundžių|500 ms
+999|999 milisekundės|999 ms
+""",
+    "lv" to """
+1|1 milisekunde|1 ms
+2|2 milisekundes|2 ms
+3|3 milisekundes|3 ms
+4|4 milisekundes|4 ms
+5|5 milisekundes|5 ms
+10|10 milisekunžu|10 ms
+11|11 milisekunžu|11 ms
+12|12 milisekunžu|12 ms
+20|20 milisekunžu|20 ms
+21|21 milisekunde|21 ms
+22|22 milisekundes|22 ms
+25|25 milisekundes|25 ms
+100|100 milisekunžu|100 ms
+101|101 milisekunde|101 ms
+102|102 milisekundes|102 ms
+111|111 milisekunžu|111 ms
+420|420 milisekunžu|420 ms
+500|500 milisekunžu|500 ms
+999|999 milisekundes|999 ms
+""",
+    "sq" to """
+1|1 milisekondë|1 milisek.
+2|2 milisekonda|2 milisek.
+3|3 milisekonda|3 milisek.
+4|4 milisekonda|4 milisek.
+5|5 milisekonda|5 milisek.
+10|10 milisekonda|10 milisek.
+11|11 milisekonda|11 milisek.
+12|12 milisekonda|12 milisek.
+20|20 milisekonda|20 milisek.
+21|21 milisekonda|21 milisek.
+22|22 milisekonda|22 milisek.
+25|25 milisekonda|25 milisek.
+100|100 milisekonda|100 milisek.
+101|101 milisekonda|101 milisek.
+102|102 milisekonda|102 milisek.
+111|111 milisekonda|111 milisek.
+420|420 milisekonda|420 milisek.
+500|500 milisekonda|500 milisek.
+999|999 milisekonda|999 milisek.
+""",
+    "id" to """
+1|1 milidetik|1 md
+2|2 milidetik|2 md
+3|3 milidetik|3 md
+4|4 milidetik|4 md
+5|5 milidetik|5 md
+10|10 milidetik|10 md
+11|11 milidetik|11 md
+12|12 milidetik|12 md
+20|20 milidetik|20 md
+21|21 milidetik|21 md
+22|22 milidetik|22 md
+25|25 milidetik|25 md
+100|100 milidetik|100 md
+101|101 milidetik|101 md
+102|102 milidetik|102 md
+111|111 milidetik|111 md
+420|420 milidetik|420 md
+500|500 milidetik|500 md
+999|999 milidetik|999 md
+""",
+    "ms" to """
+1|1 milisaat|1 ms
+2|2 milisaat|2 ms
+3|3 milisaat|3 ms
+4|4 milisaat|4 ms
+5|5 milisaat|5 ms
+10|10 milisaat|10 ms
+11|11 milisaat|11 ms
+12|12 milisaat|12 ms
+20|20 milisaat|20 ms
+21|21 milisaat|21 ms
+22|22 milisaat|22 ms
+25|25 milisaat|25 ms
+100|100 milisaat|100 ms
+101|101 milisaat|101 ms
+102|102 milisaat|102 ms
+111|111 milisaat|111 ms
+420|420 milisaat|420 ms
+500|500 milisaat|500 ms
+999|999 milisaat|999 ms
+""",
+    "sw" to """
+1|millisekunde 1|ms 1
+2|millisekunde 2|ms 2
+3|millisekunde 3|ms 3
+4|millisekunde 4|ms 4
+5|millisekunde 5|ms 5
+10|millisekunde 10|ms 10
+11|millisekunde 11|ms 11
+12|millisekunde 12|ms 12
+20|millisekunde 20|ms 20
+21|millisekunde 21|ms 21
+22|millisekunde 22|ms 22
+25|millisekunde 25|ms 25
+100|millisekunde 100|ms 100
+101|millisekunde 101|ms 101
+102|millisekunde 102|ms 102
+111|millisekunde 111|ms 111
+420|millisekunde 420|ms 420
+500|millisekunde 500|ms 500
+999|millisekunde 999|ms 999
+""",
+    "bn" to """
+1|1 মিলিসেকেন্ড|1 ms
+2|2 মিলিসেকেন্ড|2 ms
+3|3 মিলিসেকেন্ড|3 ms
+4|4 মিলিসেকেন্ড|4 ms
+5|5 মিলিসেকেন্ড|5 ms
+10|10 মিলিসেকেন্ড|10 ms
+11|11 মিলিসেকেন্ড|11 ms
+12|12 মিলিসেকেন্ড|12 ms
+20|20 মিলিসেকেন্ড|20 ms
+21|21 মিলিসেকেন্ড|21 ms
+22|22 মিলিসেকেন্ড|22 ms
+25|25 মিলিসেকেন্ড|25 ms
+100|100 মিলিসেকেন্ড|100 ms
+101|101 মিলিসেকেন্ড|101 ms
+102|102 মিলিসেকেন্ড|102 ms
+111|111 মিলিসেকেন্ড|111 ms
+420|420 মিলিসেকেন্ড|420 ms
+500|500 মিলিসেকেন্ড|500 ms
+999|999 মিলিসেকেন্ড|999 ms
+""",
+    "gu" to """
+1|1 મિલિસેકન્ડ|1 મિસે
+2|2 મિલિસેકન્ડ|2 મિસે
+3|3 મિલિસેકન્ડ|3 મિસે
+4|4 મિલિસેકન્ડ|4 મિસે
+5|5 મિલિસેકન્ડ|5 મિસે
+10|10 મિલિસેકન્ડ|10 મિસે
+11|11 મિલિસેકન્ડ|11 મિસે
+12|12 મિલિસેકન્ડ|12 મિસે
+20|20 મિલિસેકન્ડ|20 મિસે
+21|21 મિલિસેકન્ડ|21 મિસે
+22|22 મિલિસેકન્ડ|22 મિસે
+25|25 મિલિસેકન્ડ|25 મિસે
+100|100 મિલિસેકન્ડ|100 મિસે
+101|101 મિલિસેકન્ડ|101 મિસે
+102|102 મિલિસેકન્ડ|102 મિસે
+111|111 મિલિસેકન્ડ|111 મિસે
+420|420 મિલિસેકન્ડ|420 મિસે
+500|500 મિલિસેકન્ડ|500 મિસે
+999|999 મિલિસેકન્ડ|999 મિસે
+""",
+    "kn" to """
+1|1 ಮಿಲಿಸೆಕೆಂಡ್|1 ಮಿ.ಸೆ.
+2|2 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|2 ಮಿ.ಸೆ.
+3|3 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|3 ಮಿ.ಸೆ.
+4|4 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|4 ಮಿ.ಸೆ.
+5|5 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|5 ಮಿ.ಸೆ.
+10|10 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|10 ಮಿ.ಸೆ.
+11|11 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|11 ಮಿ.ಸೆ.
+12|12 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|12 ಮಿ.ಸೆ.
+20|20 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|20 ಮಿ.ಸೆ.
+21|21 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|21 ಮಿ.ಸೆ.
+22|22 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|22 ಮಿ.ಸೆ.
+25|25 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|25 ಮಿ.ಸೆ.
+100|100 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|100 ಮಿ.ಸೆ.
+101|101 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|101 ಮಿ.ಸೆ.
+102|102 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|102 ಮಿ.ಸೆ.
+111|111 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|111 ಮಿ.ಸೆ.
+420|420 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|420 ಮಿ.ಸೆ.
+500|500 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|500 ಮಿ.ಸೆ.
+999|999 ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳು|999 ಮಿ.ಸೆ.
+""",
+    "ml" to """
+1|1 മില്ലിസെക്കൻഡ്|1 ms
+2|2 മില്ലിസെക്കൻഡ്|2 ms
+3|3 മില്ലിസെക്കൻഡ്|3 ms
+4|4 മില്ലിസെക്കൻഡ്|4 ms
+5|5 മില്ലിസെക്കൻഡ്|5 ms
+10|10 മില്ലിസെക്കൻഡ്|10 ms
+11|11 മില്ലിസെക്കൻഡ്|11 ms
+12|12 മില്ലിസെക്കൻഡ്|12 ms
+20|20 മില്ലിസെക്കൻഡ്|20 ms
+21|21 മില്ലിസെക്കൻഡ്|21 ms
+22|22 മില്ലിസെക്കൻഡ്|22 ms
+25|25 മില്ലിസെക്കൻഡ്|25 ms
+100|100 മില്ലിസെക്കൻഡ്|100 ms
+101|101 മില്ലിസെക്കൻഡ്|101 ms
+102|102 മില്ലിസെക്കൻഡ്|102 ms
+111|111 മില്ലിസെക്കൻഡ്|111 ms
+420|420 മില്ലിസെക്കൻഡ്|420 ms
+500|500 മില്ലിസെക്കൻഡ്|500 ms
+999|999 മില്ലിസെക്കൻഡ്|999 ms
+""",
+    "mr" to """
+1|1 मिलिसेकंद|1 मिलिसे
+2|2 मिलिसेकंद|2 मिलिसे
+3|3 मिलिसेकंद|3 मिलिसे
+4|4 मिलिसेकंद|4 मिलिसे
+5|5 मिलिसेकंद|5 मिलिसे
+10|10 मिलिसेकंद|10 मिलिसे
+11|11 मिलिसेकंद|11 मिलिसे
+12|12 मिलिसेकंद|12 मिलिसे
+20|20 मिलिसेकंद|20 मिलिसे
+21|21 मिलिसेकंद|21 मिलिसे
+22|22 मिलिसेकंद|22 मिलिसे
+25|25 मिलिसेकंद|25 मिलिसे
+100|100 मिलिसेकंद|100 मिलिसे
+101|101 मिलिसेकंद|101 मिलिसे
+102|102 मिलिसेकंद|102 मिलिसे
+111|111 मिलिसेकंद|111 मिलिसे
+420|420 मिलिसेकंद|420 मिलिसे
+500|500 मिलिसेकंद|500 मिलिसे
+999|999 मिलिसेकंद|999 मिलिसे
+""",
+    "pa" to """
+1|1 ਮਿਲੀਸਕਿੰਟ|1 ਮਿਲੀਸਕਿੰਟ
+2|2 ਮਿਲੀਸਕਿੰਟ|2 ਮਿਲੀਸਕਿੰਟ
+3|3 ਮਿਲੀਸਕਿੰਟ|3 ਮਿਲੀਸਕਿੰਟ
+4|4 ਮਿਲੀਸਕਿੰਟ|4 ਮਿਲੀਸਕਿੰਟ
+5|5 ਮਿਲੀਸਕਿੰਟ|5 ਮਿਲੀਸਕਿੰਟ
+10|10 ਮਿਲੀਸਕਿੰਟ|10 ਮਿਲੀਸਕਿੰਟ
+11|11 ਮਿਲੀਸਕਿੰਟ|11 ਮਿਲੀਸਕਿੰਟ
+12|12 ਮਿਲੀਸਕਿੰਟ|12 ਮਿਲੀਸਕਿੰਟ
+20|20 ਮਿਲੀਸਕਿੰਟ|20 ਮਿਲੀਸਕਿੰਟ
+21|21 ਮਿਲੀਸਕਿੰਟ|21 ਮਿਲੀਸਕਿੰਟ
+22|22 ਮਿਲੀਸਕਿੰਟ|22 ਮਿਲੀਸਕਿੰਟ
+25|25 ਮਿਲੀਸਕਿੰਟ|25 ਮਿਲੀਸਕਿੰਟ
+100|100 ਮਿਲੀਸਕਿੰਟ|100 ਮਿਲੀਸਕਿੰਟ
+101|101 ਮਿਲੀਸਕਿੰਟ|101 ਮਿਲੀਸਕਿੰਟ
+102|102 ਮਿਲੀਸਕਿੰਟ|102 ਮਿਲੀਸਕਿੰਟ
+111|111 ਮਿਲੀਸਕਿੰਟ|111 ਮਿਲੀਸਕਿੰਟ
+420|420 ਮਿਲੀਸਕਿੰਟ|420 ਮਿਲੀਸਕਿੰਟ
+500|500 ਮਿਲੀਸਕਿੰਟ|500 ਮਿਲੀਸਕਿੰਟ
+999|999 ਮਿਲੀਸਕਿੰਟ|999 ਮਿਲੀਸਕਿੰਟ
+""",
+    "ta" to """
+1|1 மில்லிவிநாடி|1 ms
+2|2 மில்லிவிநாடிகள்|2 ms
+3|3 மில்லிவிநாடிகள்|3 ms
+4|4 மில்லிவிநாடிகள்|4 ms
+5|5 மில்லிவிநாடிகள்|5 ms
+10|10 மில்லிவிநாடிகள்|10 ms
+11|11 மில்லிவிநாடிகள்|11 ms
+12|12 மில்லிவிநாடிகள்|12 ms
+20|20 மில்லிவிநாடிகள்|20 ms
+21|21 மில்லிவிநாடிகள்|21 ms
+22|22 மில்லிவிநாடிகள்|22 ms
+25|25 மில்லிவிநாடிகள்|25 ms
+100|100 மில்லிவிநாடிகள்|100 ms
+101|101 மில்லிவிநாடிகள்|101 ms
+102|102 மில்லிவிநாடிகள்|102 ms
+111|111 மில்லிவிநாடிகள்|111 ms
+420|420 மில்லிவிநாடிகள்|420 ms
+500|500 மில்லிவிநாடிகள்|500 ms
+999|999 மில்லிவிநாடிகள்|999 ms
+""",
+    "te" to """
+1|1 మిల్లీసెకను|1 మి.సె
+2|2 మిల్లీసెకన్లు|2 మి.సె
+3|3 మిల్లీసెకన్లు|3 మి.సె
+4|4 మిల్లీసెకన్లు|4 మి.సె
+5|5 మిల్లీసెకన్లు|5 మి.సె
+10|10 మిల్లీసెకన్లు|10 మి.సె
+11|11 మిల్లీసెకన్లు|11 మి.సె
+12|12 మిల్లీసెకన్లు|12 మి.సె
+20|20 మిల్లీసెకన్లు|20 మి.సె
+21|21 మిల్లీసెకన్లు|21 మి.సె
+22|22 మిల్లీసెకన్లు|22 మి.సె
+25|25 మిల్లీసెకన్లు|25 మి.సె
+100|100 మిల్లీసెకన్లు|100 మి.సె
+101|101 మిల్లీసెకన్లు|101 మి.సె
+102|102 మిల్లీసెకన్లు|102 మి.సె
+111|111 మిల్లీసెకన్లు|111 మి.సె
+420|420 మిల్లీసెకన్లు|420 మి.సె
+500|500 మిల్లీసెకన్లు|500 మి.సె
+999|999 మిల్లీసెకన్లు|999 మి.సె
+""",
+    "ur" to """
+1|1 ملی سیکنڈ|1 ملی سیکنڈ
+2|2 ملی سیکنڈ|2 ملی سیکنڈ
+3|3 ملی سیکنڈ|3 ملی سیکنڈ
+4|4 ملی سیکنڈ|4 ملی سیکنڈ
+5|5 ملی سیکنڈ|5 ملی سیکنڈ
+10|10 ملی سیکنڈ|10 ملی سیکنڈ
+11|11 ملی سیکنڈ|11 ملی سیکنڈ
+12|12 ملی سیکنڈ|12 ملی سیکنڈ
+20|20 ملی سیکنڈ|20 ملی سیکنڈ
+21|21 ملی سیکنڈ|21 ملی سیکنڈ
+22|22 ملی سیکنڈ|22 ملی سیکنڈ
+25|25 ملی سیکنڈ|25 ملی سیکنڈ
+100|100 ملی سیکنڈ|100 ملی سیکنڈ
+101|101 ملی سیکنڈ|101 ملی سیکنڈ
+102|102 ملی سیکنڈ|102 ملی سیکنڈ
+111|111 ملی سیکنڈ|111 ملی سیکنڈ
+420|420 ملی سیکنڈ|420 ملی سیکنڈ
+500|500 ملی سیکنڈ|500 ملی سیکنڈ
+999|999 ملی سیکنڈ|999 ملی سیکنڈ
+""",
+)
+
+/** The elements A to E joined as the parts of a duration are, per language: two, three, four and five of them, one per line. */
+internal val durationListCldrFixture: Map<String, String> = mapOf(
+    "en" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "af" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "nl" to """
+A, B
+A, B, C
+A, B, C, D
+A, B, C, D, E
+""",
+    "de" to """
+A, B
+A, B und C
+A, B, C und D
+A, B, C, D und E
+""",
+    "da" to """
+A og B
+A, B og C
+A, B, C og D
+A, B, C, D og E
+""",
+    "nb" to """
+A, B
+A, B, C
+A, B, C, D
+A, B, C, D, E
+""",
+    "nn" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "sv" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "is" to """
+A og B
+A B og C
+A B C og D
+A B C D og E
+""",
+    "et" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "fi" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "vi" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "el" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "hu" to """
+A és B
+A, B és C
+A, B, C és D
+A, B, C, D és E
+""",
+    "ro" to """
+A, B
+A, B, C
+A, B, C, D
+A, B, C, D, E
+""",
+    "tr" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "ru" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "uk" to """
+A і B
+A, B і C
+A, B, C і D
+A, B, C, D і E
+""",
+    "be" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "pl" to """
+A i B
+A, B i C
+A, B, C i D
+A, B, C, D i E
+""",
+    "cs" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "sk" to """
+A, B
+A, B, C
+A, B, C, D
+A, B, C, D, E
+""",
+    "sl" to """
+A in B
+A, B in C
+A, B, C in D
+A, B, C, D in E
+""",
+    "hr" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "sr" to """
+A и B
+A, B и C
+A, B, C и D
+A, B, C, D и E
+""",
+    "bg" to """
+A и B
+A, B, C
+A, B, C, D
+A, B, C, D, E
+""",
+    "mk" to """
+A и B
+A, B и C
+A, B, C и D
+A, B, C, D и E
+""",
+    "fr" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "it" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "es" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "pt" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "ca" to """
+A i B
+A, B i C
+A, B, C i D
+A, B, C, D i E
+""",
+    "gl" to """
+A, B
+A, B, C
+A, B, C, D
+A, B, C, D, E
+""",
+    "hi" to """
+A B
+A, B C
+A, B, C D
+A, B, C, D E
+""",
+    "ar" to """
+A وB
+A وB وC
+A وB وC وD
+A وB وC وD وE
+""",
+    "he" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "fa" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "th" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "ko" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "ja" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "zh" to """
+AB
+ABC
+ABCD
+ABCDE
+""",
+    "zh-Hant" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "zh-HK" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "eu" to """
+A eta B
+A, B eta C
+A, B, C eta D
+A, B, C, D eta E
+""",
+    "hy" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "ka" to """
+A, B
+A, B, C
+A, B, C, D
+A, B, C, D, E
+""",
+    "az" to """
+A, B
+A, B, C
+A, B, C, D
+A, B, C, D, E
+""",
+    "uz" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "kk" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "lt" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "lv" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "sq" to """
+A e B
+A, B e C
+A, B, C e D
+A, B, C, D e E
+""",
+    "id" to """
+A, B
+A, B, C
+A, B, C, D
+A, B, C, D, E
+""",
+    "ms" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "sw" to """
+A na B
+A, B na C
+A, B, C na D
+A, B, C, D na E
+""",
+    "bn" to """
+A, B
+A, B, C
+A, B, C, D
+A, B, C, D, E
+""",
+    "gu" to """
+A, B
+A, B, C
+A, B, C, D
+A, B, C, D, E
+""",
+    "kn" to """
+A B
+A, B, C
+A, B, C, D
+A, B, C, D, E
+""",
+    "ml" to """
+A, B
+A B C
+A B C D
+A B C D E
+""",
+    "mr" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "pa" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "ta" to """
+A B
+A B C
+A B C D
+A B C D E
+""",
+    "te" to """
+A, B
+A, B, C
+A, B, C, D
+A, B, C, D, E
+""",
+    "ur" to """
+A اور B
+A، B، اور C
+A، B، C، اور D
+A، B، C، D، اور E
+""",
+)
+
+/** The clock form of one hour, two minutes and five seconds as Unicode CLDR writes it, per language. */
+internal val clockCldrFixture: Map<String, String> = mapOf(
+    "en" to "1:02:05",
+    "af" to "1:02:05",
+    "nl" to "1:02:05",
+    "de" to "1:02:05",
+    "da" to "1.02.05",
+    "nb" to "1:02:05",
+    "nn" to "1:02:05",
+    "sv" to "1:02:05",
+    "is" to "1:02:05",
+    "et" to "1:02:05",
+    "fi" to "1.02.05",
+    "vi" to "1:02:05",
+    "el" to "1:02:05",
+    "hu" to "1:02:05",
+    "ro" to "1:02:05",
+    "tr" to "1:02:05",
+    "ru" to "1:02:05",
+    "uk" to "1:02:05",
+    "be" to "1:02:05",
+    "pl" to "1:02:05",
+    "cs" to "1:02:05",
+    "sk" to "1:02:05",
+    "sl" to "1:02:05",
+    "hr" to "1:02:05",
+    "sr" to "1:02:05",
+    "bg" to "1:02:05",
+    "mk" to "1:02:05",
+    "fr" to "1:02:05",
+    "it" to "1:02:05",
+    "es" to "1:02:05",
+    "pt" to "1:02:05",
+    "ca" to "1:02:05",
+    "gl" to "1:02:05",
+    "hi" to "1:02:05",
+    "ar" to "1:02:05",
+    "he" to "1:02:05",
+    "fa" to "1:02:05",
+    "th" to "1:02:05",
+    "ko" to "1:02:05",
+    "ja" to "1:02:05",
+    "zh" to "1:02:05",
+    "zh-Hant" to "1:02:05",
+    "zh-HK" to "1:02:05",
+    "eu" to "1:02:05",
+    "hy" to "1:02:05",
+    "ka" to "1:02:05",
+    "az" to "1:02:05",
+    "uz" to "1:02:05",
+    "kk" to "1:02:05",
+    "lt" to "1:02:05",
+    "lv" to "1:02:05",
+    "sq" to "1:02:05",
+    "id" to "1.02.05",
+    "ms" to "1:02:05",
+    "sw" to "1:02:05",
+    "bn" to "1:02:05",
+    "gu" to "1:02:05",
+    "kn" to "1:02:05",
+    "ml" to "1:02:05",
+    "mr" to "1:02:05",
+    "pa" to "1:02:05",
+    "ta" to "1:02:05",
+    "te" to "1:02:05",
+    "ur" to "1:02:05",
 )

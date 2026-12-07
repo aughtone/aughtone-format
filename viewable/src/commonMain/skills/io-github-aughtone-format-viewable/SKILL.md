@@ -6,9 +6,9 @@ description: >-
   into something you can draw or store without a map SDK. Convert GeoJSON to an
   SVG path d attribute or a complete SVG document; export an EPS file; convert to
   WKT (Well-Known Text) for PostGIS and other spatial databases; render a PNG or
-  JPEG image as bytes or a data URI on Android, iOS and the JVM (not in the
-  browser or native macOS and Linux); get a neutral vector path of move, line and close commands with its
-  bounds; style fill, stroke and stroke width on layered graphics. Coordinates
+  JPEG image as bytes or a data URI on Android, iOS, the JVM and native macOS,
+  Linux and Windows (not in the browser); get a neutral vector path of move,
+  line and close commands with its bounds; style fill, stroke and stroke width on layered graphics. Coordinates
   are projected for you, Web Mercator by default or equirectangular. Good for map
   thumbnails, shape previews and outline icons. Not an interactive map, tile
   renderer or GeoJSON parser. To draw the result in Compose use
@@ -16,7 +16,7 @@ description: >-
   io.github.aughtone:format-toolbox.
 license: Apache-2.0
 metadata:
-  version: "4.4.0"
+  version: "4.5.0"
   repository: https://github.com/aughtone/aughtone-format
 ---
 
@@ -34,7 +34,7 @@ You have GeoJSON (or a bare `GeoGeometry`) and need to *render* it, without pull
 
 `ViewablePath` / `ViewableGraphic` are the neutral currency; a companion module, `io.github.aughtone:format-viewable-compose`, renders them in Compose.
 
-**Called from Kotlin only.** The library publishes Kotlin Multiplatform artifacts (common, JVM, Android, iOS, macOS, Linux, JavaScript and Wasm); there is no separate Swift or JavaScript API.
+**Called from Kotlin only.** The library publishes Kotlin Multiplatform artifacts (common, JVM, Android, iOS, macOS, Linux, Windows, JavaScript and Wasm); there is no separate Swift or JavaScript API.
 
 ## How it is meant to be used
 
@@ -56,7 +56,7 @@ val wkt = geometry.toWkt()                            // precision defaults to 6
 // Build a path by hand
 val p = ViewablePath(listOf(PathCommand.MoveTo(0.0, 0.0), PathCommand.LineTo(10.0, 10.0), PathCommand.Close))
 
-// Raster only where supported (not JS, Wasm, macOS or Linux) — always gate on isImageSupported
+// Raster only where supported (not JS or Wasm) — always gate on isImageSupported
 if (isImageSupported) {
     val png = path.toImage(width = 200, height = 200).toByteArray(ImageFormat.PNG)
 }
@@ -70,7 +70,9 @@ Pass a `GeoProjection` argument to override the projection; `WebMercatorProjecti
 
 **EPS output matches the SVG and raster output: same way up, fill and stroke both drawn.** A layer with both a fill and a stroke gets both, and the drawing is not mirrored. EPS has no transparency, so a colour's alpha is ignored there; `ViewableGraphic.toSvgDocument` carries it as `fill-opacity` / `stroke-opacity`.
 
-**Bitmap generation throws on JS, Wasm, macOS and Linux.** `toImage` and `ViewableImage.toByteArray` are implemented on JVM, Android and iOS, but on JS, Wasm, macOS and Linux they raise `IllegalStateException` ("Bitmap generation is not supported"). Symptom: an `IllegalStateException` in a browser or native desktop build — gate on `isImageSupported` (false on those four) and use the SVG string output there instead.
+**Bitmap generation throws on JS and Wasm.** `toImage` and `ViewableImage.toByteArray` are implemented on the JVM, Android, iOS and Kotlin/Native for macOS, Linux and Windows, but in the browser they raise `IllegalStateException` ("Bitmap generation is not supported"). Symptom: an `IllegalStateException` in a browser build — gate on `isImageSupported` (false on those two) and use the SVG string output there instead.
+
+**`ViewableImage` is a different type on each platform.** It is `BufferedImage` on the JVM and the platform's bitmap on Android and iOS, so code that reads pixels from it is platform code. On Kotlin/Native for macOS, Linux and Windows it is the library's own bitmap, with `width`, `height` and `argbPixels()` (a copy, row by row from the top, each `0xAARRGGBB`, colour not multiplied by alpha). Common code can rely only on `toByteArray` and `toDataUri`.
 
 **`toImage` needs a positive width and height**, and throws `IllegalArgumentException` otherwise on every platform that renders. An image that cannot be encoded throws `IllegalStateException` from `toByteArray`; it never returns empty bytes. JPEG has no transparency, so transparent areas are flattened onto white on JVM, Android and iOS alike — use PNG to keep them. Strokes end flush with the line (butt caps) on every platform.
 
@@ -87,6 +89,8 @@ Pass a `GeoProjection` argument to override the projection; `WebMercatorProjecti
 **`ViewableRect` is corners, not extents.** It is `(left, top, right, bottom)`; `width`/`height` are computed getters. Symptom: a rect the wrong size when you passed width/height — construct it from corners.
 
 ## What moved, and what it used to be called
+
+**New in 4.5.0: images on Kotlin/Native for Windows, Linux and macOS.** `isImageSupported` is `true` there and `toImage`, `toByteArray` and `toDataUri` work, where on macOS and Linux they threw and Windows was not a target. Those platforms have no drawing API the library reaches, so it draws with its own rasteriser: the same shapes as the JVM, smoothed edges, both winding rules, strokes with square ends and pointed corners. The PNG keeps transparency; the JPEG is laid over white. Neither file is as small as a platform encoder would make it. Code that tested `isImageSupported` to choose SVG on native desktop now takes the image branch.
 
 **Silent changes in 4.1.1 — same calls, different output.**
 

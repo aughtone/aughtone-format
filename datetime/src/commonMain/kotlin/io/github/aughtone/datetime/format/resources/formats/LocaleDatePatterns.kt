@@ -27,7 +27,7 @@ internal val localeDatePatterns = mapOf(
         short = "d‏/M‏/y"
     ),
     "az" to DatePatterns(
-        full = "d MMMM y, EEEE",
+        full = "EEEE, d MMMM y",
         long = "d MMMM y",
         medium = "d MMM y",
         short = "dd.MM.yy"
@@ -163,15 +163,15 @@ internal val localeDatePatterns = mapOf(
     ),
     "hy" to DatePatterns(
         full = "y թ. MMMM d, EEEE",
-        long = "dd MMMM, y թ.",
-        medium = "dd MMM, y թ.",
+        long = "y թ. MMMM d",
+        medium = "y թ. MMM d",
         short = "dd.MM.yy"
     ),
     "id" to DatePatterns(
         full = "EEEE, dd MMMM y",
         long = "d MMMM y",
         medium = "d MMM y",
-        short = "dd/MM/yy"
+        short = "d/M/yy"
     ),
     "is" to DatePatterns(
         full = "EEEE, d. MMMM y",

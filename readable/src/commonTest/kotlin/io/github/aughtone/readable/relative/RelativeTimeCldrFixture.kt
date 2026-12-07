@@ -1,7 +1,7 @@
 package io.github.aughtone.readable.relative
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Generated from Unicode CLDR 48.0 by tools/cldr/relative-time.mjs — do not edit by
+// Generated from Unicode CLDR 49.0 by tools/cldr/relative-time.mjs — do not edit by
 // hand; change the generator and run it again.
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -1045,18 +1045,18 @@ year|111|miaka 111 iliyopita|baada ya miaka 111
 """,
     "bn" to """
 second|1|1 সেকেন্ড আগে|1 সেকেন্ডে
-second|2|2 সেকেন্ড পূর্বে|2 সেকেন্ডে
-second|3|3 সেকেন্ড পূর্বে|3 সেকেন্ডে
-second|4|4 সেকেন্ড পূর্বে|4 সেকেন্ডে
-second|5|5 সেকেন্ড পূর্বে|5 সেকেন্ডে
-second|10|10 সেকেন্ড পূর্বে|10 সেকেন্ডে
-second|11|11 সেকেন্ড পূর্বে|11 সেকেন্ডে
-second|12|12 সেকেন্ড পূর্বে|12 সেকেন্ডে
-second|20|20 সেকেন্ড পূর্বে|20 সেকেন্ডে
-second|21|21 সেকেন্ড পূর্বে|21 সেকেন্ডে
-second|22|22 সেকেন্ড পূর্বে|22 সেকেন্ডে
-second|25|25 সেকেন্ড পূর্বে|25 সেকেন্ডে
-second|59|59 সেকেন্ড পূর্বে|59 সেকেন্ডে
+second|2|2 সেকেন্ড আগে|2 সেকেন্ডে
+second|3|3 সেকেন্ড আগে|3 সেকেন্ডে
+second|4|4 সেকেন্ড আগে|4 সেকেন্ডে
+second|5|5 সেকেন্ড আগে|5 সেকেন্ডে
+second|10|10 সেকেন্ড আগে|10 সেকেন্ডে
+second|11|11 সেকেন্ড আগে|11 সেকেন্ডে
+second|12|12 সেকেন্ড আগে|12 সেকেন্ডে
+second|20|20 সেকেন্ড আগে|20 সেকেন্ডে
+second|21|21 সেকেন্ড আগে|21 সেকেন্ডে
+second|22|22 সেকেন্ড আগে|22 সেকেন্ডে
+second|25|25 সেকেন্ড আগে|25 সেকেন্ডে
+second|59|59 সেকেন্ড আগে|59 সেকেন্ডে
 minute|1|1 মিনিট আগে|1 মিনিটে
 minute|2|2 মিনিট আগে|2 মিনিটে
 minute|3|3 মিনিট আগে|3 মিনিটে
@@ -3324,8 +3324,8 @@ month|4|pred 4 mes.|čez 4 mes.
 month|5|pred 5 mes.|čez 5 mes.
 month|10|pred 10 mes.|čez 10 mes.
 month|11|pred 11 mes.|čez 11 mes.
-year|1|pred 1 letom|čez 1 leto
-year|2|pred 2 letoma|čez 2 leti
+year|1|pred 1 l.|čez 1 leto
+year|2|pred 2 l.|čez 2 leti
 year|3|pred 3 leti|čez 3 leta
 year|4|pred 4 leti|čez 4 leta
 year|5|pred 5 leti|čez 5 let
@@ -3337,8 +3337,8 @@ year|21|pred 21 leti|čez 21 let
 year|22|pred 22 leti|čez 22 let
 year|25|pred 25 leti|čez 25 let
 year|100|pred 100 leti|čez 100 let
-year|101|pred 101 letom|čez 101 leto
-year|102|pred 102 letoma|čez 102 leti
+year|101|pred 101 l.|čez 101 leto
+year|102|pred 102 l.|čez 102 leti
 year|111|pred 111 leti|čez 111 let
 """,
     "hr" to """
@@ -4230,19 +4230,19 @@ year|102|قبل 102 سنة|خلال 102 سنة
 year|111|قبل 111 سنة|خلال 111 سنة
 """,
     "he" to """
-second|1|לפני שנ׳ (1)|בעוד שנ׳ (1)
-second|2|לפני שתי שנ׳|בעוד 2 שנ׳
-second|3|לפני 3 שנ׳|בעוד 3 שנ׳
-second|4|לפני 4 שנ׳|בעוד 4 שנ׳
-second|5|לפני 5 שנ׳|בעוד 5 שנ׳
-second|10|לפני 10 שנ׳|בעוד 10 שנ׳
-second|11|לפני 11 שנ׳|בעוד 11 שנ׳
-second|12|לפני 12 שנ׳|בעוד 12 שנ׳
-second|20|לפני 20 שנ׳|בעוד 20 שנ׳
-second|21|לפני 21 שנ׳|בעוד 21 שנ׳
-second|22|לפני 22 שנ׳|בעוד 22 שנ׳
-second|25|לפני 25 שנ׳|בעוד 25 שנ׳
-second|59|לפני 59 שנ׳|בעוד 59 שנ׳
+second|1|לפני שני׳ (1)|בעוד שני׳ (1)
+second|2|לפני שתי שני׳|בעוד 2 שני׳
+second|3|לפני 3 שני׳|בעוד 3 שני׳
+second|4|לפני 4 שני׳|בעוד 4 שני׳
+second|5|לפני 5 שני׳|בעוד 5 שני׳
+second|10|לפני 10 שני׳|בעוד 10 שני׳
+second|11|לפני 11 שני׳|בעוד 11 שני׳
+second|12|לפני 12 שני׳|בעוד 12 שני׳
+second|20|לפני 20 שני׳|בעוד 20 שני׳
+second|21|לפני 21 שני׳|בעוד 21 שני׳
+second|22|לפני 22 שני׳|בעוד 22 שני׳
+second|25|לפני 25 שני׳|בעוד 25 שני׳
+second|59|לפני 59 שני׳|בעוד 59 שני׳
 minute|1|לפני דק׳ (1)|בעוד דק׳ (1)
 minute|2|לפני 2 דק׳|בעוד 2 דק׳
 minute|3|לפני 3 דק׳|בעוד 3 דק׳
@@ -5044,78 +5044,78 @@ year|102|102 წლის წინ|102 წელში
 year|111|111 წლის წინ|111 წელში
 """,
     "az" to """
-second|1|1 saniyə öncə|1 saniyə ərzində
-second|2|2 saniyə öncə|2 saniyə ərzində
-second|3|3 saniyə öncə|3 saniyə ərzində
-second|4|4 saniyə öncə|4 saniyə ərzində
-second|5|5 saniyə öncə|5 saniyə ərzində
-second|10|10 saniyə öncə|10 saniyə ərzində
-second|11|11 saniyə öncə|11 saniyə ərzində
-second|12|12 saniyə öncə|12 saniyə ərzində
-second|20|20 saniyə öncə|20 saniyə ərzində
-second|21|21 saniyə öncə|21 saniyə ərzində
-second|22|22 saniyə öncə|22 saniyə ərzində
-second|25|25 saniyə öncə|25 saniyə ərzində
-second|59|59 saniyə öncə|59 saniyə ərzində
-minute|1|1 dəqiqə öncə|1 dəqiqə ərzində
-minute|2|2 dəqiqə öncə|2 dəqiqə ərzində
-minute|3|3 dəqiqə öncə|3 dəqiqə ərzində
-minute|4|4 dəqiqə öncə|4 dəqiqə ərzində
-minute|5|5 dəqiqə öncə|5 dəqiqə ərzində
-minute|10|10 dəqiqə öncə|10 dəqiqə ərzində
-minute|11|11 dəqiqə öncə|11 dəqiqə ərzində
-minute|12|12 dəqiqə öncə|12 dəqiqə ərzində
-minute|20|20 dəqiqə öncə|20 dəqiqə ərzində
-minute|21|21 dəqiqə öncə|21 dəqiqə ərzində
-minute|22|22 dəqiqə öncə|22 dəqiqə ərzində
-minute|25|25 dəqiqə öncə|25 dəqiqə ərzində
-minute|59|59 dəqiqə öncə|59 dəqiqə ərzində
-hour|1|1 saat öncə|1 saat ərzində
-hour|2|2 saat öncə|2 saat ərzində
-hour|3|3 saat öncə|3 saat ərzində
-hour|4|4 saat öncə|4 saat ərzində
-hour|5|5 saat öncə|5 saat ərzində
-hour|10|10 saat öncə|10 saat ərzində
-hour|11|11 saat öncə|11 saat ərzində
-hour|12|12 saat öncə|12 saat ərzində
-hour|20|20 saat öncə|20 saat ərzində
-hour|21|21 saat öncə|21 saat ərzində
-hour|22|22 saat öncə|22 saat ərzində
-hour|23|23 saat öncə|23 saat ərzində
-day|1|1 gün öncə|1 gün ərzində
-day|2|2 gün öncə|2 gün ərzində
-day|3|3 gün öncə|3 gün ərzində
-day|4|4 gün öncə|4 gün ərzində
-day|5|5 gün öncə|5 gün ərzində
-day|6|6 gün öncə|6 gün ərzində
-day|25|25 gün öncə|25 gün ərzində
-day|29|29 gün öncə|29 gün ərzində
-week|1|1 həftə öncə|1 həftə ərzində
-week|2|2 həftə öncə|2 həftə ərzində
-week|3|3 həftə öncə|3 həftə ərzində
-month|1|1 ay öncə|1 ay ərzində
-month|2|2 ay öncə|2 ay ərzində
-month|3|3 ay öncə|3 ay ərzində
-month|4|4 ay öncə|4 ay ərzində
-month|5|5 ay öncə|5 ay ərzində
-month|10|10 ay öncə|10 ay ərzində
-month|11|11 ay öncə|11 ay ərzində
-year|1|1 il öncə|1 il ərzində
-year|2|2 il öncə|2 il ərzində
-year|3|3 il öncə|3 il ərzində
-year|4|4 il öncə|4 il ərzində
-year|5|5 il öncə|5 il ərzində
-year|10|10 il öncə|10 il ərzində
-year|11|11 il öncə|11 il ərzində
-year|12|12 il öncə|12 il ərzində
-year|20|20 il öncə|20 il ərzində
-year|21|21 il öncə|21 il ərzində
-year|22|22 il öncə|22 il ərzində
-year|25|25 il öncə|25 il ərzində
-year|100|100 il öncə|100 il ərzində
-year|101|101 il öncə|101 il ərzində
-year|102|102 il öncə|102 il ərzində
-year|111|111 il öncə|111 il ərzində
+second|1|1 san əvvəl|1 san sonra
+second|2|2 san əvvəl|2 san sonra
+second|3|3 san əvvəl|3 san sonra
+second|4|4 san əvvəl|4 san sonra
+second|5|5 san əvvəl|5 san sonra
+second|10|10 san əvvəl|10 san sonra
+second|11|11 san əvvəl|11 san sonra
+second|12|12 san əvvəl|12 san sonra
+second|20|20 san əvvəl|20 san sonra
+second|21|21 san əvvəl|21 san sonra
+second|22|22 san əvvəl|22 san sonra
+second|25|25 san əvvəl|25 san sonra
+second|59|59 san əvvəl|59 san sonra
+minute|1|1 dəq əvvəl|1 dəq sonra
+minute|2|2 dəq əvvəl|2 dəq sonra
+minute|3|3 dəq əvvəl|3 dəq sonra
+minute|4|4 dəq əvvəl|4 dəq sonra
+minute|5|5 dəq əvvəl|5 dəq sonra
+minute|10|10 dəq əvvəl|10 dəq sonra
+minute|11|11 dəq əvvəl|11 dəq sonra
+minute|12|12 dəq əvvəl|12 dəq sonra
+minute|20|20 dəq əvvəl|20 dəq sonra
+minute|21|21 dəq əvvəl|21 dəq sonra
+minute|22|22 dəq əvvəl|22 dəq sonra
+minute|25|25 dəq əvvəl|25 dəq sonra
+minute|59|59 dəq əvvəl|59 dəq sonra
+hour|1|1 st əvvəl|1 st sonra
+hour|2|2 st əvvəl|2 st sonra
+hour|3|3 st əvvəl|3 st sonra
+hour|4|4 st əvvəl|4 st sonra
+hour|5|5 st əvvəl|5 st sonra
+hour|10|10 st əvvəl|10 st sonra
+hour|11|11 st əvvəl|11 st sonra
+hour|12|12 st əvvəl|12 st sonra
+hour|20|20 st əvvəl|20 st sonra
+hour|21|21 st əvvəl|21 st sonra
+hour|22|22 st əvvəl|22 st sonra
+hour|23|23 st əvvəl|23 st sonra
+day|1|1 gün əvvəl|1 gün sonra
+day|2|2 gün əvvəl|2 gün sonra
+day|3|3 gün əvvəl|3 gün sonra
+day|4|4 gün əvvəl|4 gün sonra
+day|5|5 gün əvvəl|5 gün sonra
+day|6|6 gün əvvəl|6 gün sonra
+day|25|25 gün əvvəl|25 gün sonra
+day|29|29 gün əvvəl|29 gün sonra
+week|1|1 hft əvvəl|1 hft sonra
+week|2|2 hft əvvəl|2 hft sonra
+week|3|3 hft əvvəl|3 hft sonra
+month|1|1 ay əvvəl|1 ay sonra
+month|2|2 ay əvvəl|2 ay sonra
+month|3|3 ay əvvəl|3 ay sonra
+month|4|4 ay əvvəl|4 ay sonra
+month|5|5 ay əvvəl|5 ay sonra
+month|10|10 ay əvvəl|10 ay sonra
+month|11|11 ay əvvəl|11 ay sonra
+year|1|1 il əvvəl|1 il sonra
+year|2|2 il əvvəl|2 il sonra
+year|3|3 il əvvəl|3 il sonra
+year|4|4 il əvvəl|4 il sonra
+year|5|5 il əvvəl|5 il sonra
+year|10|10 il əvvəl|10 il sonra
+year|11|11 il əvvəl|11 il sonra
+year|12|12 il əvvəl|12 il sonra
+year|20|20 il əvvəl|20 il sonra
+year|21|21 il əvvəl|21 il sonra
+year|22|22 il əvvəl|22 il sonra
+year|25|25 il əvvəl|25 il sonra
+year|100|100 il əvvəl|100 il sonra
+year|101|101 il əvvəl|101 il sonra
+year|102|102 il əvvəl|102 il sonra
+year|111|111 il əvvəl|111 il sonra
 """,
     "uz" to """
 second|1|1 soniya oldin|1 soniyadan keyin
@@ -5766,22 +5766,22 @@ month|4|4 মাস আগে|4 মাসে
 month|5|5 মাস আগে|5 মাসে
 month|10|10 মাস আগে|10 মাসে
 month|11|11 মাস আগে|11 মাসে
-year|1|1 বছর পূর্বে|1 বছরে
-year|2|2 বছর পূর্বে|2 বছরে
-year|3|3 বছর পূর্বে|3 বছরে
-year|4|4 বছর পূর্বে|4 বছরে
-year|5|5 বছর পূর্বে|5 বছরে
-year|10|10 বছর পূর্বে|10 বছরে
-year|11|11 বছর পূর্বে|11 বছরে
-year|12|12 বছর পূর্বে|12 বছরে
-year|20|20 বছর পূর্বে|20 বছরে
-year|21|21 বছর পূর্বে|21 বছরে
-year|22|22 বছর পূর্বে|22 বছরে
-year|25|25 বছর পূর্বে|25 বছরে
-year|100|100 বছর পূর্বে|100 বছরে
-year|101|101 বছর পূর্বে|101 বছরে
-year|102|102 বছর পূর্বে|102 বছরে
-year|111|111 বছর পূর্বে|111 বছরে
+year|1|1 বছর আগে|1 বছরে
+year|2|2 বছর আগে|2 বছরে
+year|3|3 বছর আগে|3 বছরে
+year|4|4 বছর আগে|4 বছরে
+year|5|5 বছর আগে|5 বছরে
+year|10|10 বছর আগে|10 বছরে
+year|11|11 বছর আগে|11 বছরে
+year|12|12 বছর আগে|12 বছরে
+year|20|20 বছর আগে|20 বছরে
+year|21|21 বছর আগে|21 বছরে
+year|22|22 বছর আগে|22 বছরে
+year|25|25 বছর আগে|25 বছরে
+year|100|100 বছর আগে|100 বছরে
+year|101|101 বছর আগে|101 বছরে
+year|102|102 বছর আগে|102 বছরে
+year|111|111 বছর আগে|111 বছরে
 """,
     "gu" to """
 second|1|1 સેકંડ પહેલાં|1 સેકંડમાં

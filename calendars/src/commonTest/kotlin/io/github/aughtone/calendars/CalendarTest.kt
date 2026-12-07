@@ -75,8 +75,10 @@ class CalendarTest {
         // Heisei ended on 30 April 2019: its 31st year has no June.
         assertNull(CalendarSystem.Japanese.calendar()!!.daysInMonth(31, 6, era = "heisei"))
         assertEquals(30, CalendarSystem.Japanese.calendar()!!.daysInMonth(31, 4, era = "heisei"))
-        // Before the first era there is no Japanese date.
+        // Before the first era, Meiji, there is no Japanese date.
         assertIs<CalendarResult.Unresolved>(LocalDate(600, 1, 1).toCalendarDate(CalendarSystem.Japanese))
+        assertIs<CalendarResult.Unresolved>(LocalDate(1850, 6, 1).toCalendarDate(CalendarSystem.Japanese))
+        assertEquals(CalendarDate(CalendarSystem.Japanese, 3, 6, 1, era = "meiji"), on(CalendarSystem.Japanese, "1870-06-01"))
     }
 
     @Test

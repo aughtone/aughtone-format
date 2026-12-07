@@ -1,7 +1,7 @@
 package io.github.aughtone.readable.number
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Generated from Unicode CLDR 48.0 by tools/cldr/number-symbols.mjs — do not edit by
+// Generated from Unicode CLDR 49.0 by tools/cldr/number-symbols.mjs — do not edit by
 // hand; change the generator and run it again.
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -91,7 +91,8 @@ internal val cldrNumberStyles: Map<String, NumberStyle> = mapOf(
     "fr-CH" to NumberStyle(",", "'"),
     "fr-LU" to NumberStyle(",", "."),
     "fr-MA" to NumberStyle(",", "."),
-    "gl" to NumberStyle(",", "."),
+    "fr-RW" to NumberStyle(".", ","),
+    "gl" to NumberStyle(",", "\u00A0"),
     "hi" to NumberStyle(".", ",", indian = true),
     "hr" to NumberStyle(",", ".", minus = "\u2212"),
     "hu" to NumberStyle(",", "\u00A0", minimumGroupingDigits = 2),
@@ -102,7 +103,7 @@ internal val cldrNumberStyles: Map<String, NumberStyle> = mapOf(
     "it-CH" to NumberStyle(".", "'", minimumGroupingDigits = 2),
     "ka" to NumberStyle(",", "\u00A0", minimumGroupingDigits = 2),
     "kk" to NumberStyle(",", "\u00A0"),
-    "kk-CN" to NumberStyle(".", ","),
+    "kk-CN" to NumberStyle(".", "\u00A0"),
     "lt" to NumberStyle(",", "\u00A0", minus = "\u2212"),
     "lv" to NumberStyle(",", "\u00A0", minimumGroupingDigits = 2),
     "mk" to NumberStyle(",", "."),
@@ -149,6 +150,7 @@ internal val cldrNumberStyles: Map<String, NumberStyle> = mapOf(
     "ta-MY" to NumberStyle(".", ","),
     "ta-SG" to NumberStyle(".", ","),
     "te" to NumberStyle(".", ",", indian = true),
+    "ur" to NumberStyle(".", ",", percent = "\u066A"),
 )
 
 /** How English writes a number, and any language CLDR has no number data for. */

@@ -4,20 +4,20 @@ description: >-
   The human-readable-text member of the aughtone-format family, for Kotlin
   Multiplatform. Show how long ago something happened or how soon it will ("8
   minutes ago", "in 3 days", "yesterday"); a duration in words ("2 hours", "1
-  week"), or read one from text ("10s", "1h 30m"); a date or time with only the
-  fields you choose, laid out as the locale does ("Jun 1", "1. Juni", "June
-  2024", a month and day without the year); file sizes (KiB/MiB); distances,
-  speeds and metric units ("1.5 km"); numbers with thousands separators or as
-  compact numbers ("1.5K", "150万"); percentages ("25%"); ordinals ("1st"); money
-  ("$1,234.56", "1 234,56 €"); latitude/longitude in decimal degrees or DMS; a
-  compass bearing ("225° (SW)"); a time zone's name; and a list joined with
-  "and" or "or". Localized with plural rules. Output is prose, never a value to
-  parse back. For styled dates ("Jan 12, 1952") use
+  minute 30 seconds") or as a timer ("1:05"), or read one from text ("1h 30m");
+  a date or time with only the fields you choose, laid out as the locale does
+  ("Jun 1", a month and day without the year); file sizes (KiB or MB);
+  distances, speeds and metric units ("1.5 km"); numbers with thousands
+  separators or as compact numbers ("1.5K"); percentages ("25%"); ordinals
+  ("1st"); money ("$1,234.56", "1 234,56 €"); latitude/longitude in decimal
+  degrees or DMS; a compass bearing ("225° (SW)"); a time zone's name; and a
+  list joined with "and" or "or". Localized with plural rules. Output is prose,
+  never a value to parse back. For styled dates ("Jan 12, 1952") use
   io.github.aughtone:format-datetime; for exact identifier notation (masked
   cards, IBAN, IP) use io.github.aughtone:format-identifiers.
 license: Apache-2.0
 metadata:
-  version: "4.4.0"
+  version: "4.5.0"
   repository: https://github.com/aughtone/aughtone-format
 ---
 
@@ -28,7 +28,7 @@ metadata:
 Turning a raw value into the short, localized phrase a person reads:
 
 - Relative time — "8 minutes ago", "Tomorrow", "in 3 days" — from an `Instant`, `LocalDateTime`, `LocalDate`, `LocalTime`, or `Duration`.
-- Scaled units — "1.5 km", "500 m", data sizes "1 KiB"/"1 MiB", SI metric quantities.
+- Scaled units — "1.5 km", "500 m", data sizes in binary ("1 KiB", "1 MiB") or decimal ("1.5 MB") steps, SI metric quantities.
 - Numbers — grouped ("1,234.6"), abbreviated the locale's way ("1.5K", "1,5 Mio.", "150万") or with SI prefixes ("1.5k", "2.5G"), and ordinals ("1st", "1er").
 - Percentages — "25%", "25 %" in French, "%25" in Turkish.
 - Money — "$1,234.56", "1 234,56 €", "-$12.00".
@@ -39,7 +39,7 @@ Turning a raw value into the short, localized phrase a person reads:
 
 Reach for it instead of assembling these strings by hand — the plural rules, unit thresholds, and locale grouping are the whole point.
 
-**Called from Kotlin only.** The library publishes Kotlin Multiplatform artifacts (common, JVM, Android, iOS, macOS, Linux, JavaScript and Wasm); there is no separate Swift or JavaScript API.
+**Called from Kotlin only.** The library publishes Kotlin Multiplatform artifacts (common, JVM, Android, iOS, macOS, Linux, Windows, JavaScript and Wasm); there is no separate Swift or JavaScript API.
 
 ## How it is meant to be used
 
@@ -49,11 +49,14 @@ Almost everything is an extension named `formatReadable…`, and nearly every fo
 
 ```kotlin
 import io.github.aughtone.readable.Locales
+import io.github.aughtone.readable.duration.ReadableDurationUnit
 import io.github.aughtone.readable.duration.formatReadable
+import io.github.aughtone.readable.duration.formatReadableClock
 import io.github.aughtone.readable.duration.parseReadableOrNull
 import io.github.aughtone.readable.financial.CurrencySymbol
 import io.github.aughtone.readable.financial.formatReadable
 import io.github.aughtone.readable.list.formatReadableList
+import io.github.aughtone.readable.metrics.DataSizeScale
 import io.github.aughtone.readable.metrics.formatReadable
 import io.github.aughtone.readable.metrics.formatReadableDataSize
 import io.github.aughtone.readable.number.formatReadable
@@ -69,18 +72,23 @@ import kotlin.time.Clock
 import kotlin.time.Duration
 import kotlin.time.Duration.Companion.days
 import kotlin.time.Duration.Companion.minutes
+import kotlin.time.Duration.Companion.seconds
 
 val usd = Currency(code = "USD", number = 840, digits = 2, name = "US Dollar", symbol = "$")
 val cad = Currency(code = "CAD", number = 124, digits = 2, name = "Canadian Dollar", symbol = "$")
 
-7.days.formatReadable(locale = Locales.English)                 // "1 week"
+7.days.formatReadable(locale = Locales.English)                 // "1 week": one unit, rounded
+90.seconds.formatReadable(locale = Locales.English, units = 2)  // "1 minute 30 seconds"
+10.days.formatReadable(locale = Locales.English, largestUnit = ReadableDurationUnit.Day)  // "10 days", not "1 week"
+65.seconds.formatReadableClock(Locales.English)                 // "1:05"
 Duration.parseReadableOrNull("1h 30m")                          // 90 minutes; null for text it cannot read
 1500.0.formatReadableAbbreviated(Locales.English)               // "1.5K": the locale's compact form
 1234.56.formatReadable(Locales.English, precision = 1)          // "1,234.6"
 0.256.formatReadablePercent(Locales.English)                     // "26%": a fraction, to no decimal places by default
 0.256.formatReadablePercent(Locales.English, precision = 1)      // "25.6%"
 25.formatReadablePercent(Locales.English, outOfHundred = true)   // "25%": already out of a hundred
-1048576L.formatReadableDataSize(UnitOfMeasure.Byte, Locales.English)  // "1 MiB"
+1048576L.formatReadableDataSize(UnitOfMeasure.Byte, Locales.English)  // "1 MiB": binary steps of 1,024
+1500000L.formatReadableDataSize(locale = Locales.English, scale = DataSizeScale.Decimal)  // "1.5 MB": steps of 1,000
 Distance(1500.0).formatReadable(Locales.English)                // "1.5 km"
 Money(123456L, usd).formatReadable(Locales.English)             // "$1,234.56"
 Money(500L, cad).formatReadable(Locales.English)                // "CA$5.00": the locale's symbol, not cad.symbol
@@ -132,9 +140,9 @@ The `geo`/`quantitative` families split by package: `Coordinates` extensions are
 
 **The currency symbol is the locale's, not `Currency.symbol`.** Money shows Unicode CLDR's standard symbol for the currency in the locale, which marks a currency that shares its sign with the locale's own: a Canadian dollar is `"CA$5.00"` in US English and `"$5.00"` in Canadian English. Where CLDR has no symbol for a currency in a locale, it shows the code (`"AED 5.00"` in English). A `Currency` built with a symbol of its own shows it only if CLDR has no symbol for its code at all. Symptom: a symbol you set on the `Currency` does not appear — pass `symbol = CurrencySymbol.Narrow` for the bare sign, or `CurrencySymbol.Code` for the code.
 
-**Numbers are always written out in full, and no formatter throws on a value.** There is no exponent notation however large or small the value; `Long` and `ULong` keep every digit. Not-a-number renders as `"NaN"` and the infinities as `"∞"` / `"-∞"` (with the bare unit, and no prefix, in the metric and data-size formatters). A negative number carries the locale's leading minus sign — the hyphen-minus in most languages, U+2212 in Swedish, Norwegian, Finnish, Estonian, Lithuanian, Croatian, Slovenian, Basque and Persian; for money it goes where Unicode CLDR puts it for the locale — before the symbol in English (`"-$123.00"`), between the symbol and the digits in Dutch (`"€ -123,00"`) and Swiss German (`"CHF-123.00"`), before the digits when the symbol trails (`"-123,00 €"`). The one thing that can throw is the default `locale = Locale.current`, which throws `IllegalArgumentException` if the platform reports no locale at all.
+**Numbers are always written out in full, and no formatter throws on a value.** There is no exponent notation however large or small the value; `Long` and `ULong` keep every digit. Not-a-number renders as `"NaN"` and the infinities as `"∞"` / `"-∞"` (with the bare unit, and no prefix, in the metric and data-size formatters). A negative number carries the locale's leading minus sign — the hyphen-minus in most languages, U+2212 in Swedish, Norwegian, Finnish, Estonian, Lithuanian, Croatian, Slovenian, Basque and Persian; for money it goes where Unicode CLDR puts it for the locale — before the symbol in English (`"-$123.00"`), between the symbol and the digits in Dutch (`"€ -123,00"`) and Swiss German (`"CHF-123.00"`), before the digits when the symbol trails (`"-123,00 €"`). The one thing that can throw is the default `locale = Locale.current`, which throws `IllegalArgumentException` if the platform reports no locale at all. On Linux a process whose environment names none (`LANG` unset, or `C`) reads `en-US` and does not throw, so a container or a service formats in US English unless it is given a locale.
 
-**Data sizes are IEC/base-1024 only.** Symbols are always `KiB`, `MiB`, …; there is no `base`/decimal (`kB`) option. Symptom: `formatReadableDataSize(base = 1000)` does not compile.
+**Data sizes are binary unless you ask for decimal.** With no `scale`, `formatReadableDataSize` counts in steps of 1,024 and writes `KiB`, `MiB`, …; `scale = DataSizeScale.Decimal` counts in steps of 1,000 and writes `kB` (a lower-case `k`), `MB`, `GB`. Use decimal for a disk, a download or a published limit ("a 20 MB upload limit"), where binary reads low: 20,000,000 bytes is `"19.1 MiB"` and `"20 MB"`. The symbols are the IEC and SI ones in every language; only the number follows the locale (`"1,5 MB"` in French, not `"1,5 Mo"`). Symptom: `formatReadableDataSize(base = 1000)` does not compile — the argument is `scale`.
 
 **A space inside a number is never U+0020.** Where a locale groups digits with a space it is a no-break space, as Unicode CLDR writes it: U+202F in French (`"1 234,5"`), U+00A0 in Canadian French, Swedish, Polish, Russian and others. That is what keeps a number on one line, so do not replace it, and do not compare the output with a literal typed with an ordinary space — it will not match. Pass `separators = Separators.Ascii` (in `io.github.aughtone.toolbox`) when the text is processed as bytes, such as a CSV column or a log line: it writes U+0020 and an ASCII `-`. Symptom: `assertEquals("1 234", …)` failing on two strings that look identical.
 
@@ -148,9 +156,31 @@ The `geo`/`quantitative` families split by package: `Coordinates` extensions are
 
 **`formatReadableFields` throws `IllegalArgumentException` for a set that shows nothing or a field the value lacks.** An empty block, a `ReadableFields()` with nothing switched on, an empty or blank skeleton, a weekday on a `LocalTime`, an hour on a `LocalDate`, or a zone on anything but an `Instant` throws; so do a skeleton letter or width that is not offered (`Q`, `yy`, `MMMMM`) and both `month` and `monthNumber`. The message names the field. A date before year 1 shows its era whether asked or not. In a skeleton the hour letter sets the clock (`h` or `K` 12-hour, `H` or `k` 24-hour); a `j` hour, a `ReadableFields` and a block use `is24HourFormat`.
 
-**A duration under half a second reads "now", not "0 seconds".** It is the language's own word ("jetzt", "maintenant", "now" in every English variant). Symptom: `"now"` where a count was expected — check for a zero duration first if the caller needs a number. The bare `LocalTime.formatReadableRelative` handles time units only and defaults `relativeThreshold = 3.hours` — for calendar-aware output ("Tomorrow") use the `Instant`-anchored overload.
+**A duration under half a second reads "now", not "0 seconds".** It is the language's own word ("jetzt", "maintenant", "now" in every English variant). Symptom: `"now"` where a count was expected — check for a zero duration first if the caller needs a number, pass `smallestUnit = ReadableDurationUnit.Millisecond` to count a short run in milliseconds (`"420 milliseconds"`), or use `formatReadableClock`, which writes zero as `"0:00"`. Whatever the `smallestUnit`, a duration that rounds to zero of it reads "now".
+
+**`Duration.formatReadable` rounds to one unit unless told otherwise.** 90 seconds is `"2 minutes"` and 10 days is `"1 week"`. That is right for a rough age and wrong for a setting, a wait or a timer: pass `units = 2` for `"1 minute 30 seconds"`, or `largestUnit = ReadableDurationUnit.Day` for `"10 days"`. It throws `IllegalArgumentException` for `units` below 1 or a `largestUnit` smaller than the `smallestUnit`. The bounds are `ReadableDurationUnit`, this library's own enum, not `kotlin.time.DurationUnit`: `largestUnit = DurationUnit.DAYS` does not compile. The bare `LocalTime.formatReadableRelative` handles time units only and defaults `relativeThreshold = 3.hours` — for calendar-aware output ("Tomorrow") use the `Instant`-anchored overload.
 
 ## What moved, and what it used to be called
+
+**New in 4.5.0: `Duration.formatReadable` takes `units`, `largestUnit` and `smallestUnit`,** after `style` and `locale`. Code written for earlier versions splits a duration into hours and minutes itself, formats each part and joins them with a space, which is English's joining and not German's (`"1 Std., 2 Min."`) or Swahili's (`"dakika 1 na sekunde 30"`); and it writes `"$n days"` by hand to stop 10 days reading as `"1 week"`.
+
+- `units` is the most units to show, largest first: `3_725.seconds.formatReadable(units = 2)` is `"1 hour 2 minutes"`, in the short style `"1h 2m"`. The last unit shown is rounded, a zero part is left out (`"2 hours"`), and a part that rounds up to a whole larger unit carries into it (`"1 hour"`, never `"59 minutes 60 seconds"`). The parts are joined with Unicode CLDR's narrow unit list for the language, most often a space and no "and".
+- Weeks are counted only when the week comes first (`"1 week 3 days"`); under a month or a year the days follow directly (`"1 month 10 days"`). A month is 30 days and a year 365, and twelve such months are written as the year.
+- `largestUnit` caps the unit and `smallestUnit` is the finest one shown. Both are a `ReadableDurationUnit`: `Millisecond`, `Second`, `Minute`, `Hour`, `Day`, `Week`, `Month`, `Year`. The defaults, `Year` and `Second`, are what earlier versions did, so a call that passes none of the three writes what it wrote before.
+- Milliseconds are new as a unit: `"420 milliseconds"`, and `"420ms"` in the short style in English; other languages take CLDR's words (`"420 Millisekunden"`, `"420 ms"`).
+
+**New in 4.5.0: `Duration.formatReadableClock`, in `io.github.aughtone.readable.duration`.** `"1:05"` for 65 seconds and `"1:02:03"` from one hour, for a timer or a track length. Hours count past 24 (`"25:00:03"`), the value is cut to the whole second and not rounded, the sign is dropped, and the separator is the locale's: a full stop in Danish, Finnish and Indonesian (`"1.02.03"`).
+
+**Output changed in 4.5.0: the bundled data is Unicode CLDR 49,** up from CLDR 48. Most locales read as before; these do not, and a literal written for an earlier version no longer matches:
+
+- Numbers: Galician groups digits with a no-break space (`"1 234 567,89"`, U+00A0, was `"1.234.567,89"`); Urdu writes the Arabic percent sign U+066A, which `Separators.Ascii` turns back into `%`; Afrikaans compact forms end in a period (`"1,5 m."`); Tamil compact numbers read `"1.5M"`.
+- Money: English in a eurozone country writes a currency other than the euro the country's way, `"1.234,56 US$"` in `en-DE` (was `"US$1,234.56"`); the euro there is unchanged. Tamil groups in thousands with a space after the symbol.
+- Durations and relative times: a Vietnamese hour is `"5 tiếng"` (was `"5 giờ"`); Bengali writes the past with `"আগে"`; Kannada, Tamil and Marathi unit words, and Hebrew, Slovenian and Azerbaijani short phrases, follow CLDR's new wording. The Urdu "Yesterday" label is `"کل"`.
+- Lists: Hindi has no comma before `"और"`, and a Hebrew `ListType.Unit` list is joined with commas alone.
+- `formatReadableFieldsRange` and `formatReadableFields` take `format-datetime`'s changes: Canadian English follows US English (`"June 1 – 3"`), and Russian ranges use an em dash.
+- `ordinalCategoryFor` returns `Few` for Afrikaans 2 to 19 in each hundred, and `One`, `Two` and `Few` for Bulgarian, where both returned `Other` for every number. `formatReadableOrdinal` writes what it wrote.
+
+**New in 4.5.0: `scale` on `formatReadableDataSize`,** with `DataSizeScale.Binary` (the default, and what every earlier version wrote) and `DataSizeScale.Decimal`. Code written for earlier versions divides by a power of 1,000 itself and appends `"MB"` to a formatted number.
 
 **Output changed in 4.4.0: number separators and signs come from Unicode CLDR.** Same calls, different bytes:
 
@@ -236,6 +266,6 @@ The legacy `toReadableRelative` overloads carry a stronger warning: they never f
 
 ## What it is not for
 
-- **Not canonical or machine-parseable output.** Everything here rounds, trims, and localizes; you cannot parse it back to the original value. `Duration.parseReadable` reads duration text in English only, and gives the rounded value the text shows. For exact, round-trippable identifier notation use `io.github.aughtone:format-identifiers`.
+- **Not canonical or machine-parseable output.** Everything here rounds, trims, and localizes; you cannot parse it back to the original value. `Duration.parseReadable` reads duration text in English only, in one unit or several, and gives the rounded value the text shows. For exact, round-trippable identifier notation use `io.github.aughtone:format-identifiers`.
 - **Not styled or fixed-layout date formatting.** The four styles (Short/Medium/Long/Full) are in `io.github.aughtone:format-datetime`; a layout fixed in every language is kotlinx-datetime's `Format { }`. This module writes relative phrasing, and dates with chosen fields laid out by the locale.
 - **Not a full CLDR/ICU localization engine.** The plural, ordinal, and unit rules are simplified and English-backstopped; do not rely on it for exhaustive per-language correctness.

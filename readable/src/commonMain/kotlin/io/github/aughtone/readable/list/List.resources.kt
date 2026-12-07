@@ -71,8 +71,7 @@ private val P35 = ListPatterns(two = "{0} ou {1}", start = "{0}, {1}", middle = 
 private val P36 = ListPatterns(two = "{0} e {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} e {1}")
 private val P37 = ListPatterns(two = "{0} ו{1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} ו{1}")
 private val P38 = ListPatterns(two = "{0} או {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} או {1}")
-private val P39 = ListPatterns(two = "{0}, {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} ו-{1}")
-private val P40 = ListPatterns(two = "{0} और {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0}, और {1}")
+private val P40 = ListPatterns(two = "{0} और {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} और {1}")
 private val P41 = ListPatterns(two = "{0} या {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} या {1}")
 private val P42 = ListPatterns(two = "{0} ili {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} ili {1}")
 private val P43 = ListPatterns(two = "{0} és {1}", start = "{0}, {1}", middle = "{0}, {1}", end = "{0} és {1}")
@@ -146,7 +145,7 @@ private val listPatterns: Map<String, Map<ListType, ListPatterns>> = mapOf(
     "fi" to mapOf(ListType.And to P27, ListType.Or to P33, ListType.Unit to P27),
     "fr" to mapOf(ListType.And to P34, ListType.Or to P35, ListType.Unit to P34),
     "gl" to mapOf(ListType.And to P36, ListType.Or to P35, ListType.Unit to P36),
-    "he" to mapOf(ListType.And to P37, ListType.Or to P38, ListType.Unit to P39),
+    "he" to mapOf(ListType.And to P37, ListType.Or to P38, ListType.Unit to P02),
     "hi" to mapOf(ListType.And to P40, ListType.Or to P41, ListType.Unit to P40),
     "hr" to mapOf(ListType.And to P13, ListType.Or to P42, ListType.Unit to P13),
     "hu" to mapOf(ListType.And to P43, ListType.Or to P44, ListType.Unit to P43),

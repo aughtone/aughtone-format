@@ -35,8 +35,8 @@ Converting numbers to their ordinal forms based on language rules.
 
 #### 3. Data Sizes
 Formatting byte counts into human-readable units.
-- **Example**: `1024` → `1 KiB`, `1048576` → `1 MiB`
-- **Standard**: Follows IEC (binary) or SI (decimal) conventions as requested.
+- **Example**: `1024` → `1 KiB`, `1048576` → `1 MiB`; with `scale = DataSizeScale.Decimal`, `1500000` → `1.5 MB`
+- **Standard**: Follows IEC (binary) or SI (decimal) conventions as requested. Binary, in steps of 1,024 (`KiB`, `MiB`), is the default; `DataSizeScale.Decimal` scales in steps of 1,000 (`kB`, `MB`). A value that rounds up to a whole step moves to the next unit on either scale. The unit symbols are the IEC and SI ones in every language; the number follows the locale.
 
 #### 4. Relative Time
 Formatting temporal types relative to a reference point (default `Clock.System.now()`) into natural language with style control and automatic fallback.
@@ -57,6 +57,9 @@ Translating `kotlin.time.Duration` into natural language using smart-scaling.
     - Weeks: Used for durations $\ge 7$ days but $\le 3$ weeks.
     - Transition: 29 days remains as "29 days" to avoid rounding to "4 weeks" before hitting "1 month" (30 days).
 - **Precision**: Defaults to integer rounding for readable strings.
+- **Several units**: `units` is the most units to show, largest first ("1 minute 30 seconds", "1h 2m"). The last unit shown is rounded half up, a zero part is left out, and a part that reaches a whole larger unit carries into it. Weeks are counted only when the week is the first unit shown; under a month or a year the days follow directly. Twelve 30-day months are written as the year. The parts are joined with Unicode CLDR's narrow unit list pattern for the language; Japanese and Traditional Chinese take the short pattern, because their unit phrases are written with a space inside.
+- **Bounds**: `largestUnit` and `smallestUnit` are a `ReadableDurationUnit`, from `Millisecond` to `Year`, and default to `Year` and `Second`. With a cap of weeks, weeks count past three. A duration that rounds to zero of the smallest unit reads as the language's word for "now". `units` below 1, or a largest unit smaller than the smallest, is refused with `IllegalArgumentException`.
+- **Clock form**: `Duration.formatReadableClock` writes minutes and seconds ("1:05") and hours from one hour ("1:02:03"), cut to the whole second, with hours counting past 24 and the locale's separator.
 - **Reading**: `Duration.parseReadable` reads a number and a unit, or several, into a `Duration` ("10s", "250ms", "5 minutes", "1h 30m"), for a configuration value or a command-line option. The units are English, from nanoseconds to years, with a week of 7 days, a month of 30 and a year of 365, the lengths the scaling above uses; it is not locale-aware. `parseReadableOrNull`, `parseReadableOrElse` and `parseReadableWithOutcome` return a `null`, a fallback or a typed failure where it throws.
 
 #### 6. Geospatial Data

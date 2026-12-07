@@ -6,13 +6,16 @@ import kotlin.io.encoding.Base64
 import kotlin.io.encoding.ExperimentalEncodingApi
 
 /**
- * Represents a platform-specific bitmap or image.
+ * A bitmap of a drawn path or graphic. It is the platform's own bitmap type on the JVM, Android
+ * and iOS, and on Kotlin/Native for macOS, Linux and Windows a bitmap drawn by this library, with
+ * `width`, `height` and `argbPixels()`. JS and Wasm have none.
  */
 expect class ViewableImage
 
 /**
- * Indicates if the current platform supports bitmap/image rendering: true on the JVM, Android and
- * iOS, false on JS, Wasm, macOS and Linux, where the `toImage` and `toByteArray` calls throw.
+ * Indicates if the current platform supports bitmap/image rendering: true on the JVM, Android,
+ * iOS and Kotlin/Native for macOS, Linux and Windows; false on JS and Wasm, where the `toImage`
+ * and `toByteArray` calls throw.
  */
 expect val isImageSupported: Boolean
 
@@ -24,7 +27,7 @@ expect val isImageSupported: Boolean
  * @param fillColor The ARGB fill color applied to the path. Defaults to opaque black.
  * @return The rendered [ViewableImage].
  * @throws IllegalArgumentException if the width or the height is not positive.
- * @throws IllegalStateException on JS, Wasm, macOS and Linux, where bitmap generation is
+ * @throws IllegalStateException on JS and Wasm, where bitmap generation is
  *   unsupported. Guard with [isImageSupported] before calling on those targets.
  */
 expect fun ViewablePath.toImage(
@@ -40,7 +43,7 @@ expect fun ViewablePath.toImage(
  * @param height The height of the rendered image in pixels.
  * @return The rendered [ViewableImage].
  * @throws IllegalArgumentException if the width or the height is not positive.
- * @throws IllegalStateException on JS, Wasm, macOS and Linux, where bitmap generation is
+ * @throws IllegalStateException on JS and Wasm, where bitmap generation is
  *   unsupported. Guard with [isImageSupported] before calling on those targets.
  */
 expect fun ViewableGraphic.toImage(
@@ -53,7 +56,7 @@ expect fun ViewableGraphic.toImage(
  *
  * @param format The [ImageFormat] to encode. Defaults to [ImageFormat.PNG].
  * @return The encoded image bytes. Never empty.
- * @throws IllegalStateException on JS, Wasm, macOS and Linux, where bitmap generation is
+ * @throws IllegalStateException on JS and Wasm, where bitmap generation is
  *   unsupported — guard with [isImageSupported] before calling on those targets —
  *   and on any platform if the image cannot be encoded.
  */

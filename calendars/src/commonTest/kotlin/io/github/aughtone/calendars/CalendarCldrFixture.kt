@@ -1,7 +1,7 @@
 package io.github.aughtone.calendars
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Generated from ICU 78.2 (Unicode CLDR 48.0) by tools/cldr/calendars.mjs — do not edit by hand; change the
+// Generated from ICU 79.1 (Unicode CLDR 49.0) by tools/cldr/calendars.mjs — do not edit by hand; change the
 // generator and run it again.
 // ─────────────────────────────────────────────────────────────────────────────
 

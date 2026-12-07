@@ -2,6 +2,20 @@
 
 Aught One Format is a suite of Kotlin Multiplatform libraries designed to provide consistent, localized formatting for Dates, Times, Numbers, and other human-readable metrics across all platforms.
 
+## 🚀 Major Updates in 4.5.0
+
+Durations said as they are, data sizes in decimal units, Unicode CLDR 49, and a newer toolchain. A call that passes none of the new arguments writes what 4.4.0 wrote, except where CLDR 49 changed a locale's data; the [CHANGELOG](CHANGELOG.md) lists every change.
+
+- **Durations in several units** (`:readable`): `90.seconds.formatReadable(units = 2)` is "1 minute 30 seconds", and "1h 2m" in the short style, joined the way each language joins measures ("1 Std., 2 Min.").
+- **A unit held in place** (`:readable`): `largestUnit = ReadableDurationUnit.Day` keeps 10 days as "10 days" where it would be "1 week"; `smallestUnit = ReadableDurationUnit.Millisecond` counts a short run ("420 milliseconds") where it would read "now".
+- **A clock form** (`:readable`): `Duration.formatReadableClock` writes "1:05" and "1:02:03", with the locale's separator.
+- **Decimal data sizes** (`:readable`): `formatReadableDataSize(scale = DataSizeScale.Decimal)` writes "1.5 MB" in steps of 1,000; binary ("1.5 KiB") stays the default.
+- **Unicode CLDR 49** (`:datetime`, `:readable`, `:calendars`): every bundled table moves from CLDR 48, with ICU4J 79 as the test oracle. **Output changes in the locales CLDR changed**: Canadian English ranges follow US English ("June 1 – 3"), Russian ranges use an em dash, Azerbaijani and Armenian dates are reordered, and the Japanese calendar begins at Meiji.
+- **Windows native target** (every module but `:viewable-compose`): `mingwX64`, beside `macosArm64`, `linuxX64` and `linuxArm64`, tested on Windows. `TimeZone.ofIanaIdOrNull` and `TimeZone.ofWindowsNameOrNull` open a zone by whichever name the runtime knows, since Windows knows some by an older one.
+- **Images on native desktop** (`:viewable`): `toImage` and `toByteArray` draw PNG and JPEG on Kotlin/Native for Windows, Linux and macOS, with the library's own rasteriser.
+- **Toolchain**: Kotlin 2.5.0, Compose Multiplatform 1.13.0, Android Gradle Plugin 9.5.3, Gradle 9.9.3, kotlinx-serialization 1.13.0. Android modules compile against API 37.2.
+- **Dependencies**: `aughtone-types` 4.4.0, with which a Linux process that has no locale set formats in US English where it threw; `aughtone-phonenumber` 0.0.5.
+
 ## 🚀 Major Updates in 4.4.0
 
 Numbers and money from Unicode CLDR, native desktop targets, control over which spaces wrap, and durations read from text. **Output bytes change for most non-English numbers, for every range, for phone numbers, and for weekday names on their own in five languages**; the [CHANGELOG](CHANGELOG.md) lists every change.
@@ -114,6 +128,7 @@ Aughtone Format 3.1.0 focuses on relative-time expressiveness and completing loc
 - **Automatic Fallback**: Smartly switches from relative to absolute formatting based on configurable thresholds.
 - **Ordinal Numbers**: Localized ordinal suffix support (e.g., 1st, 2nd, 3.º, 第1).
 - **Duration Scaling**: Human-friendly duration strings with perceptual rounding (e.g., "2 weeks" vs "14 days").
+- **Durations in Several Units**: "1 minute 30 seconds" or "1h 2m" with `units`, a unit held with `largestUnit` ("10 days", not "1 week"), milliseconds with `smallestUnit`, and a clock form ("1:05") from `formatReadableClock`.
 - **Duration Parsing**: A `Duration` read from text such as "10s", "5 minutes" or "1h 30m" (`Duration.parseReadable` in `:readable`), English units only.
 - **Numeric Abbreviations**: Scaling large numbers into abbreviated forms (e.g., 1.5K, 1.2M).
 - **Geospatial Formatting**: Localized altitude, azimuth (with cardinal directions), and coordinates.
@@ -171,6 +186,12 @@ println(123L.formatReadableOrdinal(Locales.French))  // "123e"
 println(90.minutes.formatReadable(locale = Locales.English)) // "2 hours"
 println(90.minutes.formatReadable(locale = Locales.Spanish)) // "2 horas"
 
+// Durations said as they are — several units, a unit held, or a clock
+println(90.seconds.formatReadable(locale = Locales.English, units = 2))                          // "1 minute 30 seconds"
+println(3_725.seconds.formatReadable(RelativeStyle.Short, Locales.English, units = 2))           // "1h 2m"
+println(10.days.formatReadable(locale = Locales.English, largestUnit = ReadableDurationUnit.Day)) // "10 days"
+println(65.seconds.formatReadableClock(Locales.English))                                         // "1:05"
+
 // Durations read from text — English units, for a config value or a command-line option
 println(Duration.parseReadable("1h 30m"))          // 1h 30m
 println(Duration.parseReadableOrNull("5 minutes")) // 5m
@@ -188,8 +209,9 @@ println(instant.formatReadableRelative(locale = Locales.German))  // "vor 3 Minu
 val alarm = LocalTime(1, 0)
 println(alarm.formatReadableRelative(now = LocalTime(23, 0), direction = RelativeDirection.Future)) // "in 2 hours"
 
-// Data Sizes
+// Data Sizes — binary steps of 1,024 by default, decimal steps of 1,000 on request
 println(1048576L.formatReadableDataSize()) // "1 MiB"
+println(1500000L.formatReadableDataSize(scale = DataSizeScale.Decimal)) // "1.5 MB"
 ```
 
 ### Dates with Chosen Fields (`:readable`)

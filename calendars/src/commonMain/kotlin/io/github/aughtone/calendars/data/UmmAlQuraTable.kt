@@ -1,7 +1,7 @@
 package io.github.aughtone.calendars.data
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Generated from the Umm al-Qura calendar in ICU 78.2 by tools/cldr/calendars.mjs — do not edit by hand; change the
+// Generated from the Umm al-Qura calendar in ICU 79.1 by tools/cldr/calendars.mjs — do not edit by hand; change the
 // generator and run it again.
 // ─────────────────────────────────────────────────────────────────────────────
 

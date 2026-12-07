@@ -13,7 +13,7 @@ import io.github.aughtone.datetime.format.resources.values.ClockHoursResource
  * the bare regions decide only for a language the table does not know. English is the exception
  * the lookup makes: it tries the bare region before the language.
  *
- * The values are the Unicode CLDR preferred hour cycle of each locale (CLDR 48.0).
+ * The values are the Unicode CLDR preferred hour cycle of each locale (CLDR 49.0).
  */
 internal val localeClockHoursSource by lazy {
     mapOf(
@@ -88,9 +88,7 @@ internal val localeClockHoursSource by lazy {
         "en-UG" to lazy { ClockHoursResource(is24hour = true, hours = ClockType.C24Hour) },
         "en-ZA" to lazy { ClockHoursResource(is24hour = true, hours = ClockType.C24Hour) },
         "en-ZW" to lazy { ClockHoursResource(is24hour = true, hours = ClockType.C24Hour) },
-        "es-AR" to lazy { ClockHoursResource(is24hour = false, hours = ClockType.C12Hour) },
         "es-BO" to lazy { ClockHoursResource(is24hour = false, hours = ClockType.C12Hour) },
-        "es-CL" to lazy { ClockHoursResource(is24hour = false, hours = ClockType.C12Hour) },
         "es-CO" to lazy { ClockHoursResource(is24hour = false, hours = ClockType.C12Hour) },
         "es-CR" to lazy { ClockHoursResource(is24hour = false, hours = ClockType.C12Hour) },
         "es-CU" to lazy { ClockHoursResource(is24hour = false, hours = ClockType.C12Hour) },
@@ -104,10 +102,8 @@ internal val localeClockHoursSource by lazy {
         "es-PE" to lazy { ClockHoursResource(is24hour = false, hours = ClockType.C12Hour) },
         "es-PH" to lazy { ClockHoursResource(is24hour = false, hours = ClockType.C12Hour) },
         "es-PR" to lazy { ClockHoursResource(is24hour = false, hours = ClockType.C12Hour) },
-        "es-PY" to lazy { ClockHoursResource(is24hour = false, hours = ClockType.C12Hour) },
         "es-SV" to lazy { ClockHoursResource(is24hour = false, hours = ClockType.C12Hour) },
         "es-US" to lazy { ClockHoursResource(is24hour = false, hours = ClockType.C12Hour) },
-        "es-UY" to lazy { ClockHoursResource(is24hour = false, hours = ClockType.C12Hour) },
         "es-VE" to lazy { ClockHoursResource(is24hour = false, hours = ClockType.C12Hour) },
         "fr-DJ" to lazy { ClockHoursResource(is24hour = false, hours = ClockType.C12Hour) },
         "fr-DZ" to lazy { ClockHoursResource(is24hour = false, hours = ClockType.C12Hour) },

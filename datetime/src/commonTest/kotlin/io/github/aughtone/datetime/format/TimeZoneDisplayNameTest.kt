@@ -2,6 +2,7 @@
 
 package io.github.aughtone.datetime.format
 
+import io.github.aughtone.datetime.format.platform.platformZoneName
 import io.github.aughtone.types.locale.localeFor
 import kotlin.time.ExperimentalTime
 import kotlin.time.Instant
@@ -62,6 +63,22 @@ class TimeZoneDisplayNameTest {
         val name = chagos.displayName(winter, TextWidth.Full, en)
         val bareOffset = chagos.offsetAt(winter).toString() // "+06:00"
         assertTrue(name.isNotBlank(), "expected a platform name, got blank")
-        assertNotEquals(bareOffset, name, "expected a platform name, not the bare offset")
+        // Kotlin/Native on Linux and Windows has no zone names of its own, and there the offset is
+        // the documented last resort.
+        if (platformZoneName(chagos, winter, abbreviated = false, en) == null) {
+            assertEquals(bareOffset, name)
+        } else {
+            assertNotEquals(bareOffset, name, "expected a platform name, not the bare offset")
+        }
+    }
+
+    @Test
+    fun aZoneKnownByItsOlderNameGetsTheSameName() {
+        // Kotlin/Native on Windows knows India's zone as "Asia/Calcutta" and not as "Asia/Kolkata".
+        val india = zone("Asia/Calcutta") ?: zone("Asia/Kolkata") ?: return
+        assertEquals("India Standard Time", india.displayName(winter, TextWidth.Full, en))
+        val kyiv = zone("Europe/Kiev") ?: zone("Europe/Kyiv") ?: return
+        assertNotEquals(kyiv.offsetAt(winter).toString(), kyiv.displayName(winter, TextWidth.Full, en))
+        assertNotEquals(kyiv.offsetAt(winter).toString(), kyiv.displayName(winter, TextWidth.Abbreviated, en))
     }
 }

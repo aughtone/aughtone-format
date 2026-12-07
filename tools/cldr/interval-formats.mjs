@@ -27,6 +27,16 @@ const isWanted = (skeleton) => skeleton !== "intervalFormatFallback";
 const STYLES = ["short", "medium", "long", "full"];
 // Library pattern keys that are not CLDR locale identifiers.
 const CLDR_ID = { CA: "en-CA", US: "en", no: "nb" };
+// Bundled locales CLDR no longer publishes: from CLDR 49 its production data leaves out the
+// locales below its Basic coverage level, Inuktitut among them. Their entry is kept as it was
+// last generated, from CLDR 48, read back from the file this script rewrites.
+const RETAINED = ["iu"];
+const OUTPUT = "datetime/src/commonMain/kotlin/io/github/aughtone/datetime/format/resources/formats/LocaleIntervalFormats.kt";
+const retainedEntry = (key) => {
+  const entry = new RegExp(`^    "${key}" to IntervalFormats\\(\\n[\\s\\S]*?\\n    \\),$`, "m").exec(readFileSync(OUTPUT, "utf8"));
+  if (!entry) throw new Error(`no earlier entry to keep for ${key}`);
+  return entry[0];
+};
 
 const patternTable = readFileSync(
   "datetime/src/commonMain/kotlin/io/github/aughtone/datetime/format/resources/formats/LocaleDatePatterns.kt",
@@ -39,6 +49,7 @@ const entries = [];
 for (const key of keys) {
   const id = CLDR_ID[key] ?? key;
   const file = join(main, id, "ca-gregorian.json");
+  if (RETAINED.includes(key) && !existsSync(file)) { entries.push(retainedEntry(key)); continue; }
   if (!existsSync(file)) throw new Error(`no CLDR data for ${key} (${id})`);
   const gregorian = JSON.parse(readFileSync(file, "utf8")).main[id].dates.calendars.gregorian;
   const intervals = gregorian.dateTimeFormats.intervalFormats;
@@ -112,6 +123,6 @@ internal val localeIntervalFormats: Map<String, IntervalFormats> = mapOf(
 ${entries.join("\n")}
 )
 `;
-const path = "datetime/src/commonMain/kotlin/io/github/aughtone/datetime/format/resources/formats/LocaleIntervalFormats.kt";
+const path = OUTPUT;
 writeFileSync(path, out);
 console.log(`CLDR ${version}: ${keys.length} locales, wrote ${path} (${out.length} characters)`);

@@ -725,32 +725,32 @@ internal val localeMonthNamesSource = mapOf(
     "az" to lazy {
         MonthNamesData(
             full = MonthNames(
-                january = "yanvar",
-                february = "fevral",
-                march = "mart",
-                april = "aprel",
-                may = "may",
-                june = "iyun",
-                july = "iyul",
-                august = "avqust",
-                september = "sentyabr",
-                october = "oktyabr",
-                november = "noyabr",
-                december = "dekabr"
+                january = "Yanvar",
+                february = "Fevral",
+                march = "Mart",
+                april = "Aprel",
+                may = "May",
+                june = "İyun",
+                july = "İyul",
+                august = "Avqust",
+                september = "Sentyabr",
+                october = "Oktyabr",
+                november = "Noyabr",
+                december = "Dekabr"
             ),
             abbreviated = MonthNames(
-                january = "yan",
-                february = "fev",
-                march = "mar",
-                april = "apr",
-                may = "may",
-                june = "iyn",
-                july = "iyl",
-                august = "avq",
-                september = "sen",
-                october = "okt",
-                november = "noy",
-                december = "dek"
+                january = "Yan",
+                february = "Fev",
+                march = "Mar",
+                april = "Apr",
+                may = "May",
+                june = "İyn",
+                july = "İyl",
+                august = "Avq",
+                september = "Sen",
+                october = "Okt",
+                november = "Noy",
+                december = "Dek"
             )
         )
     },
@@ -981,13 +981,13 @@ internal val localeMonthNamesSource = mapOf(
     "fa" to lazy {
         MonthNamesData(
             full = MonthNames(
-                january = "ژانویهٔ",
-                february = "فوریهٔ",
+                january = "ژانویه",
+                february = "فوریه",
                 march = "مارس",
                 april = "آوریل",
-                may = "مهٔ",
+                may = "مه",
                 june = "ژوئن",
-                july = "ژوئیهٔ",
+                july = "ژوئیه",
                 august = "اوت",
                 september = "سپتامبر",
                 october = "اکتبر",

@@ -308,7 +308,7 @@ internal val localeTimePatterns = mapOf(
         full = "H นาฬิกา mm นาที ss วินาที zzzz",
         long = "H นาฬิกา mm นาที ss วินาที z",
         medium = "HH:mm:ss",
-        short = "HH:mm"
+        short = "HH:mm น."
     ) },
     "tr" to lazy { TimePatterns(
         full = "HH:mm:ss zzzz",

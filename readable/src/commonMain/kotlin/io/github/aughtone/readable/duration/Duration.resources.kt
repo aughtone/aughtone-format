@@ -5,12 +5,16 @@ package io.github.aughtone.readable.duration
 import io.github.aughtone.readable.lookupTags
 import io.github.aughtone.readable.PluralCategory
 import io.github.aughtone.readable.pluralCategoryFor
+import io.github.aughtone.readable.list.ListPatterns
+import io.github.aughtone.readable.list.joinedWith
 import io.github.aughtone.toolbox.Formatter
 import io.github.aughtone.types.locale.Locale
 import io.github.aughtone.readable.Locales
 import kotlin.math.abs
+import kotlin.math.max
 import kotlin.math.roundToLong
 import kotlin.time.Duration
+import kotlin.time.Duration.Companion.milliseconds
 import kotlin.time.DurationUnit
 
 import io.github.aughtone.readable.relative.RelativeStyle
@@ -18,6 +22,9 @@ import kotlin.concurrent.Volatile
 
 /** Functional formatter for Durations. */
 typealias DurationFormatter = (Duration, RelativeStyle) -> String
+
+/** Writes a count of one unit as a language writes it: "5 minutes", "5 Min.", "dakika 5". */
+internal typealias DurationPartFormatter = (count: Long, unit: ReadableDurationUnit) -> String
 
 private class DurationUnitNames(val forms: Map<PluralCategory, String>) {
     // A three-form table stores its general plural under Many; languages whose rule calls that
@@ -92,12 +99,8 @@ private fun u6(
 )
 
 /**
- * Builds a formatter from a unit table.
- *
- * Each unit takes over half a step early — a minute from 59.5 seconds, an hour from 59.5 minutes,
- * a day from 23.5 hours, a week from 6.5 days, a month from 29.5 days, a year from 345 days
- * (eleven and a half 30-day months) — so a value that rounds up
- * to a whole larger unit is shown as that unit ("1 minute") and never as "60 seconds".
+ * Builds a part formatter from a unit table: the word for the unit and the plural form of the
+ * count, beside the count. The table has the seven units from a second to a year.
  *
  * @param numberFirst `false` for a language that writes the unit before the count ("dakika 5").
  */
@@ -106,48 +109,180 @@ private fun buildFormatter(
     units: Map<String, DurationUnitNames>,
     sep: String = " ",
     numberFirst: Boolean = true,
-): DurationFormatter = { duration, _ ->
-    val (n, unitKey) = durationUnitFor(duration)
-    val category = pluralCategoryFor(locale, n)
-    val names = units[unitKey]!!
-    val label = names.get(category)
+): DurationPartFormatter = { n, unit ->
+    val label = units.getValue(unit.key).get(pluralCategoryFor(locale, n))
     if (numberFirst) "$n$sep$label" else "$label$sep$n"
 }
 
-/** The unit [duration] is counted in, and the whole count of that unit, as [buildFormatter] describes. */
-private fun durationUnitFor(duration: Duration): Pair<Long, String> {
+/**
+ * The unit [duration] is counted in when it is written in one unit, and the whole count of that
+ * unit, using no unit larger than [largest] or smaller than [smallest].
+ *
+ * Each unit takes over half a step early — a second from 999.5 milliseconds, a minute from 59.5
+ * seconds, an hour from 59.5 minutes, a day from 23.5 hours, a week from 6.5 days, a month from
+ * 29.5 days, a year from 345 days (eleven and a half 30-day months) — so a value that rounds up
+ * to a whole larger unit is shown as that unit ("1 minute") and never as "60 seconds". Weeks stop
+ * at three: a fourth week is counted in days until the month takes over, unless [largest] is the
+ * week, which then counts on. A value below the [smallest] unit is counted in it, and may round
+ * to zero.
+ */
+private fun durationUnitFor(
+    duration: Duration,
+    largest: ReadableDurationUnit = ReadableDurationUnit.Year,
+    smallest: ReadableDurationUnit = ReadableDurationUnit.Second,
+): Pair<Long, ReadableDurationUnit> {
     val totalSeconds = abs(duration.toDouble(DurationUnit.SECONDS))
-    val (value, unitKey) = when {
-        totalSeconds >= 29808000 -> (totalSeconds / 31536000.0).coerceAtLeast(1.0) to "year"
-        totalSeconds >= 2548800  -> (totalSeconds / 2592000.0)  to "month"
-        totalSeconds >= 561600 && (totalSeconds / 604800.0).roundToLong() <= 3 -> (totalSeconds / 604800.0) to "week"
-        totalSeconds >= 84600   -> (totalSeconds / 86400.0)   to "day"
-        totalSeconds >= 3570    -> (totalSeconds / 3600.0)    to "hour"
-        totalSeconds >= 59.5    -> (totalSeconds / 60.0)      to "minute"
-        else                    -> totalSeconds               to "second"
+    fun allowed(unit: ReadableDurationUnit) = unit.milliseconds in smallest.milliseconds..largest.milliseconds
+    fun reached(unit: ReadableDurationUnit, fromSeconds: Double) =
+        allowed(unit) && (unit == smallest || totalSeconds >= fromSeconds)
+    val weeks = totalSeconds / 604800.0
+    val (value, unit) = when {
+        reached(ReadableDurationUnit.Year, 29808000.0) ->
+            (totalSeconds / 31536000.0).let { if (totalSeconds >= 29808000.0) it.coerceAtLeast(1.0) else it } to ReadableDurationUnit.Year
+        reached(ReadableDurationUnit.Month, 2548800.0) -> (totalSeconds / 2592000.0) to ReadableDurationUnit.Month
+        allowed(ReadableDurationUnit.Week) && (
+            smallest == ReadableDurationUnit.Week ||
+                (totalSeconds >= 561600 && (largest == ReadableDurationUnit.Week || weeks.roundToLong() <= 3))
+            ) -> weeks to ReadableDurationUnit.Week
+        reached(ReadableDurationUnit.Day, 84600.0) -> (totalSeconds / 86400.0) to ReadableDurationUnit.Day
+        reached(ReadableDurationUnit.Hour, 3570.0) -> (totalSeconds / 3600.0) to ReadableDurationUnit.Hour
+        reached(ReadableDurationUnit.Minute, 59.5) -> (totalSeconds / 60.0) to ReadableDurationUnit.Minute
+        reached(ReadableDurationUnit.Second, 0.9995) -> totalSeconds to ReadableDurationUnit.Second
+        else -> abs(duration.toDouble(DurationUnit.MILLISECONDS)) to ReadableDurationUnit.Millisecond
     }
-    return value.roundToLong() to unitKey
+    return value.roundToLong() to unit
+}
+
+/** Every unit, largest first. */
+private val UNITS_LARGEST_FIRST = listOf(
+    ReadableDurationUnit.Year, ReadableDurationUnit.Month, ReadableDurationUnit.Week, ReadableDurationUnit.Day,
+    ReadableDurationUnit.Hour, ReadableDurationUnit.Minute, ReadableDurationUnit.Second, ReadableDurationUnit.Millisecond,
+)
+
+/**
+ * The parts of [duration] written in up to [units] units, largest first, each with its whole
+ * count; a part that would be zero is left out, so the list is empty for a duration that rounds
+ * to nothing.
+ *
+ * The first part is the largest unit between [largest] and [smallest] that the duration fills at
+ * least once, and the parts after it are the next units down. Weeks are counted only when the
+ * week is that first unit ("1 week 3 days"); under a month or a year the days follow directly
+ * ("1 month 10 days"). The last part is rounded half up, and a part that reaches a whole larger
+ * unit carries into it, so 59 minutes 59.6 seconds is one hour and never "59 minutes 60 seconds".
+ * Twelve 30-day months are five days short of a 365-day year; they are written as the year.
+ */
+private fun durationPartsFor(
+    duration: Duration,
+    units: Int,
+    largest: ReadableDurationUnit,
+    smallest: ReadableDurationUnit,
+): List<Pair<Long, ReadableDurationUnit>> {
+    val magnitude = duration.absoluteValue
+    var total = magnitude.inWholeMilliseconds
+    // What inWholeMilliseconds dropped, which only rounding to the millisecond reads.
+    var belowMillisecond = if (magnitude.isFinite()) (magnitude - total.milliseconds).inWholeNanoseconds else 0L
+    val allowed = UNITS_LARGEST_FIRST.filter { it.milliseconds in smallest.milliseconds..largest.milliseconds }
+    while (true) {
+        val top = allowed.firstOrNull { total >= it.milliseconds } ?: smallest
+        val shown = allowed
+            .filter { it.milliseconds <= top.milliseconds && (it != ReadableDurationUnit.Week || top == ReadableDurationUnit.Week) }
+            .take(units)
+        val counts = LongArray(shown.size)
+        var rest = total
+        for (index in shown.indices) {
+            val size = shown[index].milliseconds
+            counts[index] = rest / size
+            rest %= size
+        }
+        val lastSize = shown.last().milliseconds
+        if (if (lastSize == 1L) belowMillisecond >= 500_000 else rest * 2 >= lastSize) counts[counts.lastIndex]++
+        // A part that has reached a whole unit of the part above it becomes one more of that unit.
+        for (index in shown.lastIndex downTo 1) {
+            val perLarger = (shown[index - 1].milliseconds + shown[index].milliseconds / 2) / shown[index].milliseconds
+            if (counts[index] >= perLarger) {
+                counts[index - 1]++
+                for (lower in index..shown.lastIndex) counts[lower] = 0
+            }
+        }
+        // The same for the first part, which then starts the phrase one unit higher.
+        val above = allowed.lastOrNull { it.milliseconds > top.milliseconds }
+        if (above != null) {
+            val rounded = shown.indices.sumOf { counts[it] * shown[it].milliseconds }
+            val twelveMonths = top == ReadableDurationUnit.Month && counts[0] >= 12
+            if (rounded >= above.milliseconds || twelveMonths) {
+                total = max(rounded, above.milliseconds)
+                belowMillisecond = 0L
+                continue
+            }
+        }
+        return shown.indices.filter { counts[it] > 0 }.map { counts[it] to shown[it] }
+    }
 }
 
 private val DURATION_UNITS = listOf("second", "minute", "hour", "day", "week", "month", "year")
 
-/**
- * A formatter that takes each phrase whole from [patterns]: the pattern for the unit and the
- * plural form of the count, with the count written into its `{0}`. The unit is chosen as
- * [buildFormatter] chooses it.
- */
-private fun patternFormatter(locale: Locale, patterns: DurationPatterns): DurationFormatter = { duration, _ ->
-    val (n, unitKey) = durationUnitFor(duration)
-    val byCategory = patterns.units[DURATION_UNITS.indexOf(unitKey)]
+/** The pattern of [byCategory] for the plural form of [n] among [categories], with [n] written into its `{0}`. */
+private fun fillPattern(locale: Locale, categories: List<PluralCategory>, byCategory: List<String>, n: Long): String {
     // A plural form the language only uses for fractions has no pattern of its own; the last
     // entry is the general form.
-    val index = patterns.categories.indexOf(pluralCategoryFor(locale, n)).takeIf { it >= 0 } ?: byCategory.lastIndex
-    byCategory[index].replace("{0}", n.toString())
+    val index = categories.indexOf(pluralCategoryFor(locale, n)).takeIf { it >= 0 } ?: byCategory.lastIndex
+    return byCategory[index].replace("{0}", n.toString())
 }
 
-/** [formatter], with a duration under half a second — which would round to zero seconds — written as [now]. */
-private fun withNow(formatter: DurationFormatter, now: String): DurationFormatter = { duration, style ->
-    if (abs(duration.toDouble(DurationUnit.SECONDS)) < 0.5) now else formatter(duration, style)
+/**
+ * A part formatter that takes each phrase whole from [patterns]: the pattern for the unit and the
+ * plural form of the count, with the count written into its `{0}`. It has the seven units from a
+ * second to a year.
+ */
+private fun patternFormatter(locale: Locale, patterns: DurationPatterns): DurationPartFormatter = { n, unit ->
+    fillPattern(locale, patterns.categories, patterns.units[DURATION_UNITS.indexOf(unit.key)], n)
+}
+
+/**
+ * [formatter], which has no millisecond, with the millisecond phrase of [tag] at [style] beside
+ * it. English writes its own short form ("420ms"), as it does for the other units; every other
+ * language takes Unicode CLDR's phrase, long or short. Inuktitut, which CLDR has no data for,
+ * writes the count and the SI symbol.
+ */
+private fun withMilliseconds(formatter: DurationPartFormatter, tag: String, locale: Locale, style: RelativeStyle): DurationPartFormatter {
+    val patterns = cldrMillisecondPatterns[cldrIdFor(tag)]
+    val short = style == RelativeStyle.Short
+    val milliseconds: (Long) -> String = when {
+        patterns == null -> { n -> "$n ms" }
+        short && tag == "en" -> { n -> "${n}ms" }
+        else -> { n -> fillPattern(locale, patterns.categories, if (short) patterns.short else patterns.long, n) }
+    }
+    return { n, unit -> if (unit == ReadableDurationUnit.Millisecond) milliseconds(n) else formatter(n, unit) }
+}
+
+/**
+ * Everything one language needs to write a duration at one style: its unit phrases, its word for
+ * "now", how it joins the parts of a duration in more than one unit, and how it separates the
+ * fields of the clock form.
+ */
+internal class DurationWriter(
+    private val part: DurationPartFormatter,
+    private val now: String,
+    private val list: ListPatterns,
+    val clockSeparator: Char,
+) {
+    /** This writer as a [DurationFormatter]: one unit, a second to a year. */
+    val formatter: DurationFormatter = { duration, _ ->
+        write(duration, 1, ReadableDurationUnit.Year, ReadableDurationUnit.Second)
+    }
+
+    /**
+     * [duration] in up to [units] units between [largest] and [smallest], or the language's word
+     * for "now" when it rounds to nothing.
+     */
+    fun write(duration: Duration, units: Int, largest: ReadableDurationUnit, smallest: ReadableDurationUnit): String {
+        if (units == 1) {
+            val (count, unit) = durationUnitFor(duration, largest, smallest)
+            return if (count == 0L) now else part(count, unit)
+        }
+        val parts = durationPartsFor(duration, units, largest, smallest)
+        return if (parts.isEmpty()) now else parts.map { (count, unit) -> part(count, unit) }.joinedWith(list)
+    }
 }
 
 /** The CLDR identifier the generated tables are keyed by, for a tag this file supports. */
@@ -188,27 +323,46 @@ private fun isDurationTagSupported(tag: String): Boolean = when (tag) {
     else -> false
 }
 
-fun buildDurationFormatter(tag: String, locale: Locale, style: RelativeStyle = RelativeStyle.Long): DurationFormatter {
-    val now = cldrDurationNow[cldrIdFor(tag)] ?: cldrDurationNow.getValue("en")
+/**
+ * Builds the [DurationFormatter] for the language data keyed [tag], counting plurals as [locale]
+ * does: a duration scaled to its most significant unit, a second to a year.
+ */
+fun buildDurationFormatter(tag: String, locale: Locale, style: RelativeStyle = RelativeStyle.Long): DurationFormatter =
+    buildDurationWriter(tag, locale, style).formatter
+
+/** Builds the [DurationWriter] for the language data keyed [tag], counting plurals as [locale] does. */
+internal fun buildDurationWriter(tag: String, locale: Locale, style: RelativeStyle): DurationWriter {
+    val id = cldrIdFor(tag)
+    val now = cldrDurationNow[id] ?: cldrDurationNow.getValue("en")
+    val short = style == RelativeStyle.Short
     val long = cldrDurationPatterns[tag]?.let { patternFormatter(locale, it) }
         ?: buildWrittenDurationFormatter(tag, locale, RelativeStyle.Long)
-    if (style != RelativeStyle.Short || tag == "en") {
-        return withNow(if (style == RelativeStyle.Short) buildWrittenDurationFormatter(tag, locale, style) else long, now)
+    val longParts = withMilliseconds(long, tag, locale, RelativeStyle.Long)
+    val parts = when {
+        !short -> longParts
+        tag == "en" -> withMilliseconds(buildWrittenDurationFormatter(tag, locale, style), tag, locale, style)
+        // English writes its own short form ("5m"); every other language with CLDR data takes CLDR's
+        // short phrases ("5 Min."), except where that is no shorter than the long phrase.
+        else -> cldrShortDurationPatterns[id]
+            ?.let { shorterOf(withMilliseconds(patternFormatter(locale, it), tag, locale, style), longParts) }
+            ?: longParts
     }
-    // English writes its own short form ("5m"); every other language with CLDR data takes CLDR's
-    // short phrases ("5 Min."), except where that is no shorter than the long phrase.
-    val short = cldrShortDurationPatterns[cldrIdFor(tag)]?.let { shorterOf(patternFormatter(locale, it), long) } ?: long
-    return withNow(short, now)
+    return DurationWriter(
+        part = parts,
+        now = now,
+        list = cldrDurationListPatterns[id] ?: cldrDurationListPatterns.getValue("en"),
+        clockSeparator = cldrClockSeparators[id] ?: ':',
+    )
 }
 
 /**
- * [short], or [long] for a duration that [short] would write at greater length. CLDR's short
+ * [short], or [long] for a part that [short] would write at greater length. CLDR's short
  * phrase is sometimes longer than this library's everyday one — Korean "2개월" against "2달" —
  * and a short style is never longer than the long one.
  */
-private fun shorterOf(short: DurationFormatter, long: DurationFormatter): DurationFormatter = { duration, style ->
-    val shortText = short(duration, style)
-    val longText = long(duration, RelativeStyle.Long)
+private fun shorterOf(short: DurationPartFormatter, long: DurationPartFormatter): DurationPartFormatter = { n, unit ->
+    val shortText = short(n, unit)
+    val longText = long(n, unit)
     if (visibleLength(shortText) > visibleLength(longText)) longText else shortText
 }
 
@@ -218,8 +372,8 @@ private fun shorterOf(short: DurationFormatter, long: DurationFormatter): Durati
  */
 internal fun visibleLength(text: String): Int = text.count { !it.isWhitespace() }
 
-/** The hand-written duration formatter for [tag]. */
-private fun buildWrittenDurationFormatter(tag: String, locale: Locale, style: RelativeStyle): DurationFormatter {
+/** The hand-written unit phrases for [tag], a second to a year. */
+private fun buildWrittenDurationFormatter(tag: String, locale: Locale, style: RelativeStyle): DurationPartFormatter {
     val sep = " "
     return when (tag) {
         "en" -> if (style == RelativeStyle.Short) buildFormatter(locale, ENGLISH_DURATION_UNITS_SHORT, "") else buildFormatter(locale, ENGLISH_DURATION_UNITS, sep)
@@ -343,8 +497,9 @@ private fun buildWrittenDurationFormatter(tag: String, locale: Locale, style: Re
                                    "秒","分钟","小时","天","周","个月","年"), "")
         "th" -> buildFormatter(locale, u2("วินาที","นาที","ชั่วโมง","วัน","สัปดาห์","เดือน","ปี",
                                    "วินาที","นาที","ชั่วโมง","วัน","สัปดาห์","เดือน","ปี"), " ")
-        "vi" -> buildFormatter(locale, u2("giây","phút","giờ","ngày","tuần","tháng","năm",
-                                   "giây","phút","giờ","ngày","tuần","tháng","năm"), " ")
+        // "tiếng" is an hour as a length of time; "giờ" is the hour on a clock.
+        "vi" -> buildFormatter(locale, u2("giây","phút","tiếng","ngày","tuần","tháng","năm",
+                                   "giây","phút","tiếng","ngày","tuần","tháng","năm"), " ")
         "iu" -> buildFormatter(locale, u4("ᓯᑲᓐᑎ","ᓯᑲᓐᑎᒃ","ᓯᑲᓐᑎᑦ","ᓯᑲᓐᑎᑦ",
                                    "ᒥᓂᑎ","ᒥᓂᑎᒃ","ᒥᓂᑎᑦ","ᒥᓂᑎᑦ",
                                    "ᐃᑲᕐᕋᖅ","ᐃᑲᕐᕋᒃ","ᐃᑲᕐᕋᐃᑦ","ᐃᑲᕐᕋᐃᑦ",
@@ -391,7 +546,7 @@ private fun buildWrittenDurationFormatter(tag: String, locale: Locale, style: Re
 
 // ── Lazy cache ────────────────────────────────────────────────────────────────
 
-@Volatile private var durationCache = emptyMap<Pair<String, RelativeStyle>, DurationFormatter>()
+@Volatile private var durationCache = emptyMap<Pair<String, RelativeStyle>, DurationWriter>()
 
 /**
  * Retrieves the [DurationFormatter] for a given [Locale], building and caching it on first use.
@@ -399,37 +554,29 @@ private fun buildWrittenDurationFormatter(tag: String, locale: Locale, style: Re
  * to English: "de-CH" → "de", "zh-Hant-US" → "zh-Hant". The script decides before the region, so
  * `zh-Hant` reads Traditional Chinese whatever its region, and a locale that names no script reads
  * the one its region implies ("zh-TW" and "zh-MO" are Traditional, "zh-SG" Simplified).
+ *
+ * The formatter scales a duration to its most significant unit, a second to a year, as
+ * [formatReadable] does when it is given no bounds.
  */
-fun durationFormatterFor(locale: Locale, style: RelativeStyle = RelativeStyle.Long): DurationFormatter {
+fun durationFormatterFor(locale: Locale, style: RelativeStyle = RelativeStyle.Long): DurationFormatter =
+    durationWriterFor(locale, style).formatter
+
+/** Retrieves the [DurationWriter] for [locale], resolved and cached as [durationFormatterFor] describes. */
+internal fun durationWriterFor(locale: Locale, style: RelativeStyle): DurationWriter {
     for (currentTag in lookupTags(locale)) {
         val key = currentTag to style
         val cached = durationCache[key]
         if (cached != null) return cached
-        if (isDurationTagSupported(currentTag)) {
-            val built = buildDurationFormatter(currentTag, locale, style)
-            val oldCache = durationCache
-            if (!oldCache.containsKey(key)) {
-                val newCache = if (oldCache.size >= 150) {
-                    mapOf(key to built)
-                } else {
-                    oldCache + (key to built)
-                }
-                durationCache = newCache
-            }
-            return built
-        }
+        if (isDurationTagSupported(currentTag)) return cacheWriter(key, buildDurationWriter(currentTag, locale, style))
     }
     val defaultKey = "en" to style
-    durationCache[defaultKey]?.let { return it }
-    val built = buildDurationFormatter("en", Locales.English, style)
+    return durationCache[defaultKey] ?: cacheWriter(defaultKey, buildDurationWriter("en", Locales.English, style))
+}
+
+private fun cacheWriter(key: Pair<String, RelativeStyle>, built: DurationWriter): DurationWriter {
     val oldCache = durationCache
-    if (!oldCache.containsKey(defaultKey)) {
-        val newCache = if (oldCache.size >= 150) {
-            mapOf(defaultKey to built)
-        } else {
-            oldCache + (defaultKey to built)
-        }
-        durationCache = newCache
+    if (!oldCache.containsKey(key)) {
+        durationCache = if (oldCache.size >= 150) mapOf(key to built) else oldCache + (key to built)
     }
     return built
 }

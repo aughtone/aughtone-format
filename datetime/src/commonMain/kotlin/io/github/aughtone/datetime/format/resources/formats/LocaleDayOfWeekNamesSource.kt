@@ -110,7 +110,7 @@ internal val localeDayOfWeekNamesSource = mapOf(
         abbreviated = DayOfWeekNames(listOf("Ma.", "Di.", "Wo.", "Do.", "Vr.", "Sa.", "So."))
     ) },
     "az" to lazy { DayOfWeekNamesData(
-        full = DayOfWeekNames(listOf("bazar ertəsi", "çərşənbə axşamı", "çərşənbə", "cümə axşamı", "cümə", "şənbə", "bazar")),
+        full = DayOfWeekNames(listOf("Bazar ertəsi", "Çərşənbə axşamı", "Çərşənbə", "Cümə axşamı", "Cümə", "Şənbə", "Bazar")),
         abbreviated = DayOfWeekNames(listOf("B.e.", "Ç.a.", "Ç.", "C.a.", "C.", "Ş.", "B."))
     ) },
     "be" to lazy { DayOfWeekNamesData(

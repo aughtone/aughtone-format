@@ -1,7 +1,7 @@
 package io.github.aughtone.readable
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Generated from Unicode CLDR 48.0 by tools/cldr/locale-scripts.mjs — do not edit by
+// Generated from Unicode CLDR 49.0 by tools/cldr/locale-scripts.mjs — do not edit by
 // hand; change the generator and run it again.
 // ─────────────────────────────────────────────────────────────────────────────
 
