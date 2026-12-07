@@ -17,7 +17,7 @@ description: >-
   cards, IBAN, IP) use io.github.aughtone:format-identifiers.
 license: Apache-2.0
 metadata:
-  version: "4.4.0"
+  version: "4.5.0"
   repository: https://github.com/aughtone/aughtone-format
 ---
 
